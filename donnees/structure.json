@@ -1,0 +1,12 @@
+{
+  "@context": "https://schema.org",
+  "@type": "HomeAndConstructionBusiness",
+  "name": "Concept Plan 3D",
+  "url": "https://concept-plan-3d-maquette.vercel.app/",
+  "telephone": "+33673166466",
+  "email": "contact@concept-plan-3d.fr",
+  "address": { "@type": "PostalAddress", "postalCode": "33610", "addressLocality": "Cestas", "addressRegion": "Gironde", "addressCountry": "FR" },
+  "areaServed": ["Cestas", "Pessac", "Mérignac", "Canéjan", "Léognan", "Bordeaux Métropole", "Bassin d'Arcachon", "Gironde"],
+  "description": "Bureau d'études à Cestas : plans 2D et 3D, permis de construire et déclarations préalables, accompagnement des projets de rénovation, d'extension et de surélévation de maisons en Gironde.",
+  "sameAs": ["https://www.instagram.com/conceptplan3d", "https://www.facebook.com/CONCEPTPLAN3D", "https://www.tiktok.com/@conceptplan3d"]
+}

@@ -1,0 +1,492 @@
+{
+ "explication": "Maquettes favorites de l'utilisateur : le niveau et le style visés, sur l'accueil ET les pages intérieures, avec le moment de chaque accueil (ce que le visiteur y voit ou y essaie). Jamais à copier (ni leur idée, ni leur mise en page) : même harmonie, même fluidité, même soin, et un moment à soi.",
+ "activite": [
+  "bâtiment"
+ ],
+ "metier": "dessinateur bâtiment plans 3D extension surélévation",
+ "besoin": [],
+ "ton": [
+  "sobre"
+ ],
+ "univers": [],
+ "ambiance": [],
+ "concept": [],
+ "depot": "concept-plan-3d-maquette",
+ "favorites_dans_la_bibliotheque": 22,
+ "favorites": [
+  {
+   "rang": 1,
+   "maquette": "fit-tri-maquette",
+   "client": "coach de triathlon diplômé (Michael Lecuivre, « Coach Mika ») : plans d'entraînement à distance, coaching 1-to-1, stages dans les Pyrénées, club FIT-TRI-TEAM, outils gratuits et blog",
+   "metier": "coach de triathlon",
+   "pourquoi": "Coach de triathlon : gris clair, bleu nuit et vert citron, capitales condensées, un seul système sur les douze pages, outils utiles.",
+   "proche": [
+    "même métier",
+    "ambiance sobre"
+   ],
+   "lumiere": "mixte",
+   "note_maquette": 82,
+   "en_ligne": "https://fit-tri-maquette.vercel.app",
+   "moment": {
+    "nom": "Le curseur du volume",
+    "famille": "outil-utile",
+    "famille_2": null,
+    "forme": "main",
+    "voit": "Le visiteur règle le nombre d'heures d'entraînement qu'il vise par semaine.",
+    "comprend": "Il comprend laquelle des trois formules lui convient (Team, Squad, 1-to-1), avec son prix.",
+    "ensuite": "Il peut ensuite choisir cette formule.",
+    "mecanique": "curseur qui allume la carte de prix conseillée, sans scène",
+    "images": [
+     "moments/fit-tri-maquette/band-nuit-1.jpg"
+    ],
+    "fiche": "sections/fit-tri-maquette/band-nuit.json",
+    "video": null
+   },
+   "vues": [
+    {
+     "page": "accueil",
+     "role": "ouverture",
+     "id": "fit-tri-maquette/hero",
+     "note_section": 4,
+     "titre": "Des plans fondés sur la science, un coach qui vous connaît",
+     "capture": "medias/fit-tri-maquette/hero-p1440.jpg",
+     "video": "medias/fit-tri-maquette/hero-p720.mp4",
+     "fiche": "sections/fit-tri-maquette/hero.json",
+     "en_ligne": "https://fit-tri-maquette.vercel.app"
+    },
+    {
+     "page": "accueil",
+     "role": "tarifs",
+     "id": "fit-tri-maquette/band-nuit",
+     "note_section": 4,
+     "titre": "Les formulesTrois niveaux d’accompagnement, un même sérieux",
+     "capture": "medias/fit-tri-maquette/band-nuit-p1440.jpg",
+     "video": null,
+     "fiche": "sections/fit-tri-maquette/band-nuit.json",
+     "en_ligne": "https://fit-tri-maquette.vercel.app"
+    },
+    {
+     "page": "club",
+     "role": "ouverture",
+     "id": "fit-tri-maquette/club-page-intro",
+     "note_section": 4,
+     "titre": "Faites partie d’une équipe",
+     "capture": "medias/fit-tri-maquette/club-page-intro-p1440.jpg",
+     "video": "medias/fit-tri-maquette/club-page-intro-p720.mp4",
+     "fiche": "sections/fit-tri-maquette/club-page-intro.json",
+     "en_ligne": "https://fit-tri-maquette.vercel.app/club"
+    },
+    {
+     "page": "coaching",
+     "role": "tarifs",
+     "id": "fit-tri-maquette/coaching-section-2",
+     "note_section": 4,
+     "titre": "Les trois formulesChoisissez votre rythme",
+     "capture": "medias/fit-tri-maquette/coaching-section-2-p1440.jpg",
+     "video": null,
+     "fiche": "sections/fit-tri-maquette/coaching-section-2.json",
+     "en_ligne": "https://fit-tri-maquette.vercel.app/coaching"
+    }
+   ],
+   "cases": [
+    {
+     "page": "accueil",
+     "role": "ouverture",
+     "id": "fit-tri-maquette/hero",
+     "note_section": 4,
+     "titre": "Des plans fondés sur la science, un coach qui vous connaît",
+     "capture": "medias/fit-tri-maquette/hero-p1440.jpg",
+     "video": "medias/fit-tri-maquette/hero-p720.mp4",
+     "fiche": "sections/fit-tri-maquette/hero.json",
+     "en_ligne": "https://fit-tri-maquette.vercel.app"
+    },
+    {
+     "moment": true,
+     "capture": "moments/fit-tri-maquette/band-nuit-1.jpg",
+     "legende": "le moment · 1/1"
+    },
+    {
+     "page": "club",
+     "role": "ouverture",
+     "id": "fit-tri-maquette/club-page-intro",
+     "note_section": 4,
+     "titre": "Faites partie d’une équipe",
+     "capture": "medias/fit-tri-maquette/club-page-intro-p1440.jpg",
+     "video": "medias/fit-tri-maquette/club-page-intro-p720.mp4",
+     "fiche": "sections/fit-tri-maquette/club-page-intro.json",
+     "en_ligne": "https://fit-tri-maquette.vercel.app/club"
+    },
+    {
+     "page": "coaching",
+     "role": "tarifs",
+     "id": "fit-tri-maquette/coaching-section-2",
+     "note_section": 4,
+     "titre": "Les trois formulesChoisissez votre rythme",
+     "capture": "medias/fit-tri-maquette/coaching-section-2-p1440.jpg",
+     "video": null,
+     "fiche": "sections/fit-tri-maquette/coaching-section-2.json",
+     "en_ligne": "https://fit-tri-maquette.vercel.app/coaching"
+    }
+   ]
+  },
+  {
+   "rang": 2,
+   "maquette": "agence-ae-maquette",
+   "client": "Architecte à Quimper, agence d'architecture environnementale (maisons neuves bois et paille, rénovation, locaux professionnels)",
+   "metier": "architecte",
+   "pourquoi": "Architecte bioclimatique : crème et ocre, Newsreader, un soleil qu'on déplace en WebGL, maison bois en 3D qui se construit.",
+   "proche": [
+    "même activité",
+    "ambiance sobre"
+   ],
+   "lumiere": "mixte",
+   "note_maquette": 87,
+   "en_ligne": "https://agence-ae-maquette.vercel.app",
+   "moment": {
+    "nom": "Le soleil à saisir",
+    "famille": "matiere-vivante",
+    "famille_2": null,
+    "forme": "main",
+    "voit": "Le visiteur saisit le soleil et le fait glisser sur son arc : la photo de la maison change de lumière, de l'aube à la nuit, et l'ombre du titre tourne.",
+    "comprend": "Il comprend le sujet du cabinet dès la première seconde : l'architecture bioclimatique se dessine avec la course du soleil.",
+    "ensuite": "Il peut ensuite suivre cette course dans toute la page, une heure par section.",
+    "mecanique": "photo rééclairée en WebGL, soleil manipulable sur un arc, ombre du titre calculée",
+    "images": [
+     "moments/agence-ae-maquette/debut-1.jpg",
+     "moments/agence-ae-maquette/debut-2.jpg"
+    ],
+    "fiche": "sections/agence-ae-maquette/debut.json",
+    "video": "medias/agence-ae-maquette/debut-p720.mp4"
+   },
+   "vues": [
+    {
+     "page": "accueil",
+     "role": "ouverture",
+     "id": "agence-ae-maquette/debut",
+     "note_section": 5,
+     "titre": "Une architecture humaine, locale et engagée",
+     "capture": "medias/agence-ae-maquette/debut-p1440.jpg",
+     "video": "medias/agence-ae-maquette/debut-p720.mp4",
+     "fiche": "sections/agence-ae-maquette/debut.json",
+     "en_ligne": "https://agence-ae-maquette.vercel.app"
+    },
+    {
+     "page": "accueil",
+     "role": "étapes",
+     "id": "agence-ae-maquette/maquette",
+     "note_section": 5,
+     "titre": "Une maison bois se monte en quatre temps",
+     "capture": "medias/agence-ae-maquette/maquette-p1440.jpg",
+     "video": "medias/agence-ae-maquette/maquette-p720.mp4",
+     "fiche": "sections/agence-ae-maquette/maquette.json",
+     "en_ligne": "https://agence-ae-maquette.vercel.app"
+    },
+    {
+     "page": "convictions",
+     "role": "ouverture",
+     "id": "agence-ae-maquette/convictions-debut",
+     "note_section": 5,
+     "titre": "40 % des émissions de gaz à effet de serre viennent du bâtiment",
+     "capture": "medias/agence-ae-maquette/convictions-debut-p1440.jpg",
+     "video": "medias/agence-ae-maquette/convictions-debut-p720.mp4",
+     "fiche": "sections/agence-ae-maquette/convictions-debut.json",
+     "en_ligne": "https://agence-ae-maquette.vercel.app/convictions"
+    },
+    {
+     "page": "realisations",
+     "role": "galerie",
+     "id": "agence-ae-maquette/realisations-tour",
+     "note_section": 5,
+     "titre": "Faites tourner les projets",
+     "capture": "medias/agence-ae-maquette/realisations-tour-p1440.jpg",
+     "video": "medias/agence-ae-maquette/realisations-tour-p720.mp4",
+     "fiche": "sections/agence-ae-maquette/realisations-tour.json",
+     "en_ligne": "https://agence-ae-maquette.vercel.app/realisations"
+    }
+   ],
+   "cases": [
+    {
+     "page": "accueil",
+     "role": "étapes",
+     "id": "agence-ae-maquette/maquette",
+     "note_section": 5,
+     "titre": "Une maison bois se monte en quatre temps",
+     "capture": "medias/agence-ae-maquette/maquette-p1440.jpg",
+     "video": "medias/agence-ae-maquette/maquette-p720.mp4",
+     "fiche": "sections/agence-ae-maquette/maquette.json",
+     "en_ligne": "https://agence-ae-maquette.vercel.app"
+    },
+    {
+     "moment": true,
+     "capture": "moments/agence-ae-maquette/debut-1.jpg",
+     "legende": "le moment · 1/2"
+    },
+    {
+     "moment": true,
+     "capture": "moments/agence-ae-maquette/debut-2.jpg",
+     "legende": "le moment · 2/2"
+    },
+    {
+     "page": "convictions",
+     "role": "ouverture",
+     "id": "agence-ae-maquette/convictions-debut",
+     "note_section": 5,
+     "titre": "40 % des émissions de gaz à effet de serre viennent du bâtiment",
+     "capture": "medias/agence-ae-maquette/convictions-debut-p1440.jpg",
+     "video": "medias/agence-ae-maquette/convictions-debut-p720.mp4",
+     "fiche": "sections/agence-ae-maquette/convictions-debut.json",
+     "en_ligne": "https://agence-ae-maquette.vercel.app/convictions"
+    },
+    {
+     "page": "realisations",
+     "role": "galerie",
+     "id": "agence-ae-maquette/realisations-tour",
+     "note_section": 5,
+     "titre": "Faites tourner les projets",
+     "capture": "medias/agence-ae-maquette/realisations-tour-p1440.jpg",
+     "video": "medias/agence-ae-maquette/realisations-tour-p720.mp4",
+     "fiche": "sections/agence-ae-maquette/realisations-tour.json",
+     "en_ligne": "https://agence-ae-maquette.vercel.app/realisations"
+    }
+   ]
+  },
+  {
+   "rang": 3,
+   "maquette": "chateau-haut-piquat-maquette",
+   "client": "château viticole en Lussac Saint-Émilion : vins, boutique en ligne, visites et événements, site bilingue",
+   "metier": "château viticole, vigneron",
+   "pourquoi": "Château viticole : calcaire et argile, Fraunces, bouteilles sur blocs de pierre, coupe géologique, boutique filtrable.",
+   "proche": [],
+   "lumiere": "mixte",
+   "note_maquette": 86,
+   "en_ligne": "https://chateau-haut-piquat-maquette.vercel.app",
+   "moment": {
+    "nom": "Sous la vigne, le calcaire",
+    "famille": "derriere-dessous",
+    "famille_2": null,
+    "forme": "defilement",
+    "voit": "Le visiteur descend en défilant le long d'une coupe du sol, du feuillage de la vigne aux couches de calcaire.",
+    "comprend": "Il comprend le terroir par ce qu'on ne voit pas : 39 à 79 m de calcaire à astéries, cotes de profondeur à l'appui.",
+    "ensuite": "Il peut ensuite visiter la cave et la boutique.",
+    "mecanique": "longue coupe épinglée, rendu WebGL, cotes qui défilent",
+    "images": [
+     "moments/chateau-haut-piquat-maquette/terroir-1.jpg",
+     "moments/chateau-haut-piquat-maquette/terroir-2.jpg"
+    ],
+    "fiche": "sections/chateau-haut-piquat-maquette/terroir.json",
+    "video": "medias/chateau-haut-piquat-maquette/terroir-p720.mp4"
+   },
+   "vues": [
+    {
+     "page": "accueil",
+     "role": "ouverture",
+     "id": "chateau-haut-piquat-maquette/hero",
+     "note_section": 4,
+     "titre": "Château Haut-Piquat",
+     "capture": "medias/chateau-haut-piquat-maquette/hero-p1440.jpg",
+     "video": "medias/chateau-haut-piquat-maquette/hero-p720.mp4",
+     "fiche": "sections/chateau-haut-piquat-maquette/hero.json",
+     "en_ligne": "https://chateau-haut-piquat-maquette.vercel.app"
+    },
+    {
+     "page": "accueil",
+     "role": "manifeste",
+     "id": "chateau-haut-piquat-maquette/terroir",
+     "note_section": 5,
+     "titre": "Sous la vigne, le calcaireBeneath the vines, limestone",
+     "capture": "medias/chateau-haut-piquat-maquette/terroir-p1440.jpg",
+     "video": "medias/chateau-haut-piquat-maquette/terroir-p720.mp4",
+     "fiche": "sections/chateau-haut-piquat-maquette/terroir.json",
+     "en_ligne": "https://chateau-haut-piquat-maquette.vercel.app"
+    },
+    {
+     "page": "oenotourisme",
+     "role": "ouverture",
+     "id": "chateau-haut-piquat-maquette/oenotourisme-ohero",
+     "note_section": 5,
+     "titre": "Passer l’archeThrough the arch",
+     "capture": "medias/chateau-haut-piquat-maquette/oenotourisme-ohero-p1440.jpg",
+     "video": "medias/chateau-haut-piquat-maquette/oenotourisme-ohero-p720.mp4",
+     "fiche": "sections/chateau-haut-piquat-maquette/oenotourisme-ohero.json",
+     "en_ligne": "https://chateau-haut-piquat-maquette.vercel.app/oenotourisme"
+    },
+    {
+     "page": "vins",
+     "role": "produits",
+     "id": "chateau-haut-piquat-maquette/vins-cave",
+     "note_section": 5,
+     "titre": "Le tour de la caveA tour of the cellar",
+     "capture": "medias/chateau-haut-piquat-maquette/vins-cave-p1440.jpg",
+     "video": "medias/chateau-haut-piquat-maquette/vins-cave-p720.mp4",
+     "fiche": "sections/chateau-haut-piquat-maquette/vins-cave.json",
+     "en_ligne": "https://chateau-haut-piquat-maquette.vercel.app/vins"
+    }
+   ],
+   "cases": [
+    {
+     "page": "accueil",
+     "role": "ouverture",
+     "id": "chateau-haut-piquat-maquette/hero",
+     "note_section": 4,
+     "titre": "Château Haut-Piquat",
+     "capture": "medias/chateau-haut-piquat-maquette/hero-p1440.jpg",
+     "video": "medias/chateau-haut-piquat-maquette/hero-p720.mp4",
+     "fiche": "sections/chateau-haut-piquat-maquette/hero.json",
+     "en_ligne": "https://chateau-haut-piquat-maquette.vercel.app"
+    },
+    {
+     "moment": true,
+     "capture": "moments/chateau-haut-piquat-maquette/terroir-1.jpg",
+     "legende": "le moment · 1/2"
+    },
+    {
+     "moment": true,
+     "capture": "moments/chateau-haut-piquat-maquette/terroir-2.jpg",
+     "legende": "le moment · 2/2"
+    },
+    {
+     "page": "oenotourisme",
+     "role": "ouverture",
+     "id": "chateau-haut-piquat-maquette/oenotourisme-ohero",
+     "note_section": 5,
+     "titre": "Passer l’archeThrough the arch",
+     "capture": "medias/chateau-haut-piquat-maquette/oenotourisme-ohero-p1440.jpg",
+     "video": "medias/chateau-haut-piquat-maquette/oenotourisme-ohero-p720.mp4",
+     "fiche": "sections/chateau-haut-piquat-maquette/oenotourisme-ohero.json",
+     "en_ligne": "https://chateau-haut-piquat-maquette.vercel.app/oenotourisme"
+    },
+    {
+     "page": "vins",
+     "role": "produits",
+     "id": "chateau-haut-piquat-maquette/vins-cave",
+     "note_section": 5,
+     "titre": "Le tour de la caveA tour of the cellar",
+     "capture": "medias/chateau-haut-piquat-maquette/vins-cave-p1440.jpg",
+     "video": "medias/chateau-haut-piquat-maquette/vins-cave-p720.mp4",
+     "fiche": "sections/chateau-haut-piquat-maquette/vins-cave.json",
+     "en_ligne": "https://chateau-haut-piquat-maquette.vercel.app/vins"
+    }
+   ]
+  },
+  {
+   "rang": 4,
+   "maquette": "laure-polin-maquette",
+   "client": "sculptrice (ardoise taillée, bronze, pneu recyclé), atelier à Bagnolet, vente d'œuvres",
+   "metier": "sculptrice",
+   "pourquoi": "Sculptrice : sombre et minimal, œuvres en grand, Cormorant Garamond.",
+   "proche": [
+    "activité proche"
+   ],
+   "lumiere": "sombre",
+   "note_maquette": 90,
+   "en_ligne": "https://laure-polin-maquette.vercel.app",
+   "moment": {
+    "nom": "L'œuvre qui se rassemble",
+    "famille": "matiere-vivante",
+    "famille_2": null,
+    "forme": "seul",
+    "voit": "Le visiteur voit chaque sculpture se rassembler depuis un nuage de poussière d'ardoise, sur un mur dont le relief suit son pointeur.",
+    "comprend": "Il comprend que la matière est le sujet de la sculptrice, avant de lire un mot.",
+    "ensuite": "Il peut ensuite ouvrir l'œuvre affichée depuis son cartel.",
+    "mecanique": "particules WebGL (OGL) qui se rassemblent en image puis laissent la vraie photo, mur d'ardoise en lumière rasante",
+    "images": [
+     "moments/laure-polin-maquette/hero-1.jpg",
+     "moments/laure-polin-maquette/hero-2.jpg"
+    ],
+    "fiche": "sections/laure-polin-maquette/hero.json",
+    "video": "medias/laure-polin-maquette/hero-p720.mp4"
+   },
+   "vues": [
+    {
+     "page": "accueil",
+     "role": "ouverture",
+     "id": "laure-polin-maquette/hero",
+     "note_section": 5,
+     "titre": "Œuvres recomposées en poussière d'ardoise",
+     "capture": "medias/laure-polin-maquette/hero-p1440.jpg",
+     "video": "medias/laure-polin-maquette/hero-p720.mp4",
+     "fiche": "sections/laure-polin-maquette/hero.json",
+     "en_ligne": "https://laure-polin-maquette.vercel.app"
+    },
+    {
+     "page": "accueil",
+     "role": "manifeste",
+     "id": "laure-polin-maquette/manifeste",
+     "note_section": 4,
+     "titre": "Manifeste au portrait collant",
+     "capture": "medias/laure-polin-maquette/manifeste-p1440.jpg",
+     "video": "medias/laure-polin-maquette/manifeste-p720.mp4",
+     "fiche": "sections/laure-polin-maquette/manifeste.json",
+     "en_ligne": "https://laure-polin-maquette.vercel.app"
+    },
+    {
+     "page": "oeuvre",
+     "role": "ouverture",
+     "id": "laure-polin-maquette/oeuvre-fiche-entree",
+     "note_section": 3,
+     "titre": "Entrée de la fiche d'œuvre",
+     "capture": "medias/laure-polin-maquette/oeuvre-fiche-entree-p1440.jpg",
+     "video": null,
+     "fiche": "sections/laure-polin-maquette/oeuvre-fiche-entree.json",
+     "en_ligne": "https://laure-polin-maquette.vercel.app/oeuvre"
+    },
+    {
+     "page": "salle",
+     "role": "galerie",
+     "id": "laure-polin-maquette/salle-salle-zone",
+     "note_section": 4,
+     "titre": "Salle horizontale à l'échelle",
+     "capture": "medias/laure-polin-maquette/salle-salle-zone-p1440.jpg",
+     "video": "medias/laure-polin-maquette/salle-salle-zone-p720.mp4",
+     "fiche": "sections/laure-polin-maquette/salle-salle-zone.json",
+     "en_ligne": "https://laure-polin-maquette.vercel.app/salle"
+    }
+   ],
+   "cases": [
+    {
+     "page": "accueil",
+     "role": "manifeste",
+     "id": "laure-polin-maquette/manifeste",
+     "note_section": 4,
+     "titre": "Manifeste au portrait collant",
+     "capture": "medias/laure-polin-maquette/manifeste-p1440.jpg",
+     "video": "medias/laure-polin-maquette/manifeste-p720.mp4",
+     "fiche": "sections/laure-polin-maquette/manifeste.json",
+     "en_ligne": "https://laure-polin-maquette.vercel.app"
+    },
+    {
+     "moment": true,
+     "capture": "moments/laure-polin-maquette/hero-1.jpg",
+     "legende": "le moment · 1/2"
+    },
+    {
+     "moment": true,
+     "capture": "moments/laure-polin-maquette/hero-2.jpg",
+     "legende": "le moment · 2/2"
+    },
+    {
+     "page": "oeuvre",
+     "role": "ouverture",
+     "id": "laure-polin-maquette/oeuvre-fiche-entree",
+     "note_section": 3,
+     "titre": "Entrée de la fiche d'œuvre",
+     "capture": "medias/laure-polin-maquette/oeuvre-fiche-entree-p1440.jpg",
+     "video": null,
+     "fiche": "sections/laure-polin-maquette/oeuvre-fiche-entree.json",
+     "en_ligne": "https://laure-polin-maquette.vercel.app/oeuvre"
+    },
+    {
+     "page": "salle",
+     "role": "galerie",
+     "id": "laure-polin-maquette/salle-salle-zone",
+     "note_section": 4,
+     "titre": "Salle horizontale à l'échelle",
+     "capture": "medias/laure-polin-maquette/salle-salle-zone-p1440.jpg",
+     "video": "medias/laure-polin-maquette/salle-salle-zone-p720.mp4",
+     "fiche": "sections/laure-polin-maquette/salle-salle-zone.json",
+     "en_ligne": "https://laure-polin-maquette.vercel.app/salle"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,13 @@
+{
+  "nom": "Bleu de tirage",
+  "client": "concept-plan-3d",
+  "ambiance": "calm, precise, reassuring",
+  "palette": "deep prussian blue, off-white tracing paper, pencil graphite, a touch of warm yellow",
+  "lumiere": "soft north daylight from a large window",
+  "matieres": "tracing paper, matte drawing paper, pale birch plywood, graphite",
+  "saison": "an early spring morning",
+  "lieu": "a quiet design office",
+  "sujet": "a drafting table",
+  "lieux_reels": ["Cestas", "Bordeaux", "Caudéran", "Carbon Blanc", "Villenave d'Ornon", "Camblanes-et-Meynac", "Bergerac", "Saint-Médard-en-Jalles", "Montussan", "Gradignan", "Eysines", "Gujan-Mestras", "Beautiran", "Pessac", "Mérignac", "Canéjan", "Léognan", "Saint-Laurent-d'Arce", "Ayguemorte-les-Graves", "Argenton", "Saint-Germain-du-Puch", "Arcachon", "Gironde"],
+  "lieu_du_client": []
+}

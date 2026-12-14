@@ -1,0 +1,282 @@
+<!doctype html>
+<html lang="fr" data-v="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Plans et permis de construire · Concept Plan 3D</title>
+<meta name="description" content="Déclaration préalable ou permis de construire : les seuils, les pièces d&#39;un vrai dossier et les questions fréquentes.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://concept-plan-3d-maquette.vercel.app/plans-permis">
+<style>:root{--fond:#12305a;--texte:#ffffff;--voile-fond:#12305a;--ouverture-fond:#12305a;--menu-fond:#12305a}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<link rel="preload" href="/assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/schibsted.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=1">
+<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<style>@font-face{font-family:'Archivo';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Schibsted Grotesk';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Archivo secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Schibsted secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}</style>
+<link rel="modulepreload" href="/assets/js/site.js?v=1">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=1"></script>
+<meta name="theme-color" content="#12305a">
+<link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Concept Plan 3D">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Plans et permis de construire · Concept Plan 3D">
+<meta property="og:description" content="Déclaration préalable ou permis de construire : les seuils, les pièces d&#39;un vrai dossier et les questions fréquentes.">
+<meta property="og:url" content="https://concept-plan-3d-maquette.vercel.app/plans-permis">
+<meta property="og:image" content="https://concept-plan-3d-maquette.vercel.app/assets/partage/plans-permis-fr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Plans et permis : table à dessin et calques">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"HomeAndConstructionBusiness","name":"Concept Plan 3D","url":"https://concept-plan-3d-maquette.vercel.app/","telephone":"+33673166466","email":"contact@concept-plan-3d.fr","address":{"@type":"PostalAddress","postalCode":"33610","addressLocality":"Cestas","addressRegion":"Gironde","addressCountry":"FR"},"areaServed":["Cestas","Pessac","Mérignac","Canéjan","Léognan","Bordeaux Métropole","Bassin d'Arcachon","Gironde"],"description":"Bureau d'études à Cestas : plans 2D et 3D, permis de construire et déclarations préalables, accompagnement des projets de rénovation, d'extension et de surélévation de maisons en Gironde.","sameAs":["https://www.instagram.com/conceptplan3d","https://www.facebook.com/CONCEPTPLAN3D","https://www.tiktok.com/@conceptplan3d"]}</script>
+</head>
+<body id="haut">
+<div data-voile data-forme="glisse" aria-hidden="true"><div class="voile-contenu"><img src="/assets/images/logo-clair.svg" alt="" width="56" height="56"><span data-voile-libelle>Plans et permis</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <img class="ouverture-logo" src="/assets/images/logo-clair.svg" alt="" width="64" height="64" data-ouverture-objet>
+  <p class="ouverture-nom">Concept Plan 3D</p>
+  <span class="ouverture-trait"></span>
+  <p class="ouverture-ligne">Du premier trait à votre nouveau chez vous</p>
+</div>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/" aria-label="Concept Plan 3D" data-libelle="Accueil">
+      <img src="/assets/images/logo.svg" alt="" width="44" height="30"><span>Concept Plan 3D</span>
+    </a>
+    <nav data-nav aria-label="Navigation principale">
+      <ul><li><a href="/prestations" data-libelle="Prestations">Prestations</a></li><li><a href="/plans-permis" data-libelle="Plans et permis" aria-current="page">Plans et permis</a></li><li><a href="/realisations" data-libelle="Réalisations">Réalisations</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <a class="bouton" href="/contact#formulaire" data-libelle="Contact">Demander une étude</a>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil">Accueil</a></li><li style="--i:1"><a href="/prestations" class="menu-lien" data-libelle="Prestations">Prestations</a></li><li style="--i:2"><a href="/plans-permis" class="menu-lien" data-libelle="Plans et permis" aria-current="page">Plans et permis</a></li><li style="--i:3"><a href="/realisations" class="menu-lien" data-libelle="Réalisations">Réalisations</a></li><li style="--i:4"><a href="/contact" class="menu-lien" data-libelle="Contact">Contact</a></li></ul>
+  <p><a class="bouton" href="tel:+33673166466">Appeler 06 73 16 64 66</a></p>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="pp-ouv" id="debut">
+  <figure class="media pp-ouv-media" data-grok data-prioritaire data-fx="parallaxe" style="--cadrage:62% 50%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/grok/table-a-dessin-mobile-640.webp 640w, /assets/images/grok/table-a-dessin-mobile-1080.webp 1080w" sizes="100vw">
+    <img src="/assets/images/grok/table-a-dessin-1280.webp" srcset="/assets/images/grok/table-a-dessin-640.webp 640w, /assets/images/grok/table-a-dessin-1280.webp 1280w, /assets/images/grok/table-a-dessin-1920.webp 1920w" sizes="100vw" alt="" width="1280" height="720" fetchpriority="high" loading="eager" decoding="sync">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+  <svg class="pp-crayon" viewBox="0 0 400 260" aria-hidden="true" data-fx="trace" data-visuel><path d="M20 230H380M50 230V120L150 60L250 120V230M250 230V140H350V230M250 140H350"/><path d="M250 248H350M250 242V254M350 242V254"/></svg>
+  <div class="pp-ouv-texte fond-bleu" data-iris-centre>
+    <p class="surtitre">Plans et permis</p>
+    <h1 data-anime="lignes">Déclaration ou permis ?</h1>
+    <p class="masque-ecran-bas">Nous dessinons toutes les pièces graphiques de votre dossier et préparons vos démarches d&#39;urbanisme.</p>
+    <p class="p-actions"><a href="/contact#formulaire" class="bouton" data-libelle="Contact" data-action-principale>Préparer mon dossier</a> <a href="/#dossier" class="lien-fleche" data-libelle="Accueil">Tester mon projet</a></p>
+    <p class="ouv-info" data-info-cle><span class="pastille" aria-hidden="true"></span>Situation, masse, coupe, façades, insertion : le dossier complet</p>
+  </div>
+</section>
+<section class="bloc-section fond-papier" id="seuils">
+  <div class="conteneur">
+    <div class="section-tete"><h2 data-anime="lignes">Ce que dit la règle</h2><p data-anime>Tout dépend de la surface créée, de la zone de votre terrain et de la surface totale après travaux.</p></div>
+    <div class="seuils">
+      <div class="seuil-col">
+        <h3>En zone urbaine d&#39;un PLU</h3>
+        <div class="seuil"><p class="seuil-nom">Jusqu&#39;à 20 m²</p><div class="seuil-barre"><span class="dp" style="--l:100%" data-effet="barres-des-seuils">Déclaration préalable</span></div></div>
+        <div class="seuil"><p class="seuil-nom">De 20 à 40 m²</p><div class="seuil-barre"><span class="dp" style="--l:100%" data-effet="barres-des-seuils">Déclaration, ou permis au-delà de 150 m² au total</span></div></div>
+        <div class="seuil"><p class="seuil-nom">Plus de 40 m²</p><div class="seuil-barre"><span class="pc" style="--l:100%" data-effet="barres-des-seuils">Permis de construire</span></div></div>
+      </div>
+      <div class="seuil-col">
+        <h3>Ailleurs</h3>
+        <div class="seuil"><p class="seuil-nom">Jusqu&#39;à 20 m²</p><div class="seuil-barre"><span class="dp" style="--l:100%" data-effet="barres-des-seuils">Déclaration préalable</span></div></div>
+        <div class="seuil"><p class="seuil-nom">Plus de 20 m²</p><div class="seuil-barre"><span class="pc" style="--l:100%" data-effet="barres-des-seuils">Permis de construire</span></div></div>
+      </div>
+    </div>
+    <p class="seuil-archi" data-anime><strong>Au-delà de 150 m² au total après travaux, un architecte doit signer le permis.</strong></p>
+    <p class="seuil-source">Source : service-public.gouv.fr, fiche F36777, vérifiée le 11 décembre 2026. <a href="/#dossier" class="lien-fleche" data-libelle="Accueil">Tester mon projet sur la maison dessinée</a></p>
+  </div>
+</section>
+<section class="bloc-section fond-bleu" id="dossier-permis">
+  <div class="conteneur">
+    <div class="section-tete">
+      <p class="surtitre">Exemple d&#39;un vrai dossier</p>
+      <h2 data-anime="lignes">Un permis, planche par planche</h2>
+      <p data-anime>Les pièces d&#39;un permis de construire préparé par le bureau. Ouvrez une planche pour la voir en grand.</p>
+    </div>
+    <ul class="planches">
+      <li id="planche-1" data-effet="planches-qui-s-etalent"><button type="button" class="planche-bouton" data-planche="0" aria-label="Ouvrir la planche : PCMI 1, Plan de situation">
+        <figure class="media " style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/pcmi-1-640.webp" srcset="/assets/images/pcmi-1-480.webp 480w, /assets/images/pcmi-1-640.webp 640w" sizes="(max-width: 1000px) 45vw, 22vw" alt="" width="640" height="457" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <span class="planche-code">PCMI 1</span><span class="planche-titre">Plan de situation</span><span class="planche-texte">Le terrain sur le cadastre et dans sa commune.</span>
+      </button></li><li id="planche-2" data-effet="planches-qui-s-etalent"><button type="button" class="planche-bouton" data-planche="1" aria-label="Ouvrir la planche : PCMI 2, Plan de masse, état des lieux">
+        <figure class="media " style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/pcmi-2-0-640.webp" srcset="/assets/images/pcmi-2-0-480.webp 480w, /assets/images/pcmi-2-0-640.webp 640w" sizes="(max-width: 1000px) 45vw, 22vw" alt="" width="640" height="457" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <span class="planche-code">PCMI 2</span><span class="planche-titre">Plan de masse, état des lieux</span><span class="planche-texte">Ce qui existe aujourd&#39;hui sur la parcelle.</span>
+      </button></li><li id="planche-3" data-effet="planches-qui-s-etalent"><button type="button" class="planche-bouton" data-planche="2" aria-label="Ouvrir la planche : PCMI 2, Plan de masse, projet">
+        <figure class="media " style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/pcmi-2-1-640.webp" srcset="/assets/images/pcmi-2-1-480.webp 480w, /assets/images/pcmi-2-1-640.webp 640w" sizes="(max-width: 1000px) 45vw, 22vw" alt="" width="640" height="457" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <span class="planche-code">PCMI 2</span><span class="planche-titre">Plan de masse, projet</span><span class="planche-texte">Ce qui sera construit, coté et orienté.</span>
+      </button></li><li id="planche-4" data-effet="planches-qui-s-etalent"><button type="button" class="planche-bouton" data-planche="3" aria-label="Ouvrir la planche : PCMI 3, Coupe du terrain">
+        <figure class="media " style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/pcmi-3-640.webp" srcset="/assets/images/pcmi-3-480.webp 480w, /assets/images/pcmi-3-640.webp 640w" sizes="(max-width: 1000px) 45vw, 22vw" alt="" width="640" height="457" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <span class="planche-code">PCMI 3</span><span class="planche-titre">Coupe du terrain</span><span class="planche-texte">La maison dans la pente, du sol au faîtage.</span>
+      </button></li><li id="planche-5" data-effet="planches-qui-s-etalent"><button type="button" class="planche-bouton" data-planche="4" aria-label="Ouvrir la planche : PCMI 4, Notice descriptive">
+        <figure class="media " style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/pcmi-4-640.webp" srcset="/assets/images/pcmi-4-480.webp 480w, /assets/images/pcmi-4-640.webp 640w" sizes="(max-width: 1000px) 45vw, 22vw" alt="" width="640" height="457" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <span class="planche-code">PCMI 4</span><span class="planche-titre">Notice descriptive</span><span class="planche-texte">Le terrain, le projet, les matériaux et les couleurs.</span>
+      </button></li><li id="planche-6" data-effet="planches-qui-s-etalent"><button type="button" class="planche-bouton" data-planche="5" aria-label="Ouvrir la planche : PCMI 5, Façades et toitures">
+        <figure class="media " style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/pcmi-5-640.webp" srcset="/assets/images/pcmi-5-480.webp 480w, /assets/images/pcmi-5-640.webp 640w" sizes="(max-width: 1000px) 45vw, 22vw" alt="" width="640" height="457" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <span class="planche-code">PCMI 5</span><span class="planche-titre">Façades et toitures</span><span class="planche-texte">Chaque façade dessinée, avant et après.</span>
+      </button></li><li id="planche-7" data-effet="planches-qui-s-etalent"><button type="button" class="planche-bouton" data-planche="6" aria-label="Ouvrir la planche : PCMI 6, Insertion graphique">
+        <figure class="media " style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/pcmi-6-640.webp" srcset="/assets/images/pcmi-6-480.webp 480w, /assets/images/pcmi-6-640.webp 640w" sizes="(max-width: 1000px) 45vw, 22vw" alt="" width="640" height="457" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <span class="planche-code">PCMI 6</span><span class="planche-titre">Insertion graphique</span><span class="planche-texte">Le projet dans son environnement réel.</span>
+      </button></li><li id="planche-8" data-effet="planches-qui-s-etalent"><button type="button" class="planche-bouton" data-planche="7" aria-label="Ouvrir la planche : PCMI 7 et 8, Photos de l&#39;environnement">
+        <figure class="media " style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/pcmi-7-640.webp" srcset="/assets/images/pcmi-7-480.webp 480w, /assets/images/pcmi-7-640.webp 640w" sizes="(max-width: 1000px) 45vw, 22vw" alt="" width="640" height="457" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <span class="planche-code">PCMI 7 et 8</span><span class="planche-titre">Photos de l&#39;environnement</span><span class="planche-texte">Le terrain vu de près, puis de loin.</span>
+      </button></li>
+    </ul>
+  </div>
+  <div class="visionneuse" data-visionneuse data-recouvrement role="dialog" aria-modal="true" aria-label="Un permis, planche par planche" hidden>
+    <div class="visionneuse-haut"><p data-visionneuse-titre></p><button type="button" data-visionneuse-fermer>Fermer</button></div>
+    <div class="visionneuse-scene" data-visionneuse-scene></div>
+    <div class="visionneuse-bas"><button type="button" data-visionneuse-pas="-1" aria-label="Planche précédente">←</button><button type="button" data-visionneuse-pas="1" aria-label="Planche suivante">→</button></div>
+  </div>
+  <template data-planches>[{"src":"/assets/images/pcmi-1-640.webp","titre":"PCMI 1 · Plan de situation"},{"src":"/assets/images/pcmi-2-0-640.webp","titre":"PCMI 2 · Plan de masse, état des lieux"},{"src":"/assets/images/pcmi-2-1-640.webp","titre":"PCMI 2 · Plan de masse, projet"},{"src":"/assets/images/pcmi-3-640.webp","titre":"PCMI 3 · Coupe du terrain"},{"src":"/assets/images/pcmi-4-640.webp","titre":"PCMI 4 · Notice descriptive"},{"src":"/assets/images/pcmi-5-640.webp","titre":"PCMI 5 · Façades et toitures"},{"src":"/assets/images/pcmi-6-640.webp","titre":"PCMI 6 · Insertion graphique"},{"src":"/assets/images/pcmi-7-640.webp","titre":"PCMI 7 et 8 · Photos de l'environnement"}]</template>
+</section>
+<section class="bloc-section fond-papier" id="surfaces">
+  <div class="conteneur">
+    <div class="section-tete">
+      <p class="surtitre">Dossiers déposés</p>
+      <h2 data-anime="lignes">Quelques surfaces dessinées</h2>
+      <p data-anime>Des maisons, une surélévation, une salle de sport : chaque chiffre vient d&#39;un dossier du bureau.</p>
+    </div>
+    <ul class="surfaces" data-anime="cascade">
+      <li class="surface"><span class="surface-valeur">127,73<small>m²</small></span><span>Maison individuelle avec étage, surface habitable</span></li><li class="surface"><span class="surface-valeur">267,34<small>m²</small></span><span>Maison individuelle avec étage</span></li><li class="surface"><span class="surface-valeur">56,22<small>m²</small></span><span>Ajoutés par une surélévation</span></li><li class="surface"><span class="surface-valeur">192,28<small>m²</small></span><span>Maison individuelle</span></li><li class="surface"><span class="surface-valeur">383,42<small>m²</small></span><span>Salle de sport, avec 42,75 m² de cabinets médicaux</span></li><li class="surface"><span class="surface-valeur">108,86<small>m²</small></span><span>Maison individuelle</span></li>
+    </ul>
+    <div class="surfaces-docs">
+      <figure class="media " data-fx="zoom" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/dossier-ayguemorte-640.webp" srcset="/assets/images/dossier-ayguemorte-480.webp 480w, /assets/images/dossier-ayguemorte-640.webp 640w" sizes="(max-width: 760px) 50vw, 40vw" alt="Plan intérieur · Ayguemorte-les-Graves" width="640" height="427" loading="lazy" decoding="async">
+  </picture><figcaption class="media-legende">Plan intérieur · Ayguemorte-les-Graves</figcaption>
+</figure>
+      <figure class="media " data-fx="zoom" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/dossier-eysines-640.webp" srcset="/assets/images/dossier-eysines-480.webp 480w, /assets/images/dossier-eysines-640.webp 640w" sizes="(max-width: 760px) 50vw, 40vw" alt="Projet de permis · Eysines" width="640" height="426" loading="lazy" decoding="async">
+  </picture><figcaption class="media-legende">Projet de permis · Eysines</figcaption>
+</figure>
+    </div>
+  </div>
+</section>
+<section class="bloc-section fond-bleu" id="faq">
+  <div class="conteneur">
+    <div class="section-tete"><h2 data-anime="lignes">Vos questions</h2></div>
+    <div class="faq-liste" data-anime="cascade">
+      <details class="faq-item"><summary>Qu&#39;est-ce qui distingue Concept Plan 3D ?</summary><p>Un interlocuteur unique pour votre maison individuelle : construction, rénovation, extension ou surélévation. Nous concevons les plans 2D et 3D, préparons les démarches et le permis de construire, puis vous mettons en relation avec des professionnels qualifiés.</p></details><details class="faq-item"><summary>Où intervenez-vous ?</summary><p>Depuis Cestas : Pessac, Mérignac, Canéjan, Léognan, toute Bordeaux Métropole, le Bassin d&#39;Arcachon et la Gironde. Nous étudions l&#39;aménagement, cherchons la solution adaptée à votre maison et vérifions les règles d&#39;urbanisme de votre commune.</p></details><details class="faq-item"><summary>Combien coûte une extension ?</summary><p>Le coût dépend de la surface, du type de construction, des matériaux, des finitions et de la nature du projet. Les fondations, le raccordement à l&#39;existant, l&#39;isolation et la toiture pèsent aussi. Chaque projet fait l&#39;objet d&#39;une estimation sur mesure.</p></details><details class="faq-item"><summary>Combien coûte une surélévation ?</summary><p>Surélever, c&#39;est rehausser tout ou partie de la toiture pour créer un étage sans agrandir l&#39;emprise au sol. Il faut étudier la capacité portante du bâtiment, la hauteur autorisée par le PLU et la place de l&#39;escalier. Le coût dépend de la dépose de la toiture, des renforts éventuels et de la création du niveau.</p></details><details class="faq-item"><summary>Et une charpente métallique ?</summary><p>Elle convient aux bâtiments industriels, entrepôts, hangars agricoles, ateliers et locaux professionnels. Son coût dépend de la superficie, de la hauteur, des portées, des charges, des réseaux et des équipements : bardage, couverture, isolation, menuiseries.</p></details><details class="faq-item"><summary>Quelles pièces graphiques pour un permis ou une déclaration préalable ?</summary><p>Le plan de situation et le cadastre, les plans de masse, les plans de coupe, les plans des façades et des toitures, la notice architecturale, l&#39;insertion paysagère et les photos de l&#39;environnement. Elles permettent au service urbanisme de vérifier que votre projet respecte le PLU. Nous les réalisons toutes.</p></details>
+    </div>
+  </div>
+</section>
+<section class="appel-bande fond-papier" id="appel">
+  <div class="conteneur">
+    <div><h2 data-anime="lignes">Un terrain, une idée ?</h2><p>Envoyez-nous l&#39;adresse du projet et ce que vous imaginez.</p></div>
+    <p class="appel-actions" data-anime><a href="/contact#formulaire" class="bouton bouton--bleu" data-libelle="Contact">Préparer mon dossier</a> <a class="lien-fleche" href="tel:+33673166466">06 73 16 64 66</a></p>
+  </div>
+</section>
+</main>
+<footer class="pied" id="pied">
+  <div class="conteneur pied-grille">
+    <div>
+      <p class="pied-marque"><img src="/assets/images/logo.svg" alt="" width="58" height="40">Concept Plan 3D</p>
+      <p>Bureau d&#39;études · 33610 Cestas, Gironde<br><a href="tel:+33673166466">06 73 16 64 66</a><br><a href="mailto:contact@concept-plan-3d.fr">contact@concept-plan-3d.fr</a></p>
+      <p class="pied-legal">SIRET 814 547 204 00036</p>
+    </div>
+    <nav aria-label="Le site">
+      <p><strong>Le site</strong></p>
+      <ul><li><a href="/" data-libelle="Accueil">Accueil</a></li><li><a href="/prestations" data-libelle="Prestations">Prestations</a></li><li><a href="/plans-permis" data-libelle="Plans et permis" aria-current="page">Plans et permis</a></li><li><a href="/realisations" data-libelle="Réalisations">Réalisations</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div>
+      <p><strong>Suivre le bureau</strong></p>
+      <ul><li><a href="https://www.instagram.com/conceptplan3d" target="_blank" rel="noopener">Instagram</a></li><li><a href="https://www.facebook.com/CONCEPTPLAN3D" target="_blank" rel="noopener">Facebook</a></li><li><a href="https://www.tiktok.com/@conceptplan3d" target="_blank" rel="noopener">TikTok</a></li><li><a href="https://www.linkedin.com/in/jean-pierre-sanchez-3420a5193" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="#haut" data-sans-transition>Retour en haut</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="conteneur pied-bas"><p>Mentions légales&nbsp;: à compléter · Politique de confidentialité&nbsp;: à compléter</p><p>Maquette de démonstration : formulaires simulés, rien n&#39;est envoyé.</p><p>© Concept Plan 3D</p></div>
+</footer>
+<div data-barre-fixe>
+  <a class="bouton bouton--contour" href="tel:+33673166466">Appeler</a>
+  <a class="bouton" href="/contact#formulaire" data-libelle="Contact">Demander une étude</a>
+</div>
+</body>
+</html>

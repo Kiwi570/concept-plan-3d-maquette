@@ -1,0 +1,65 @@
+{
+ "piecesDp": [
+  "Plan de situation",
+  "Plan de masse",
+  "Coupe",
+  "Façades et toitures",
+  "Insertion",
+  "Photos"
+ ],
+ "piecesPc": [
+  "PCMI 1 · situation",
+  "PCMI 2 · masse",
+  "PCMI 3 · coupe",
+  "PCMI 4 · notice",
+  "PCMI 5 · façades",
+  "PCMI 6 · insertion",
+  "PCMI 7 et 8 · photos"
+ ],
+ "points_renovation": [
+  "L'existant étudié avant tout trait",
+  "Nouveaux aménagements dessinés en 2D et en 3D",
+  "Démarches d'urbanisme si l'aspect extérieur change"
+ ],
+ "points_extension": [
+  "Fondations et raccordement à l'existant",
+  "Isolation et toiture pensées avec la maison",
+  "Déclaration préalable ou permis selon la surface"
+ ],
+ "points_surelevation": [
+  "Capacité portante du bâtiment vérifiée",
+  "Hauteur autorisée par le PLU",
+  "Escalier, dépose de la toiture et renforts"
+ ],
+ "temps": [
+  "Étude",
+  "Conception",
+  "Réalisation"
+ ],
+ "etapes": [
+  {
+   "titre": "Étude de faisabilité",
+   "texte": "Anticiper les contraintes techniques et les règles d'urbanisme."
+  },
+  {
+   "titre": "Démarches d'urbanisme",
+   "texte": "Permis de construire ou déclaration préalable, préparés pour vous."
+  },
+  {
+   "titre": "Conception personnalisée",
+   "texte": "Des plans adaptés à vos besoins, à votre maison et à votre budget."
+  },
+  {
+   "titre": "Visualisation 3D",
+   "texte": "Voir votre futur logement avant de lancer les travaux."
+  },
+  {
+   "titre": "Entreprises partenaires",
+   "texte": "Une mise en relation avec des professionnels adaptés à votre projet."
+  },
+  {
+   "titre": "Budget et devis",
+   "texte": "Comparer les propositions pour décider en connaissance de cause."
+  }
+ ]
+}

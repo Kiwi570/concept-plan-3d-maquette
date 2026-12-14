@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="fr" data-v="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Contact · Concept Plan 3D, Cestas</title>
+<meta name="description" content="Demander une étude de faisabilité pour votre rénovation, extension ou surélévation en Gironde.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://concept-plan-3d-maquette.vercel.app/contact">
+<style>:root{--fond:#12305a;--texte:#ffffff;--voile-fond:#12305a;--ouverture-fond:#12305a;--menu-fond:#12305a}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<link rel="preload" href="/assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/schibsted.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=1">
+<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<style>@font-face{font-family:'Archivo';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Schibsted Grotesk';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Archivo secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Schibsted secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}</style>
+<link rel="modulepreload" href="/assets/js/site.js?v=1">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=1"></script>
+<meta name="theme-color" content="#12305a">
+<link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Concept Plan 3D">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Contact · Concept Plan 3D, Cestas">
+<meta property="og:description" content="Demander une étude de faisabilité pour votre rénovation, extension ou surélévation en Gironde.">
+<meta property="og:url" content="https://concept-plan-3d-maquette.vercel.app/contact">
+<meta property="og:image" content="https://concept-plan-3d-maquette.vercel.app/assets/partage/contact-fr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Contacter Concept Plan 3D">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"HomeAndConstructionBusiness","name":"Concept Plan 3D","url":"https://concept-plan-3d-maquette.vercel.app/","telephone":"+33673166466","email":"contact@concept-plan-3d.fr","address":{"@type":"PostalAddress","postalCode":"33610","addressLocality":"Cestas","addressRegion":"Gironde","addressCountry":"FR"},"areaServed":["Cestas","Pessac","Mérignac","Canéjan","Léognan","Bordeaux Métropole","Bassin d'Arcachon","Gironde"],"description":"Bureau d'études à Cestas : plans 2D et 3D, permis de construire et déclarations préalables, accompagnement des projets de rénovation, d'extension et de surélévation de maisons en Gironde.","sameAs":["https://www.instagram.com/conceptplan3d","https://www.facebook.com/CONCEPTPLAN3D","https://www.tiktok.com/@conceptplan3d"]}</script>
+</head>
+<body id="haut">
+<div data-voile data-forme="glisse" aria-hidden="true"><div class="voile-contenu"><img src="/assets/images/logo-clair.svg" alt="" width="56" height="56"><span data-voile-libelle>Contact</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <img class="ouverture-logo" src="/assets/images/logo-clair.svg" alt="" width="64" height="64" data-ouverture-objet>
+  <p class="ouverture-nom">Concept Plan 3D</p>
+  <span class="ouverture-trait"></span>
+  <p class="ouverture-ligne">Du premier trait à votre nouveau chez vous</p>
+</div>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/" aria-label="Concept Plan 3D" data-libelle="Accueil">
+      <img src="/assets/images/logo.svg" alt="" width="44" height="30"><span>Concept Plan 3D</span>
+    </a>
+    <nav data-nav aria-label="Navigation principale">
+      <ul><li><a href="/prestations" data-libelle="Prestations">Prestations</a></li><li><a href="/plans-permis" data-libelle="Plans et permis">Plans et permis</a></li><li><a href="/realisations" data-libelle="Réalisations">Réalisations</a></li><li><a href="/contact" data-libelle="Contact" aria-current="page">Contact</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <a class="bouton" href="/contact#formulaire" data-libelle="Contact">Demander une étude</a>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil">Accueil</a></li><li style="--i:1"><a href="/prestations" class="menu-lien" data-libelle="Prestations">Prestations</a></li><li style="--i:2"><a href="/plans-permis" class="menu-lien" data-libelle="Plans et permis">Plans et permis</a></li><li style="--i:3"><a href="/realisations" class="menu-lien" data-libelle="Réalisations">Réalisations</a></li><li style="--i:4"><a href="/contact" class="menu-lien" data-libelle="Contact" aria-current="page">Contact</a></li></ul>
+  <p><a class="bouton" href="tel:+33673166466">Appeler 06 73 16 64 66</a></p>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="c-ouv fond-bleu" id="debut">
+  <div class="c-ouv-texte">
+    <p class="surtitre">Contact</p>
+    <h1 data-anime="lignes">Parlons de votre maison.</h1>
+    <p class="masque-ecran-bas">Un appel ou quelques lignes suffisent pour démarrer l&#39;étude de faisabilité.</p>
+    <p class="p-actions"><a class="bouton" href="#formulaire" data-sans-transition data-action-principale>Écrire au bureau</a></p>
+    <ul class="coord" data-anime="cascade">
+      <li><span>Téléphone</span><a href="tel:+33673166466" data-info-cle>06 73 16 64 66</a></li>
+      <li><span>E-mail</span><a class="courriel" href="mailto:contact@concept-plan-3d.fr">contact@concept-plan-3d.fr</a></li>
+      <li><span>Bureau</span><strong>33610 Cestas, Gironde</strong></li>
+    </ul>
+  </div>
+  <figure class="media c-ouv-media" data-prioritaire data-iris-centre data-fx="parallaxe" style="--cadrage:50% 40%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/contact-ouverture-mobile-640.webp 640w, /assets/images/contact-ouverture-mobile-1080.webp 1080w" sizes="(max-width: 760px) 100vw, 42vw">
+    <img src="/assets/images/contact-ouverture-1280.webp" srcset="/assets/images/contact-ouverture-640.webp 640w, /assets/images/contact-ouverture-1280.webp 1280w, /assets/images/contact-ouverture-1920.webp 1920w" sizes="(max-width: 760px) 100vw, 42vw" alt="Charpente bois d&#39;une surélévation sous le ciel bleu" width="1280" height="960" fetchpriority="high" loading="eager" decoding="sync">
+  </picture>
+</figure>
+</section>
+<section class="bloc-section fond-papier" id="formulaire">
+  <div class="conteneur contact-grille">
+    <div>
+      <h2 data-anime="lignes">Votre projet</h2>
+      <p data-anime>Tous les champs ne sont pas obligatoires : dites-nous ce que vous savez.</p>
+      <form data-formulaire class="formulaire" action="#" novalidate>
+        <p class="depuis-outil" data-depuis-outil hidden>Repris de la maison dessinée de l&#39;accueil : vérifiez et complétez.</p>
+        <div class="champ"><label for="f-nom">Nom</label><input id="f-nom" name="nom" autocomplete="family-name" required></div>
+        <div class="champ"><label for="f-prenom">Prénom</label><input id="f-prenom" name="prenom" autocomplete="given-name"></div>
+        <div class="champ"><label for="f-email">E-mail</label><input id="f-email" name="email" type="email" autocomplete="email" required></div>
+        <div class="champ"><label for="f-tel">Téléphone</label><input id="f-tel" name="tel" type="tel" autocomplete="tel"></div>
+        <div class="champ"><label for="f-commune">Commune du projet</label><input id="f-commune" name="commune" autocomplete="address-level2"></div>
+        <div class="champ"><label for="f-type">Type de projet</label><select id="f-type" name="type"><option value="construction">Construction</option><option value="renovation">Rénovation</option><option value="extension" selected>Extension</option><option value="surelevation">Surélévation</option></select></div>
+        <div class="champ"><label for="f-surface">Surface envisagée (m²)</label><input id="f-surface" name="surface" type="number" inputmode="numeric" min="1" max="2000"></div>
+        <div class="champ"><label for="f-existant">Surface de la maison aujourd&#39;hui (m²)</label><input id="f-existant" name="existant" type="number" inputmode="numeric" min="1" max="2000"></div>
+        <div class="champ large"><label for="f-zone">Terrain en zone urbaine d&#39;un PLU</label><select id="f-zone" name="zone"><option value="inconnu" selected>Je ne sais pas</option><option value="u">Oui</option><option value="hors">Non</option></select></div>
+        <div class="champ large"><label for="f-message">Votre projet en quelques mots</label><textarea id="f-message" name="message" rows="5" required></textarea></div>
+        <p class="mention-donnees large">Vos informations servent seulement à vous recontacter au sujet de votre projet. Politique de confidentialité : à compléter.</p>
+        <p class="large"><button type="submit" class="bouton bouton--bleu">Envoyer ma demande</button></p>
+        <p data-message-envoi role="status" tabindex="-1" hidden></p>
+      </form>
+    </div>
+    <aside>
+      <h2 class="h3-like" data-anime="lignes">Zone d&#39;intervention</h2>
+      <p>Depuis Cestas : Pessac, Mérignac, Canéjan, Léognan, Bordeaux Métropole, le Bassin d&#39;Arcachon et toute la Gironde.</p>
+      <div class="zone-carte"><svg class="carte " viewBox="0 0 549 480" aria-hidden="true" focusable="false" data-fx="trace" data-visuel>
+  <g class="carte-quadrillage"><line x1="55" y1="0" x2="55" y2="480"/><line x1="110" y1="0" x2="110" y2="480"/><line x1="165" y1="0" x2="165" y2="480"/><line x1="220" y1="0" x2="220" y2="480"/><line x1="275" y1="0" x2="275" y2="480"/><line x1="330" y1="0" x2="330" y2="480"/><line x1="385" y1="0" x2="385" y2="480"/><line x1="440" y1="0" x2="440" y2="480"/><line x1="495" y1="0" x2="495" y2="480"/><line x1="0" y1="55" x2="549" y2="55"/><line x1="0" y1="110" x2="549" y2="110"/><line x1="0" y1="165" x2="549" y2="165"/><line x1="0" y1="220" x2="549" y2="220"/><line x1="0" y1="275" x2="549" y2="275"/><line x1="0" y1="330" x2="549" y2="330"/><line x1="0" y1="385" x2="549" y2="385"/><line x1="0" y1="440" x2="549" y2="440"/></g>
+  <path class="carte-cote" data-fx-trait d="M82 0 L72.1 18 L48.1 68 L43.8 128 L39.6 188 L33.9 248 L26.9 308 L19.8 368 L17.5 394"/><path class="carte-cote" data-fx-trait d="M31.1 408 L24 448 L19.8 480"/>
+  <path class="carte-bassin" data-fx-trait d="M18.4 393.6 L33.9 372 L50.9 352 L76.4 356 L84.8 380 L67.9 396 L45.2 404 L31.1 408 Z"/>
+  <path class="carte-eau carte-eau--large" data-fx-trait d="M72.1 18 L101.8 68 L141.4 128 L172.5 188 L198 228 L213.5 234"/>
+  <path class="carte-eau" data-fx-trait d="M213.5 234 L219.2 268 L217.8 304 L226.2 328 L248.9 360 L288.5 388 L336.5 412 L373.3 420 L415.7 448"/><path class="carte-eau" data-fx-trait d="M213.5 234 L246 252 L274.3 268 L305.4 282 L356.3 296 L415.7 312 L472.3 308 L509.9 306.8 L548.6 300"/>
+  <text class="carte-nom carte-nom--ocean" x="16.4" y="304" transform="rotate(-88 16.4 304)">Océan Atlantique</text>
+  <text class="carte-nom" x="73.5" y="426">Bassin d&#39;Arcachon</text>
+  <text class="carte-nom" x="294.1" y="392">Garonne</text>
+  <text class="carte-nom" x="395.9" y="268">Dordogne</text>
+  <g class="carte-bureau" transform="translate(180.7 350.8)"><g class="carte-bureau-onde" data-effet="onde-depuis-cestas"><circle r="22"/></g><rect x="-6" y="-6" width="12" height="12" transform="rotate(45)"/></g>
+</svg></div>
+    </aside>
+  </div>
+</section>
+</main>
+<footer class="pied" id="pied">
+  <div class="conteneur pied-grille">
+    <div>
+      <p class="pied-marque"><img src="/assets/images/logo.svg" alt="" width="58" height="40">Concept Plan 3D</p>
+      <p>Bureau d&#39;études · 33610 Cestas, Gironde<br><a href="tel:+33673166466">06 73 16 64 66</a><br><a href="mailto:contact@concept-plan-3d.fr">contact@concept-plan-3d.fr</a></p>
+      <p class="pied-legal">SIRET 814 547 204 00036</p>
+    </div>
+    <nav aria-label="Le site">
+      <p><strong>Le site</strong></p>
+      <ul><li><a href="/" data-libelle="Accueil">Accueil</a></li><li><a href="/prestations" data-libelle="Prestations">Prestations</a></li><li><a href="/plans-permis" data-libelle="Plans et permis">Plans et permis</a></li><li><a href="/realisations" data-libelle="Réalisations">Réalisations</a></li><li><a href="/contact" data-libelle="Contact" aria-current="page">Contact</a></li></ul>
+    </nav>
+    <div>
+      <p><strong>Suivre le bureau</strong></p>
+      <ul><li><a href="https://www.instagram.com/conceptplan3d" target="_blank" rel="noopener">Instagram</a></li><li><a href="https://www.facebook.com/CONCEPTPLAN3D" target="_blank" rel="noopener">Facebook</a></li><li><a href="https://www.tiktok.com/@conceptplan3d" target="_blank" rel="noopener">TikTok</a></li><li><a href="https://www.linkedin.com/in/jean-pierre-sanchez-3420a5193" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="#haut" data-sans-transition>Retour en haut</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="conteneur pied-bas"><p>Mentions légales&nbsp;: à compléter · Politique de confidentialité&nbsp;: à compléter</p><p>Maquette de démonstration : formulaires simulés, rien n&#39;est envoyé.</p><p>© Concept Plan 3D</p></div>
+</footer>
+<div data-barre-fixe>
+  <a class="bouton bouton--contour" href="tel:+33673166466">Appeler</a>
+  <a class="bouton" href="/contact#formulaire" data-libelle="Contact">Demander une étude</a>
+</div>
+</body>
+</html>

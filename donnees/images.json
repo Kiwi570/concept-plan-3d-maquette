@@ -1,0 +1,3040 @@
+{
+  "logo": {
+    "nom": "logo",
+    "source": "recu/site/concept-plan-3d-recu/logo-2.png",
+    "role": "logo",
+    "alt": "Concept Plan 3D",
+    "grok": false,
+    "mention": null,
+    "beaute": null,
+    "empreinte": "839f5b7209f1de38",
+    "ratio": null,
+    "largeurs": [
+      240,
+      480
+    ],
+    "mobile": null,
+    "cadrage": null,
+    "sujet": null,
+    "zones_calmes": null,
+    "zone_texte": null,
+    "recadrage": null,
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "logo-240.webp",
+      "logo-480.webp"
+    ],
+    "poids": {
+      "logo-240.webp": 3866,
+      "logo-480.webp": 7728
+    },
+    "media": "c.media({ nom: 'logo', alt: \"Concept Plan 3D\", sizes: '240px' })"
+  },
+  "accueil-pool-house": {
+    "nom": "accueil-pool-house",
+    "source": "recu/site/concept-plan-3d-recu/construction-pool-house-saint.png",
+    "role": "ouverture",
+    "alt": "Visuel 3D d'une maison et de son pool house au bord de la piscine, à Saint-Médard-en-Jalles",
+    "grok": false,
+    "mention": null,
+    "beaute": 5,
+    "empreinte": "c0056be8a7015b31",
+    "ratio": "3:2",
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "4:3",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "46% 64%"
+    },
+    "cadrage": "45% 60%",
+    "sujet": {
+      "x": 19.4,
+      "y": 40.1,
+      "l": 39.5,
+      "h": 46.7
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.21,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.2,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.14,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.12,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 98,
+      "width": 1464,
+      "height": 976,
+      "source": [
+        1464,
+        1074
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,31 fois (source de 1464 px après recadrage)"
+    ],
+    "fichiers": [
+      "accueil-pool-house-640.webp",
+      "accueil-pool-house-1280.webp",
+      "accueil-pool-house-1920.webp",
+      "accueil-pool-house-mobile-640.webp",
+      "accueil-pool-house-mobile-1080.webp"
+    ],
+    "poids": {
+      "accueil-pool-house-640.webp": 90548,
+      "accueil-pool-house-1280.webp": 307048,
+      "accueil-pool-house-1920.webp": 348252,
+      "accueil-pool-house-mobile-640.webp": 99948,
+      "accueil-pool-house-mobile-1080.webp": 250890
+    },
+    "media": "c.media({ nom: 'accueil-pool-house', alt: \"Visuel 3D d'une maison et de son pool house au bord de la piscine, à Saint-Médard-en-Jalles\", cadrage: '45% 60%', cadrageMobile: '46% 64%', sizes: '100vw', priorite: true })"
+  },
+  "v3d-eysines": {
+    "nom": "v3d-eysines",
+    "source": "recu/site/concept-plan-3d-recu/renovation-complete-piscine-eysines.jpg",
+    "role": "carte-service",
+    "alt": "Visuel 3D d'une maison rénovée avec piscine, à Eysines",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "93484ca8f7fa9048",
+    "ratio": "3:2",
+    "largeurs": [
+      480,
+      640,
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "62% 52%",
+    "sujet": {
+      "x": 35.3,
+      "y": 29,
+      "l": 64.7,
+      "h": 47.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.27,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.21,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.17,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.1,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 121,
+      "width": 1448,
+      "height": 965,
+      "source": [
+        1448,
+        1086
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "v3d-eysines-480.webp",
+      "v3d-eysines-640.webp",
+      "v3d-eysines-1168.webp"
+    ],
+    "poids": {
+      "v3d-eysines-480.webp": 40622,
+      "v3d-eysines-640.webp": 69338,
+      "v3d-eysines-1168.webp": 190508
+    },
+    "media": "c.media({ nom: 'v3d-eysines', alt: \"Visuel 3D d'une maison rénovée avec piscine, à Eysines\", cadrage: '62% 52%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '3 / 2' })"
+  },
+  "presta-etendre": {
+    "nom": "presta-etendre",
+    "source": "recu/site/concept-plan-3d-recu/facade-exterieure-extension-maison.jpg",
+    "role": "carte-service",
+    "alt": "Extension en cours d'enduit à Bordeaux Caudéran",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "09796029ac69cde0",
+    "ratio": "3:2",
+    "largeurs": [
+      480,
+      640,
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "44% 48%",
+    "sujet": {
+      "x": 19.6,
+      "y": 16,
+      "l": 50,
+      "h": 60.3
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.3,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.23,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.18,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.16,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1333,
+      "source": [
+        2000,
+        1500
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "presta-etendre-480.webp",
+      "presta-etendre-640.webp",
+      "presta-etendre-1168.webp"
+    ],
+    "poids": {
+      "presta-etendre-480.webp": 31850,
+      "presta-etendre-640.webp": 54606,
+      "presta-etendre-1168.webp": 161778
+    },
+    "media": "c.media({ nom: 'presta-etendre', alt: \"Extension en cours d'enduit à Bordeaux Caudéran\", cadrage: '44% 48%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '3 / 2' })"
+  },
+  "presta-surelever": {
+    "nom": "presta-surelever",
+    "source": "recu/site/concept-plan-3d-recu/surelevation-maison-carbon-blanc-2.png",
+    "role": "carte-service",
+    "alt": "Maison surélevée d'un étage à Carbon Blanc",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "b8fde9f886fc75c6",
+    "ratio": "3:2",
+    "largeurs": [
+      480,
+      640,
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "46% 50%",
+    "sujet": {
+      "x": 4,
+      "y": 23.4,
+      "l": 87.2,
+      "h": 64.3
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.66,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.24,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.22,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.16,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 82,
+      "width": 1448,
+      "height": 965,
+      "source": [
+        1448,
+        1086
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "presta-surelever-480.webp",
+      "presta-surelever-640.webp",
+      "presta-surelever-1168.webp"
+    ],
+    "poids": {
+      "presta-surelever-480.webp": 22086,
+      "presta-surelever-640.webp": 38884,
+      "presta-surelever-1168.webp": 118520
+    },
+    "media": "c.media({ nom: 'presta-surelever', alt: \"Maison surélevée d'un étage à Carbon Blanc\", cadrage: '46% 50%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '3 / 2' })"
+  },
+  "cb-depose": {
+    "nom": "cb-depose",
+    "source": "recu/site/concept-plan-3d-recu/debut-depose-tuiles-maison.jpg",
+    "role": "galerie",
+    "alt": "Carbon Blanc : la toiture d'origine est déposée",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "52c0108a0fd3e42b",
+    "ratio": "3:2",
+    "largeurs": [
+      480,
+      640,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "96% 68%",
+    "sujet": {
+      "x": 91.5,
+      "y": 55.3,
+      "l": 8.5,
+      "h": 44.1
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.88,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.41,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.37,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.35,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 167,
+      "width": 2000,
+      "height": 1333,
+      "source": [
+        2000,
+        1500
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "cb-depose-480.webp",
+      "cb-depose-640.webp",
+      "cb-depose-960.webp"
+    ],
+    "poids": {
+      "cb-depose-480.webp": 16618,
+      "cb-depose-640.webp": 28054,
+      "cb-depose-960.webp": 56360
+    },
+    "media": "c.media({ nom: 'cb-depose', alt: \"Carbon Blanc : la toiture d'origine est déposée\", cadrage: '96% 68%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 2' })"
+  },
+  "cb-levage": {
+    "nom": "cb-levage",
+    "source": "recu/site/concept-plan-3d-recu/levage-panneaux-ossature-bois.jpg",
+    "role": "galerie",
+    "alt": "Carbon Blanc : levage des panneaux d'ossature bois",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "4224c2804253c42f",
+    "ratio": "3:2",
+    "largeurs": [
+      480,
+      640,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "51% 41%",
+    "sujet": {
+      "x": 3,
+      "y": 17.8,
+      "l": 96.8,
+      "h": 62.8
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.34,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.31,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.17,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.02,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1333,
+      "source": [
+        2000,
+        1500
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "cb-levage-480.webp",
+      "cb-levage-640.webp",
+      "cb-levage-960.webp"
+    ],
+    "poids": {
+      "cb-levage-480.webp": 23512,
+      "cb-levage-640.webp": 36144,
+      "cb-levage-960.webp": 64342
+    },
+    "media": "c.media({ nom: 'cb-levage', alt: \"Carbon Blanc : levage des panneaux d'ossature bois\", cadrage: '51% 41%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 2' })"
+  },
+  "cb-charpente": {
+    "nom": "cb-charpente",
+    "source": "recu/site/concept-plan-3d-recu/installation-charpente-bois-nouvel.jpg",
+    "role": "galerie",
+    "alt": "Carbon Blanc : la charpente du nouvel étage",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "d49f524653b95b36",
+    "ratio": "3:2",
+    "largeurs": [
+      480,
+      640,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "64% 50%",
+    "sujet": {
+      "x": 48.3,
+      "y": 35.4,
+      "l": 46.4,
+      "h": 53.8
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.39,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.39,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.14,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.13,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 54,
+      "width": 2000,
+      "height": 1333,
+      "source": [
+        2000,
+        1500
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "cb-charpente-480.webp",
+      "cb-charpente-640.webp",
+      "cb-charpente-960.webp"
+    ],
+    "poids": {
+      "cb-charpente-480.webp": 29700,
+      "cb-charpente-640.webp": 48806,
+      "cb-charpente-960.webp": 96372
+    },
+    "media": "c.media({ nom: 'cb-charpente', alt: \"Carbon Blanc : la charpente du nouvel étage\", cadrage: '64% 50%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 2' })"
+  },
+  "cb-fini": {
+    "nom": "cb-fini",
+    "source": "recu/site/concept-plan-3d-recu/surelevation-maison-carbon-blanc.jpg",
+    "role": "galerie",
+    "alt": "Carbon Blanc : la maison avec son nouvel étage",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "cc18e5c90d0d0686",
+    "ratio": "3:2",
+    "largeurs": [
+      480,
+      640,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "48% 52%",
+    "sujet": {
+      "x": 0,
+      "y": 14,
+      "l": 80.1,
+      "h": 70.2
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.66,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.41,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.25,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.2,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 167,
+      "width": 2000,
+      "height": 1333,
+      "source": [
+        2000,
+        1500
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "cb-fini-480.webp",
+      "cb-fini-640.webp",
+      "cb-fini-960.webp"
+    ],
+    "poids": {
+      "cb-fini-480.webp": 16486,
+      "cb-fini-640.webp": 27636,
+      "cb-fini-960.webp": 55566
+    },
+    "media": "c.media({ nom: 'cb-fini', alt: \"Carbon Blanc : la maison avec son nouvel étage\", cadrage: '48% 52%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 2' })"
+  },
+  "real-carbon-blanc": {
+    "nom": "real-carbon-blanc",
+    "source": "recu/site/concept-plan-3d-recu/facade-avant-maison-surelevee.png",
+    "role": "galerie",
+    "alt": "Façade de la maison surélevée à Carbon Blanc",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "34cad7774bf772f2",
+    "ratio": "3:2",
+    "largeurs": [
+      480,
+      640,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "50% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 90.6,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.4,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.18,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.13,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.04,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 121,
+      "width": 1448,
+      "height": 965,
+      "source": [
+        1448,
+        1086
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "real-carbon-blanc-480.webp",
+      "real-carbon-blanc-640.webp",
+      "real-carbon-blanc-960.webp"
+    ],
+    "poids": {
+      "real-carbon-blanc-480.webp": 13872,
+      "real-carbon-blanc-640.webp": 21926,
+      "real-carbon-blanc-960.webp": 41492
+    },
+    "media": "c.media({ nom: 'real-carbon-blanc', alt: \"Façade de la maison surélevée à Carbon Blanc\", sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 2' })"
+  },
+  "real-cauderan": {
+    "nom": "real-cauderan",
+    "source": "recu/site/concept-plan-3d-recu/finitions-toiture-plate-extension.jpg",
+    "role": "galerie",
+    "alt": "Toiture plate de l'extension à Bordeaux Caudéran",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "0c18271cb7bd027f",
+    "ratio": "3:2",
+    "largeurs": [
+      480,
+      640,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "48% 48%",
+    "sujet": {
+      "x": 14.4,
+      "y": 28.2,
+      "l": 59.4,
+      "h": 53.3
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.39,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.23,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.21,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.2,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1333,
+      "source": [
+        2000,
+        1500
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "real-cauderan-480.webp",
+      "real-cauderan-640.webp",
+      "real-cauderan-960.webp"
+    ],
+    "poids": {
+      "real-cauderan-480.webp": 26086,
+      "real-cauderan-640.webp": 44226,
+      "real-cauderan-960.webp": 91790
+    },
+    "media": "c.media({ nom: 'real-cauderan', alt: \"Toiture plate de l'extension à Bordeaux Caudéran\", cadrage: '48% 48%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 2' })"
+  },
+  "cau-terrain": {
+    "nom": "cau-terrain",
+    "source": "recu/site/concept-plan-3d-recu/terrain-terrasse-proximite-maison.jpg",
+    "role": "galerie",
+    "alt": "Caudéran : le terrain avant l'extension",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "0036a3f747e3fdaa",
+    "ratio": "3:2",
+    "largeurs": [
+      480,
+      640,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "60% 43%",
+    "sujet": {
+      "x": 40.7,
+      "y": 21,
+      "l": 59,
+      "h": 42.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.38,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.37,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.29,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.12,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1333,
+      "source": [
+        2000,
+        1500
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "cau-terrain-480.webp",
+      "cau-terrain-640.webp",
+      "cau-terrain-960.webp"
+    ],
+    "poids": {
+      "cau-terrain-480.webp": 30006,
+      "cau-terrain-640.webp": 54126,
+      "cau-terrain-960.webp": 116754
+    },
+    "media": "c.media({ nom: 'cau-terrain', alt: \"Caudéran : le terrain avant l'extension\", cadrage: '60% 43%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 2' })"
+  },
+  "cau-murs": {
+    "nom": "cau-murs",
+    "source": "recu/site/concept-plan-3d-recu/murs-maconnerie-extension-cours.jpg",
+    "role": "galerie",
+    "alt": "Caudéran : les murs de l'extension montent",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "cb66d2a89d86d376",
+    "ratio": "3:2",
+    "largeurs": [
+      480,
+      640,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "51% 50%",
+    "sujet": {
+      "x": 17.1,
+      "y": 26.3,
+      "l": 66.3,
+      "h": 52.6
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.49,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.38,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.33,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.19,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 69,
+      "width": 2000,
+      "height": 1333,
+      "source": [
+        2000,
+        1500
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "cau-murs-480.webp",
+      "cau-murs-640.webp",
+      "cau-murs-960.webp"
+    ],
+    "poids": {
+      "cau-murs-480.webp": 21526,
+      "cau-murs-640.webp": 36618,
+      "cau-murs-960.webp": 76602
+    },
+    "media": "c.media({ nom: 'cau-murs', alt: \"Caudéran : les murs de l'extension montent\", cadrage: '51% 50%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 2' })"
+  },
+  "cau-charpente": {
+    "nom": "cau-charpente",
+    "source": "recu/site/concept-plan-3d-recu/vue-interieure-charpente-extension.jpg",
+    "role": "galerie",
+    "alt": "Caudéran : la charpente vue de l'intérieur",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "da274f9aba8af630",
+    "ratio": "3:2",
+    "largeurs": [
+      480,
+      640,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "41% 50%",
+    "sujet": {
+      "x": 21.9,
+      "y": 25.3,
+      "l": 29,
+      "h": 33
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.45,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.28,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.27,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.26,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 39,
+      "width": 2000,
+      "height": 1333,
+      "source": [
+        2000,
+        1500
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "cau-charpente-480.webp",
+      "cau-charpente-640.webp",
+      "cau-charpente-960.webp"
+    ],
+    "poids": {
+      "cau-charpente-480.webp": 27598,
+      "cau-charpente-640.webp": 47412,
+      "cau-charpente-960.webp": 95702
+    },
+    "media": "c.media({ nom: 'cau-charpente', alt: \"Caudéran : la charpente vue de l'intérieur\", cadrage: '41% 50%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 2' })"
+  },
+  "cau-interieur": {
+    "nom": "cau-interieur",
+    "source": "recu/site/concept-plan-3d-recu/finitions-interieures-extension-maison.jpg",
+    "role": "galerie",
+    "alt": "Caudéran : finitions intérieures de l'extension",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "eb3ec7a458e460f1",
+    "ratio": "3:2",
+    "largeurs": [
+      480,
+      640,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "52% 46%",
+    "sujet": {
+      "x": 36.8,
+      "y": 31.4,
+      "l": 30.9,
+      "h": 29.8
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.63,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.62,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.54,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.38,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1224,
+      "height": 816,
+      "source": [
+        1224,
+        918
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "cau-interieur-480.webp",
+      "cau-interieur-640.webp",
+      "cau-interieur-960.webp"
+    ],
+    "poids": {
+      "cau-interieur-480.webp": 15674,
+      "cau-interieur-640.webp": 25448,
+      "cau-interieur-960.webp": 48842
+    },
+    "media": "c.media({ nom: 'cau-interieur', alt: \"Caudéran : finitions intérieures de l'extension\", cadrage: '52% 46%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 2' })"
+  },
+  "real-cestas-ext": {
+    "nom": "real-cestas-ext",
+    "source": "recu/rognees/extension-maison-cestas.png",
+    "role": "vignette",
+    "alt": "Extension d'une maison à Cestas",
+    "grok": false,
+    "mention": null,
+    "beaute": 2,
+    "empreinte": "043ba266bab1f809",
+    "ratio": "3:2",
+    "largeurs": [
+      480,
+      640
+    ],
+    "mobile": null,
+    "cadrage": "41% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.03,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 11,
+      "width": 566,
+      "height": 377,
+      "source": [
+        566,
+        424
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "largeurs retirées (source trop petite) : 1280",
+      "566 px de large"
+    ],
+    "avertissements": [
+      "agrandie 1,13 fois (source de 566 px après recadrage)"
+    ],
+    "fichiers": [
+      "real-cestas-ext-480.webp",
+      "real-cestas-ext-640.webp"
+    ],
+    "poids": {
+      "real-cestas-ext-480.webp": 24572,
+      "real-cestas-ext-640.webp": 35140
+    },
+    "media": "c.media({ nom: 'real-cestas-ext', alt: \"Extension d'une maison à Cestas\", cadrage: '41% 50%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '3 / 2' })"
+  },
+  "real-villenave": {
+    "nom": "real-villenave",
+    "source": "recu/rognees/projet-extension-villenave-d4ornon.png",
+    "role": "vignette",
+    "alt": "Extension d'une maison à Villenave d'Ornon",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "c8801858f3bd3138",
+    "ratio": "3:2",
+    "largeurs": [
+      480,
+      640
+    ],
+    "mobile": null,
+    "cadrage": "47% 42%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.04,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 612,
+      "height": 408,
+      "source": [
+        612,
+        458
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "largeurs retirées (source trop petite) : 1280",
+      "612 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "real-villenave-480.webp",
+      "real-villenave-640.webp"
+    ],
+    "poids": {
+      "real-villenave-480.webp": 35494,
+      "real-villenave-640.webp": 58252
+    },
+    "media": "c.media({ nom: 'real-villenave', alt: \"Extension d'une maison à Villenave d'Ornon\", cadrage: '47% 42%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '3 / 2' })"
+  },
+  "real-camblanes": {
+    "nom": "real-camblanes",
+    "source": "recu/rognees/construction-garage-camblanes-meynac-3.png",
+    "role": "vignette",
+    "alt": "Garage construit à Camblanes-et-Meynac",
+    "grok": false,
+    "mention": null,
+    "beaute": 2,
+    "empreinte": "ef976ce70d8399a6",
+    "ratio": "3:2",
+    "largeurs": [
+      480,
+      640
+    ],
+    "mobile": null,
+    "cadrage": "46% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 96.9,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 42,
+      "width": 588,
+      "height": 392,
+      "source": [
+        588,
+        440
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "largeurs retirées (source trop petite) : 1280",
+      "588 px de large"
+    ],
+    "avertissements": [
+      "agrandie 1,09 fois (source de 588 px après recadrage)"
+    ],
+    "fichiers": [
+      "real-camblanes-480.webp",
+      "real-camblanes-640.webp"
+    ],
+    "poids": {
+      "real-camblanes-480.webp": 19016,
+      "real-camblanes-640.webp": 28950
+    },
+    "media": "c.media({ nom: 'real-camblanes', alt: \"Garage construit à Camblanes-et-Meynac\", cadrage: '46% 50%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '3 / 2' })"
+  },
+  "real-cestas-sur": {
+    "nom": "real-cestas-sur",
+    "source": "recu/rognees/projet-surelevation-cestas.png",
+    "role": "vignette",
+    "alt": "Maison surélevée à Cestas",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "b3716c9fbfe661f7",
+    "ratio": "3:2",
+    "largeurs": [
+      480,
+      640
+    ],
+    "mobile": null,
+    "cadrage": "52% 41%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.19,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 596,
+      "height": 397,
+      "source": [
+        596,
+        445
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "largeurs retirées (source trop petite) : 1280",
+      "596 px de large"
+    ],
+    "avertissements": [
+      "agrandie 1,07 fois (source de 596 px après recadrage)"
+    ],
+    "fichiers": [
+      "real-cestas-sur-480.webp",
+      "real-cestas-sur-640.webp"
+    ],
+    "poids": {
+      "real-cestas-sur-480.webp": 24556,
+      "real-cestas-sur-640.webp": 37470
+    },
+    "media": "c.media({ nom: 'real-cestas-sur', alt: \"Maison surélevée à Cestas\", cadrage: '52% 41%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '3 / 2' })"
+  },
+  "real-bergerac": {
+    "nom": "real-bergerac",
+    "source": "recu/rognees/creation-appartement-immeuble-bergerac.png",
+    "role": "vignette",
+    "alt": "Immeuble rénové en quatre appartements à Bergerac",
+    "grok": false,
+    "mention": null,
+    "beaute": 2,
+    "empreinte": "071474d3b23d3991",
+    "ratio": "3:2",
+    "largeurs": [
+      480,
+      640
+    ],
+    "mobile": null,
+    "cadrage": "46% 41%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.13,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.04,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.03,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 564,
+      "height": 376,
+      "source": [
+        564,
+        420
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "largeurs retirées (source trop petite) : 1280",
+      "564 px de large"
+    ],
+    "avertissements": [
+      "agrandie 1,13 fois (source de 564 px après recadrage)"
+    ],
+    "fichiers": [
+      "real-bergerac-480.webp",
+      "real-bergerac-640.webp"
+    ],
+    "poids": {
+      "real-bergerac-480.webp": 22212,
+      "real-bergerac-640.webp": 30572
+    },
+    "media": "c.media({ nom: 'real-bergerac', alt: \"Immeuble rénové en quatre appartements à Bergerac\", cadrage: '46% 41%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '3 / 2' })"
+  },
+  "v3d-gradignan": {
+    "nom": "v3d-gradignan",
+    "source": "recu/site/concept-plan-3d-recu/construction-surelevation-gradignan.png",
+    "role": "galerie",
+    "alt": "Visuel 3D d'une surélévation à Gradignan",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "06a9e0929a44e5fa",
+    "ratio": "3:2",
+    "largeurs": [
+      480,
+      640,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "45% 50%",
+    "sujet": {
+      "x": 7.3,
+      "y": 27.9,
+      "l": 72.4,
+      "h": 46.7
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.23,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.19,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.17,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.12,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 82,
+      "width": 1448,
+      "height": 965,
+      "source": [
+        1448,
+        1086
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "v3d-gradignan-480.webp",
+      "v3d-gradignan-640.webp",
+      "v3d-gradignan-960.webp"
+    ],
+    "poids": {
+      "v3d-gradignan-480.webp": 38546,
+      "v3d-gradignan-640.webp": 65820,
+      "v3d-gradignan-960.webp": 137382
+    },
+    "media": "c.media({ nom: 'v3d-gradignan', alt: \"Visuel 3D d'une surélévation à Gradignan\", cadrage: '45% 50%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 2' })"
+  },
+  "v3d-montussan": {
+    "nom": "v3d-montussan",
+    "source": "recu/site/concept-plan-3d-recu/construction-maison-individuelle.png",
+    "role": "galerie",
+    "alt": "Visuel 3D d'une maison individuelle à Montussan",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "e838e97b7fff8069",
+    "ratio": "3:2",
+    "largeurs": [
+      480,
+      640,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "54% 50%",
+    "sujet": {
+      "x": 15,
+      "y": 15.2,
+      "l": 76.1,
+      "h": 80.2
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.11,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.09,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.06,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.02,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 39,
+      "width": 1448,
+      "height": 965,
+      "source": [
+        1448,
+        1086
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "v3d-montussan-480.webp",
+      "v3d-montussan-640.webp",
+      "v3d-montussan-960.webp"
+    ],
+    "poids": {
+      "v3d-montussan-480.webp": 43538,
+      "v3d-montussan-640.webp": 74246,
+      "v3d-montussan-960.webp": 154044
+    },
+    "media": "c.media({ nom: 'v3d-montussan', alt: \"Visuel 3D d'une maison individuelle à Montussan\", cadrage: '54% 50%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 2' })"
+  },
+  "v3d-saint-medard": {
+    "nom": "v3d-saint-medard",
+    "source": "recu/site/concept-plan-3d-recu/construction-pool-house-saint.png",
+    "role": "galerie",
+    "alt": "Visuel 3D d'un pool house à Saint-Médard-en-Jalles",
+    "grok": false,
+    "mention": null,
+    "beaute": 5,
+    "empreinte": "4a33bf06f288d26b",
+    "ratio": "3:2",
+    "largeurs": [
+      480,
+      640,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "45% 60%",
+    "sujet": {
+      "x": 19.4,
+      "y": 40.1,
+      "l": 39.5,
+      "h": 46.7
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.21,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.2,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.14,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.12,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 98,
+      "width": 1464,
+      "height": 976,
+      "source": [
+        1464,
+        1074
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "v3d-saint-medard-480.webp",
+      "v3d-saint-medard-640.webp",
+      "v3d-saint-medard-960.webp"
+    ],
+    "poids": {
+      "v3d-saint-medard-480.webp": 54132,
+      "v3d-saint-medard-640.webp": 90548,
+      "v3d-saint-medard-960.webp": 188862
+    },
+    "media": "c.media({ nom: 'v3d-saint-medard', alt: \"Visuel 3D d'un pool house à Saint-Médard-en-Jalles\", cadrage: '45% 60%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 2' })"
+  },
+  "v3d-gujan": {
+    "nom": "v3d-gujan",
+    "source": "recu/site/concept-plan-3d-recu/construction-maison-individuelle-2.jpg",
+    "role": "galerie",
+    "alt": "Visuel 3D d'une maison, de sa dépendance et de sa piscine à Gujan-Mestras",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "a25c6b5f70eb0f33",
+    "ratio": "3:2",
+    "largeurs": [
+      480,
+      640,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "50% 46%",
+    "sujet": {
+      "x": 3.3,
+      "y": 26.7,
+      "l": 94.7,
+      "h": 39.6
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.42,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.17,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.13,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.13,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 72,
+      "top": 0,
+      "width": 1481,
+      "height": 987,
+      "source": [
+        1593,
+        987
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "v3d-gujan-480.webp",
+      "v3d-gujan-640.webp",
+      "v3d-gujan-960.webp"
+    ],
+    "poids": {
+      "v3d-gujan-480.webp": 37392,
+      "v3d-gujan-640.webp": 64670,
+      "v3d-gujan-960.webp": 125116
+    },
+    "media": "c.media({ nom: 'v3d-gujan', alt: \"Visuel 3D d'une maison, de sa dépendance et de sa piscine à Gujan-Mestras\", cadrage: '50% 46%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 2' })"
+  },
+  "v3d-beautiran": {
+    "nom": "v3d-beautiran",
+    "source": "recu/site/concept-plan-3d-recu/extension-maison-individuelle-beautiran.jpg",
+    "role": "vignette",
+    "alt": "Visuel 3D d'une extension à Beautiran",
+    "grok": false,
+    "mention": null,
+    "beaute": 2,
+    "empreinte": "a77536108bb25a64",
+    "ratio": "3:2",
+    "largeurs": [
+      480,
+      640,
+      1280
+    ],
+    "mobile": null,
+    "cadrage": "50% 61%",
+    "sujet": {
+      "x": 10.2,
+      "y": 40.1,
+      "l": 85.9,
+      "h": 48.8
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.72,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.29,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.29,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.29,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 45,
+      "top": 0,
+      "width": 887,
+      "height": 591,
+      "source": [
+        977,
+        591
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "977 px de large",
+      "compression visible"
+    ],
+    "avertissements": [
+      "agrandie 1,44 fois (source de 887 px après recadrage)"
+    ],
+    "fichiers": [
+      "v3d-beautiran-480.webp",
+      "v3d-beautiran-640.webp",
+      "v3d-beautiran-1280.webp"
+    ],
+    "poids": {
+      "v3d-beautiran-480.webp": 20898,
+      "v3d-beautiran-640.webp": 33136,
+      "v3d-beautiran-1280.webp": 76566
+    },
+    "media": "c.media({ nom: 'v3d-beautiran', alt: \"Visuel 3D d'une extension à Beautiran\", cadrage: '50% 61%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '3 / 2' })"
+  },
+  "presta-ouverture": {
+    "nom": "presta-ouverture",
+    "source": "recu/site/concept-plan-3d-recu/construction-surelevation-gradignan.png",
+    "role": "ouverture",
+    "alt": "Visuel 3D d'une maison surélevée d'un étage à Gradignan",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "756cebeb7cca0c01",
+    "ratio": "4:3",
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "4:3",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "45% 52%"
+    },
+    "cadrage": "45% 52%",
+    "sujet": {
+      "x": 7.3,
+      "y": 32.3,
+      "l": 72.4,
+      "h": 41.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.23,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.19,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.17,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.12,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1448,
+      "height": 1086,
+      "source": [
+        1448,
+        1086
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,33 fois (source de 1448 px après recadrage)"
+    ],
+    "fichiers": [
+      "presta-ouverture-640.webp",
+      "presta-ouverture-1280.webp",
+      "presta-ouverture-1920.webp",
+      "presta-ouverture-mobile-640.webp",
+      "presta-ouverture-mobile-1080.webp"
+    ],
+    "poids": {
+      "presta-ouverture-640.webp": 75106,
+      "presta-ouverture-1280.webp": 251562,
+      "presta-ouverture-1920.webp": 293464,
+      "presta-ouverture-mobile-640.webp": 75106,
+      "presta-ouverture-mobile-1080.webp": 194288
+    },
+    "media": "c.media({ nom: 'presta-ouverture', alt: \"Visuel 3D d'une maison surélevée d'un étage à Gradignan\", cadrage: '45% 52%', cadrageMobile: '45% 52%', sizes: '100vw', priorite: true })"
+  },
+  "presta-ossature": {
+    "nom": "presta-ossature",
+    "source": "recu/site/concept-plan-3d-recu/vue-interieure-ossature-bois.jpg",
+    "role": "galerie",
+    "alt": "Ossature bois d'un nouvel étage, vue de l'intérieur",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "dac10fb7f67bd99a",
+    "ratio": "3:2",
+    "largeurs": [
+      480,
+      640,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "58% 50%",
+    "sujet": {
+      "x": 47.8,
+      "y": 28.7,
+      "l": 41.3,
+      "h": 27.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.31,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.3,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.26,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.22,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 114,
+      "width": 2000,
+      "height": 1333,
+      "source": [
+        2000,
+        1500
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "presta-ossature-480.webp",
+      "presta-ossature-640.webp",
+      "presta-ossature-960.webp"
+    ],
+    "poids": {
+      "presta-ossature-480.webp": 33258,
+      "presta-ossature-640.webp": 54072,
+      "presta-ossature-960.webp": 104540
+    },
+    "media": "c.media({ nom: 'presta-ossature', alt: \"Ossature bois d'un nouvel étage, vue de l'intérieur\", cadrage: '58% 50%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 2' })"
+  },
+  "plan-montussan": {
+    "nom": "plan-montussan",
+    "source": "recu/rognees/facades-projet-montussan.png",
+    "role": "vignette",
+    "alt": "Façades dessinées pour le projet de Montussan",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "0c7b998225b7e5d4",
+    "ratio": "3:2",
+    "largeurs": [
+      480,
+      640
+    ],
+    "mobile": null,
+    "cadrage": "47% 48%",
+    "sujet": {
+      "x": 9.4,
+      "y": 0,
+      "l": 84.4,
+      "h": 87.3
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.26,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.04,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.04,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 578,
+      "height": 385,
+      "source": [
+        578,
+        407
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "largeurs retirées (source trop petite) : 1280",
+      "578 px de large"
+    ],
+    "avertissements": [
+      "agrandie 1,11 fois (source de 578 px après recadrage)"
+    ],
+    "fichiers": [
+      "plan-montussan-480.webp",
+      "plan-montussan-640.webp"
+    ],
+    "poids": {
+      "plan-montussan-480.webp": 16322,
+      "plan-montussan-640.webp": 22226
+    },
+    "media": "c.media({ nom: 'plan-montussan', alt: \"Façades dessinées pour le projet de Montussan\", cadrage: '47% 48%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '3 / 2' })"
+  },
+  "grok/echantillons-materiaux": {
+    "nom": "grok/echantillons-materiaux",
+    "source": "recu/grok/echantillons-materiaux.jpg",
+    "role": "carte-service",
+    "alt": "Échantillons de bardage bois, de tuile et d'enduit posés sur une table",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "7381b3e550e784a6",
+    "ratio": "3:2",
+    "largeurs": [
+      480,
+      640,
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "65% 44%",
+    "sujet": {
+      "x": 0,
+      "y": 13.6,
+      "l": 100,
+      "h": 72.7
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.44,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.42,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.26,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.25,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1728,
+      "height": 1152,
+      "source": [
+        1728,
+        1152
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/echantillons-materiaux-480.webp",
+      "grok/echantillons-materiaux-640.webp",
+      "grok/echantillons-materiaux-1168.webp"
+    ],
+    "poids": {
+      "grok/echantillons-materiaux-480.webp": 13284,
+      "grok/echantillons-materiaux-640.webp": 24628,
+      "grok/echantillons-materiaux-1168.webp": 86782
+    },
+    "media": "c.media({ nom: 'grok/echantillons-materiaux', alt: \"Échantillons de bardage bois, de tuile et d'enduit posés sur une table\", cadrage: '65% 44%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '3 / 2' })"
+  },
+  "grok/table-a-dessin": {
+    "nom": "grok/table-a-dessin",
+    "source": "recu/grok/table-a-dessin.jpg",
+    "role": "ouverture",
+    "alt": "Table à dessin avec calques, règle d'architecte et crayon",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "2833583499a1a51f",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "85% 71%"
+    },
+    "cadrage": "85% 60%",
+    "sujet": {
+      "x": 71.9,
+      "y": 33.3,
+      "l": 21.9,
+      "h": 55.6
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.91,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.82,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.63,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.43,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": "gauche",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1792,
+      "height": 1008,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,07 fois (source de 1792 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/table-a-dessin-640.webp",
+      "grok/table-a-dessin-1280.webp",
+      "grok/table-a-dessin-1920.webp",
+      "grok/table-a-dessin-mobile-640.webp",
+      "grok/table-a-dessin-mobile-1080.webp"
+    ],
+    "poids": {
+      "grok/table-a-dessin-640.webp": 13368,
+      "grok/table-a-dessin-1280.webp": 59008,
+      "grok/table-a-dessin-1920.webp": 121230,
+      "grok/table-a-dessin-mobile-640.webp": 49592,
+      "grok/table-a-dessin-mobile-1080.webp": 137302
+    },
+    "media": "c.media({ nom: 'grok/table-a-dessin', alt: \"Table à dessin avec calques, règle d'architecte et crayon\", cadrage: '85% 60%', cadrageMobile: '85% 71%', sizes: '100vw', priorite: true })"
+  },
+  "pcmi-1": {
+    "nom": "pcmi-1",
+    "source": "recu/rognees/pcmi-1-0-plan.png",
+    "role": "vignette",
+    "alt": "Planche PCMI 1 · plan de situation, extraite d'un vrai dossier de permis",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "1fa711d01d85e635",
+    "ratio": "7:5",
+    "largeurs": [
+      480,
+      640
+    ],
+    "mobile": null,
+    "cadrage": "75% 65%",
+    "sujet": {
+      "x": 30.6,
+      "y": 52.2,
+      "l": 63.2,
+      "h": 30.4
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.51,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.44,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.17,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.11,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 6,
+      "top": 0,
+      "width": 566,
+      "height": 404,
+      "source": [
+        572,
+        404
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "largeurs retirées (source trop petite) : 1280",
+      "572 px de large"
+    ],
+    "avertissements": [
+      "agrandie 1,13 fois (source de 566 px après recadrage)"
+    ],
+    "fichiers": [
+      "pcmi-1-480.webp",
+      "pcmi-1-640.webp"
+    ],
+    "poids": {
+      "pcmi-1-480.webp": 23946,
+      "pcmi-1-640.webp": 33626
+    },
+    "media": "c.media({ nom: 'pcmi-1', alt: \"Planche PCMI 1 · plan de situation, extraite d'un vrai dossier de permis\", cadrage: '75% 65%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '7 / 5' })"
+  },
+  "pcmi-2-0": {
+    "nom": "pcmi-2-0",
+    "source": "recu/rognees/pcmi-2-0-plan.png",
+    "role": "vignette",
+    "alt": "Planche PCMI 2 · plan de masse, état des lieux, extraite d'un vrai dossier de permis",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "05a36a66c2dcf227",
+    "ratio": "7:5",
+    "largeurs": [
+      480,
+      640
+    ],
+    "mobile": null,
+    "cadrage": "59% 68%",
+    "sujet": {
+      "x": 5.3,
+      "y": 8.7,
+      "l": 88.4,
+      "h": 87
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.54,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.51,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.31,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.3,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 6,
+      "top": 0,
+      "width": 566,
+      "height": 404,
+      "source": [
+        572,
+        404
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "largeurs retirées (source trop petite) : 1280",
+      "572 px de large"
+    ],
+    "avertissements": [
+      "agrandie 1,13 fois (source de 566 px après recadrage)"
+    ],
+    "fichiers": [
+      "pcmi-2-0-480.webp",
+      "pcmi-2-0-640.webp"
+    ],
+    "poids": {
+      "pcmi-2-0-480.webp": 14266,
+      "pcmi-2-0-640.webp": 20242
+    },
+    "media": "c.media({ nom: 'pcmi-2-0', alt: \"Planche PCMI 2 · plan de masse, état des lieux, extraite d'un vrai dossier de permis\", cadrage: '59% 68%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '7 / 5' })"
+  },
+  "pcmi-2-1": {
+    "nom": "pcmi-2-1",
+    "source": "recu/rognees/pcmi-2-1-plan.png",
+    "role": "vignette",
+    "alt": "Planche PCMI 2 · plan de masse, projet, extraite d'un vrai dossier de permis",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "3dbe0d4e9d24d04b",
+    "ratio": "7:5",
+    "largeurs": [
+      480,
+      640
+    ],
+    "mobile": null,
+    "cadrage": "47% 46%",
+    "sujet": {
+      "x": 3.1,
+      "y": 8.7,
+      "l": 91.6,
+      "h": 82.6
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.3,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.18,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.17,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.16,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 566,
+      "height": 404,
+      "source": [
+        572,
+        404
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "largeurs retirées (source trop petite) : 1280",
+      "572 px de large"
+    ],
+    "avertissements": [
+      "agrandie 1,13 fois (source de 566 px après recadrage)"
+    ],
+    "fichiers": [
+      "pcmi-2-1-480.webp",
+      "pcmi-2-1-640.webp"
+    ],
+    "poids": {
+      "pcmi-2-1-480.webp": 28992,
+      "pcmi-2-1-640.webp": 43228
+    },
+    "media": "c.media({ nom: 'pcmi-2-1', alt: \"Planche PCMI 2 · plan de masse, projet, extraite d'un vrai dossier de permis\", cadrage: '47% 46%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '7 / 5' })"
+  },
+  "pcmi-3": {
+    "nom": "pcmi-3",
+    "source": "recu/rognees/pcmi-3-coupe-terrain.png",
+    "role": "vignette",
+    "alt": "Planche PCMI 3 · coupe du terrain, extraite d'un vrai dossier de permis",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "32f51eb101338ac2",
+    "ratio": "7:5",
+    "largeurs": [
+      480,
+      640
+    ],
+    "mobile": null,
+    "cadrage": "56% 57%",
+    "sujet": {
+      "x": 30.6,
+      "y": 47.8,
+      "l": 44.3,
+      "h": 26.1
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.87,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.69,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.48,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.44,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 6,
+      "top": 0,
+      "width": 566,
+      "height": 404,
+      "source": [
+        572,
+        404
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "largeurs retirées (source trop petite) : 1280",
+      "572 px de large"
+    ],
+    "avertissements": [
+      "agrandie 1,13 fois (source de 566 px après recadrage)"
+    ],
+    "fichiers": [
+      "pcmi-3-480.webp",
+      "pcmi-3-640.webp"
+    ],
+    "poids": {
+      "pcmi-3-480.webp": 11830,
+      "pcmi-3-640.webp": 17032
+    },
+    "media": "c.media({ nom: 'pcmi-3', alt: \"Planche PCMI 3 · coupe du terrain, extraite d'un vrai dossier de permis\", cadrage: '56% 57%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '7 / 5' })"
+  },
+  "pcmi-4": {
+    "nom": "pcmi-4",
+    "source": "recu/rognees/pcmi-4-notice-descriptive.png",
+    "role": "vignette",
+    "alt": "Planche PCMI 4 · notice descriptive, extraite d'un vrai dossier de permis",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "3ebd0ef9ec04fb79",
+    "ratio": "7:5",
+    "largeurs": [
+      480,
+      640
+    ],
+    "mobile": null,
+    "cadrage": "80% 70%",
+    "sujet": {
+      "x": 65.2,
+      "y": 47.8,
+      "l": 31.6,
+      "h": 34.8
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.49,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.34,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.3,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.13,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 6,
+      "top": 0,
+      "width": 566,
+      "height": 404,
+      "source": [
+        572,
+        404
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "largeurs retirées (source trop petite) : 1280",
+      "572 px de large"
+    ],
+    "avertissements": [
+      "agrandie 1,13 fois (source de 566 px après recadrage)"
+    ],
+    "fichiers": [
+      "pcmi-4-480.webp",
+      "pcmi-4-640.webp"
+    ],
+    "poids": {
+      "pcmi-4-480.webp": 22180,
+      "pcmi-4-640.webp": 31908
+    },
+    "media": "c.media({ nom: 'pcmi-4', alt: \"Planche PCMI 4 · notice descriptive, extraite d'un vrai dossier de permis\", cadrage: '80% 70%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '7 / 5' })"
+  },
+  "pcmi-5": {
+    "nom": "pcmi-5",
+    "source": "recu/rognees/pcmi-5-0-facades.png",
+    "role": "vignette",
+    "alt": "Planche PCMI 5 · façades, extraite d'un vrai dossier de permis",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "36aa622698e6446c",
+    "ratio": "7:5",
+    "largeurs": [
+      480,
+      640
+    ],
+    "mobile": null,
+    "cadrage": "47% 40%",
+    "sujet": {
+      "x": 9.5,
+      "y": 13,
+      "l": 66.3,
+      "h": 56.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.48,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.38,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.34,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.29,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 566,
+      "height": 404,
+      "source": [
+        572,
+        404
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "largeurs retirées (source trop petite) : 1280",
+      "572 px de large"
+    ],
+    "avertissements": [
+      "agrandie 1,13 fois (source de 566 px après recadrage)"
+    ],
+    "fichiers": [
+      "pcmi-5-480.webp",
+      "pcmi-5-640.webp"
+    ],
+    "poids": {
+      "pcmi-5-480.webp": 19240,
+      "pcmi-5-640.webp": 27926
+    },
+    "media": "c.media({ nom: 'pcmi-5', alt: \"Planche PCMI 5 · façades, extraite d'un vrai dossier de permis\", cadrage: '47% 40%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '7 / 5' })"
+  },
+  "pcmi-6": {
+    "nom": "pcmi-6",
+    "source": "recu/rognees/pcmi-6-insertion-graphique.png",
+    "role": "vignette",
+    "alt": "Planche PCMI 6 · insertion graphique, extraite d'un vrai dossier de permis",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "86179e99eba6f25f",
+    "ratio": "7:5",
+    "largeurs": [
+      480,
+      640
+    ],
+    "mobile": null,
+    "cadrage": "50% 50%",
+    "sujet": {
+      "x": 5.3,
+      "y": 0,
+      "l": 91.6,
+      "h": 87
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 6,
+      "top": 0,
+      "width": 566,
+      "height": 404,
+      "source": [
+        572,
+        404
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "largeurs retirées (source trop petite) : 1280",
+      "572 px de large"
+    ],
+    "avertissements": [
+      "agrandie 1,13 fois (source de 566 px après recadrage)"
+    ],
+    "fichiers": [
+      "pcmi-6-480.webp",
+      "pcmi-6-640.webp"
+    ],
+    "poids": {
+      "pcmi-6-480.webp": 26994,
+      "pcmi-6-640.webp": 40132
+    },
+    "media": "c.media({ nom: 'pcmi-6', alt: \"Planche PCMI 6 · insertion graphique, extraite d'un vrai dossier de permis\", sizes: '(max-width: 760px) 50vw, 25vw', ratio: '7 / 5' })"
+  },
+  "pcmi-7": {
+    "nom": "pcmi-7",
+    "source": "recu/rognees/pcmi-7-photographie-environnement.png",
+    "role": "vignette",
+    "alt": "Planche PCMI 7 et 8 · photos de l'environnement, extraite d'un vrai dossier de permis",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "a864760ee1a0af53",
+    "ratio": "7:5",
+    "largeurs": [
+      480,
+      640
+    ],
+    "mobile": null,
+    "cadrage": "50% 43%",
+    "sujet": {
+      "x": 3.1,
+      "y": 4.3,
+      "l": 94.8,
+      "h": 69.6
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.32,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.02,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 566,
+      "height": 404,
+      "source": [
+        572,
+        404
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "largeurs retirées (source trop petite) : 1280",
+      "572 px de large"
+    ],
+    "avertissements": [
+      "agrandie 1,13 fois (source de 566 px après recadrage)"
+    ],
+    "fichiers": [
+      "pcmi-7-480.webp",
+      "pcmi-7-640.webp"
+    ],
+    "poids": {
+      "pcmi-7-480.webp": 22240,
+      "pcmi-7-640.webp": 32306
+    },
+    "media": "c.media({ nom: 'pcmi-7', alt: \"Planche PCMI 7 et 8 · photos de l'environnement, extraite d'un vrai dossier de permis\", cadrage: '50% 43%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '7 / 5' })"
+  },
+  "dossier-ayguemorte": {
+    "nom": "dossier-ayguemorte",
+    "source": "recu/rognees/plan-interieur-projet-ayguemorte.png",
+    "role": "vignette",
+    "alt": "Plan intérieur du projet d'Ayguemorte-les-Graves",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "0c52ac083bd04239",
+    "ratio": "3:2",
+    "largeurs": [
+      480,
+      640
+    ],
+    "mobile": null,
+    "cadrage": "38% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 8.5,
+      "l": 75,
+      "h": 78
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.56,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.29,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.29,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.07,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 3,
+      "width": 616,
+      "height": 411,
+      "source": [
+        616,
+        434
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "largeurs retirées (source trop petite) : 1280",
+      "616 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "dossier-ayguemorte-480.webp",
+      "dossier-ayguemorte-640.webp"
+    ],
+    "poids": {
+      "dossier-ayguemorte-480.webp": 14244,
+      "dossier-ayguemorte-640.webp": 20554
+    },
+    "media": "c.media({ nom: 'dossier-ayguemorte', alt: \"Plan intérieur du projet d'Ayguemorte-les-Graves\", cadrage: '38% 50%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '3 / 2' })"
+  },
+  "dossier-eysines": {
+    "nom": "dossier-eysines",
+    "source": "recu/rognees/permis-construire-eysines.png",
+    "role": "vignette",
+    "alt": "Vue du projet de permis à Eysines",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "49ff6102f66dec55",
+    "ratio": "3:2",
+    "largeurs": [
+      480,
+      640
+    ],
+    "mobile": null,
+    "cadrage": "45% 61%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.18,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.13,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.1,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 569,
+      "height": 379,
+      "source": [
+        676,
+        379
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "largeurs retirées (source trop petite) : 1280",
+      "676 px de large"
+    ],
+    "avertissements": [
+      "agrandie 1,12 fois (source de 569 px après recadrage)"
+    ],
+    "fichiers": [
+      "dossier-eysines-480.webp",
+      "dossier-eysines-640.webp"
+    ],
+    "poids": {
+      "dossier-eysines-480.webp": 19414,
+      "dossier-eysines-640.webp": 27880
+    },
+    "media": "c.media({ nom: 'dossier-eysines', alt: \"Vue du projet de permis à Eysines\", cadrage: '45% 61%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '3 / 2' })"
+  },
+  "contact-ouverture": {
+    "nom": "contact-ouverture",
+    "source": "recu/site/concept-plan-3d-recu/structure-toiture-surelevation-avant.jpg",
+    "role": "ouverture",
+    "alt": "Charpente bois d'une surélévation sous le ciel bleu",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "1268b0bed13b14f2",
+    "ratio": "4:3",
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "4:3",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "45% 55%"
+    },
+    "cadrage": "45% 55%",
+    "sujet": {
+      "x": 16.4,
+      "y": 44.8,
+      "l": 43.7,
+      "h": 34.2
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.73,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.27,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.24,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.17,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1500,
+      "source": [
+        2000,
+        1500
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "contact-ouverture-640.webp",
+      "contact-ouverture-1280.webp",
+      "contact-ouverture-1920.webp",
+      "contact-ouverture-mobile-640.webp",
+      "contact-ouverture-mobile-1080.webp"
+    ],
+    "poids": {
+      "contact-ouverture-640.webp": 45848,
+      "contact-ouverture-1280.webp": 142212,
+      "contact-ouverture-1920.webp": 264632,
+      "contact-ouverture-mobile-640.webp": 45848,
+      "contact-ouverture-mobile-1080.webp": 108814
+    },
+    "media": "c.media({ nom: 'contact-ouverture', alt: \"Charpente bois d'une surélévation sous le ciel bleu\", cadrage: '45% 55%', cadrageMobile: '45% 55%', sizes: '100vw', priorite: true })"
+  },
+  "grok/calque-froisse": {
+    "nom": "grok/calque-froisse",
+    "source": "recu/grok/calque-froisse.jpg",
+    "role": "404",
+    "alt": "Boule de papier calque froissée près d'un crayon",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "1e75573730a961bf",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1600
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "37% 52%"
+    },
+    "cadrage": "48% 46%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.06,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.05,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.04,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1792,
+      "height": 1008,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/calque-froisse-640.webp",
+      "grok/calque-froisse-1280.webp",
+      "grok/calque-froisse-1600.webp",
+      "grok/calque-froisse-mobile-640.webp",
+      "grok/calque-froisse-mobile-1080.webp"
+    ],
+    "poids": {
+      "grok/calque-froisse-640.webp": 18266,
+      "grok/calque-froisse-1280.webp": 58194,
+      "grok/calque-froisse-1600.webp": 81300,
+      "grok/calque-froisse-mobile-640.webp": 33404,
+      "grok/calque-froisse-mobile-1080.webp": 69914
+    },
+    "media": "c.media({ nom: 'grok/calque-froisse', alt: \"Boule de papier calque froissée près d'un crayon\", cadrage: '48% 46%', cadrageMobile: '37% 52%', sizes: '100vw', ratio: '16 / 9' })"
+  }
+}

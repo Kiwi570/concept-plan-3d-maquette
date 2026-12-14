@@ -1,0 +1,351 @@
+<!doctype html>
+<html lang="fr" data-v="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Concept Plan 3D : plans, permis et suivi de travaux à Cestas et en Gironde</title>
+<meta name="description" content="Bureau d&#39;études à Cestas : plans 2D et 3D, permis de construire, rénovation, extension et surélévation de maisons en Gironde.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://concept-plan-3d-maquette.vercel.app/">
+<style>:root{--fond:#12305a;--texte:#ffffff;--voile-fond:#12305a;--ouverture-fond:#12305a;--menu-fond:#12305a}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<link rel="preload" href="/assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/schibsted.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=1">
+<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<style>@font-face{font-family:'Archivo';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Schibsted Grotesk';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Archivo secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Schibsted secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}</style>
+<link rel="modulepreload" href="/assets/js/site.js?v=1">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=1"></script>
+<meta name="theme-color" content="#12305a">
+<link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Concept Plan 3D">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Concept Plan 3D : plans, permis et suivi de travaux à Cestas et en Gironde">
+<meta property="og:description" content="Bureau d&#39;études à Cestas : plans 2D et 3D, permis de construire, rénovation, extension et surélévation de maisons en Gironde.">
+<meta property="og:url" content="https://concept-plan-3d-maquette.vercel.app/">
+<meta property="og:image" content="https://concept-plan-3d-maquette.vercel.app/assets/partage/accueil-fr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Concept Plan 3D : agrandir sans déménager, visuel 3D d&#39;un pool house">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"HomeAndConstructionBusiness","name":"Concept Plan 3D","url":"https://concept-plan-3d-maquette.vercel.app/","telephone":"+33673166466","email":"contact@concept-plan-3d.fr","address":{"@type":"PostalAddress","postalCode":"33610","addressLocality":"Cestas","addressRegion":"Gironde","addressCountry":"FR"},"areaServed":["Cestas","Pessac","Mérignac","Canéjan","Léognan","Bordeaux Métropole","Bassin d'Arcachon","Gironde"],"description":"Bureau d'études à Cestas : plans 2D et 3D, permis de construire et déclarations préalables, accompagnement des projets de rénovation, d'extension et de surélévation de maisons en Gironde.","sameAs":["https://www.instagram.com/conceptplan3d","https://www.facebook.com/CONCEPTPLAN3D","https://www.tiktok.com/@conceptplan3d"]}</script>
+</head>
+<body id="haut">
+<div data-voile data-forme="glisse" aria-hidden="true"><div class="voile-contenu"><img src="/assets/images/logo-clair.svg" alt="" width="56" height="56"><span data-voile-libelle>Accueil</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <img class="ouverture-logo" src="/assets/images/logo-clair.svg" alt="" width="64" height="64" data-ouverture-objet>
+  <p class="ouverture-nom">Concept Plan 3D</p>
+  <span class="ouverture-trait"></span>
+  <p class="ouverture-ligne">Du premier trait à votre nouveau chez vous</p>
+</div>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/" aria-label="Concept Plan 3D" data-libelle="Accueil" aria-current="page">
+      <img src="/assets/images/logo.svg" alt="" width="44" height="30"><span>Concept Plan 3D</span>
+    </a>
+    <nav data-nav aria-label="Navigation principale">
+      <ul><li><a href="/prestations" data-libelle="Prestations">Prestations</a></li><li><a href="/plans-permis" data-libelle="Plans et permis">Plans et permis</a></li><li><a href="/realisations" data-libelle="Réalisations">Réalisations</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <a class="bouton" href="/contact#formulaire" data-libelle="Contact">Demander une étude</a>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil" aria-current="page">Accueil</a></li><li style="--i:1"><a href="/prestations" class="menu-lien" data-libelle="Prestations">Prestations</a></li><li style="--i:2"><a href="/plans-permis" class="menu-lien" data-libelle="Plans et permis">Plans et permis</a></li><li style="--i:3"><a href="/realisations" class="menu-lien" data-libelle="Réalisations">Réalisations</a></li><li style="--i:4"><a href="/contact" class="menu-lien" data-libelle="Contact">Contact</a></li></ul>
+  <p><a class="bouton" href="tel:+33673166466">Appeler 06 73 16 64 66</a></p>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="ouv ecran fond-bleu" id="debut">
+  <div class="ouv-texte">
+    <p class="surtitre ouv-surtitre">Bureau d&#39;études · Cestas, Gironde</p>
+    <h1 class="ouv-titre"><span class="ouv-ligne">Agrandir</span> <span class="ouv-ligne">sans déménager.</span></h1>
+    <p class="ouv-intro masque-ecran-bas">Plans 2D et 3D, permis de construire et suivi de vos travaux de rénovation, d&#39;extension ou de surélévation, partout en Gironde.</p>
+    <p class="ouv-actions">
+      <a href="/contact#formulaire" class="bouton" data-libelle="Contact" data-action-principale data-survol="magnetique">Demander une étude</a>
+      <a class="lien-fleche" href="#dossier" data-sans-transition>Faut-il un permis ?</a>
+    </p>
+    <p class="ouv-info" data-info-cle><span class="pastille" aria-hidden="true"></span>Un seul interlocuteur, du premier trait au chantier</p>
+  </div>
+  <div class="planche" data-iris-centre>
+    <span class="planche-coin planche-coin--hg" aria-hidden="true"></span><span class="planche-coin planche-coin--hd" aria-hidden="true"></span><span class="planche-coin planche-coin--bg" aria-hidden="true"></span><span class="planche-coin planche-coin--bd" aria-hidden="true"></span>
+    <span class="planche-cote planche-cote--h" aria-hidden="true"></span><span class="planche-cote planche-cote--v" aria-hidden="true"></span>
+    <figure class="media planche-media" data-prioritaire data-effet="planche-qui-respire" style="--cadrage:50% 60%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/accueil-pool-house-mobile-640.webp 640w, /assets/images/accueil-pool-house-mobile-1080.webp 1080w" sizes="(max-width: 760px) 100vw, 55vw">
+    <img src="/assets/images/accueil-pool-house-1280.webp" srcset="/assets/images/accueil-pool-house-640.webp 640w, /assets/images/accueil-pool-house-1280.webp 1280w, /assets/images/accueil-pool-house-1920.webp 1920w" sizes="(max-width: 760px) 100vw, 55vw" alt="Visuel 3D d&#39;une maison et de son pool house au bord de la piscine, à Saint-Médard-en-Jalles" width="1280" height="853" fetchpriority="high" loading="eager" decoding="sync">
+  </picture>
+</figure>
+    <span class="planche-balayage" aria-hidden="true"></span>
+    <p class="planche-cartouche"><span>Planche 01</span><span>Visuel 3D · pool house · Saint-Médard-en-Jalles</span></p>
+  </div>
+</section>
+<section class="dossier fond-bleu" id="dossier" data-moment>
+  <div class="dossier-tete">
+    <p class="surtitre">Avant de dessiner</p>
+    <h2 class="dossier-titre" data-anime="lignes">Quel dossier pour agrandir ?</h2>
+    <p class="dossier-intro">Tirez la poignée jaune : la maison grandit, et la règle d&#39;urbanisme suit.</p>
+  </div>
+  <div class="dossier-dessin">
+    <div class="dossier-modes" role="group" aria-label="Type de projet">
+      <button type="button" class="mode" data-mode="etendre" aria-pressed="true">Étendre</button>
+      <button type="button" class="mode" data-mode="surelever" aria-pressed="false">Surélever</button>
+    </div>
+    <div class="maison-cadre">
+      <svg class="maison" viewBox="0 0 680 360" data-maison aria-hidden="true" focusable="false" data-visuel>
+  <defs><pattern id="tuiles" width="6" height="6" patternUnits="userSpaceOnUse"><line x1="0" y1="5.5" x2="6" y2="5.5"/></pattern>
+  <pattern id="hachures" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8"/></pattern></defs>
+  <rect class="maison-terre" x="0" y="300" width="680" height="60" data-m="terre"/>
+  <path class="maison-trait maison-sol" d="M0 300H680" data-m="sol"/>
+  <path class="maison-fantome" d="M30 222V151.8H212V222M19.6 151.8L76.8 93.3H165.2L222.4 151.8Z" data-m="fantome"/>
+  <text class="maison-fantome-texte" x="121" y="77.7" data-m="fantomeTexte">Et en surélevant ?</text>
+  <path class="maison-toit" d="M17 222L95 157H251L329 222Z" data-m="toit"/>
+  <path class="maison-trait" d="M30 300V222H316V300Z" data-m="maison"/>
+  <path class="maison-trait maison-fin" d="M149.6 300V244.1H178.2V300 M56 242.8h36.4v31.2h-36.4Z M222.4 242.8h62.4v57.2h-62.4Z" data-m="ouvertures"/>
+  <text class="maison-texte" x="30" y="340.3" data-m="maisonTexte">maison actuelle · 110 m²</text>
+  <path class="maison-neuf" d="M316 300V224.6H454.7V300Z" data-m="ext"/>
+  <path class="maison-trait maison-fin maison-jaune" d="M343.7 300V245.4h83.2V300" data-m="extBaie"/>
+  <path class="maison-neuf" d="M0 0" data-m="sur"/>
+  <path class="maison-neuf maison-neuf-toit" d="" data-m="surToit"/>
+  <path class="maison-trait maison-fin maison-jaune" d="" data-m="surFenetres"/>
+  <path class="maison-cote" d="M316 323.4H454.7M316 315.6v15.6M454.7 315.6v15.6" data-m="cote"/>
+  <text class="maison-cote-texte" x="385.3" y="350.7" data-m="coteTexte">5,3 m</text>
+</svg>
+      <button type="button" class="poignee" data-poignee data-effet="maison-qui-grandit" role="slider" aria-label="Surface créée" aria-valuemin="8" aria-valuemax="80" aria-valuenow="32" aria-valuetext="32 m²" style="--px:66.86764705882354%;--py:72.86111111111111%"><span aria-hidden="true"></span></button>
+      <p class="maison-m2" data-etiquette aria-hidden="true"><span data-m2-dessin>32</span>&nbsp;m² créés</p>
+    </div>
+  </div>
+  <div class="dossier-panneau">
+    <div class="verdict" aria-live="polite">
+      <p class="verdict-titre">Votre dossier</p>
+      <p class="tampon" data-tampon data-verdict="dp">Déclaration préalable</p>
+      <p class="verdict-texte" data-verdict-texte>Un dossier plus court, déposé en mairie.</p>
+    </div>
+    <div class="jauge" aria-hidden="true">
+      <span class="jauge-rempli" data-jauge></span>
+      <span class="jauge-repere" style="--a:25%"><b>20 m²</b></span><span class="jauge-repere" style="--a:50%" data-repere-40><b>40 m²</b></span>
+    </div>
+    <div class="reglages">
+      <div class="reglage">
+        <p class="reglage-nom" id="r-surface">Surface créée</p>
+        <div class="pas"><button type="button" class="pas-bouton" data-pas="-2" aria-label="Retirer 2 m²">−</button><output class="pas-valeur" aria-labelledby="r-surface"><span data-m2>32</span>&nbsp;m²</output><button type="button" class="pas-bouton" data-pas="2" aria-label="Ajouter 2 m²">+</button></div>
+      </div>
+      <div class="reglage">
+        <p class="reglage-nom" id="r-existant">Maison aujourd&#39;hui</p>
+        <div class="pas"><button type="button" class="pas-bouton" data-existant="-10" aria-label="Retirer 10 m² à la maison actuelle">−</button><output class="pas-valeur" aria-labelledby="r-existant"><span data-existant-valeur>110</span>&nbsp;m²</output><button type="button" class="pas-bouton" data-existant="10" aria-label="Ajouter 10 m² à la maison actuelle">+</button></div>
+      </div>
+      <div class="reglage">
+        <p class="reglage-nom" id="r-zone">Terrain en zone urbaine d&#39;un PLU</p>
+        <div class="bascule" role="group" aria-labelledby="r-zone"><button type="button" data-zone="u" aria-pressed="true">Oui</button><button type="button" data-zone="hors" aria-pressed="false">Non</button></div>
+      </div>
+    </div>
+    <p class="total">Total après travaux&nbsp;: <strong><span data-total>142</span>&nbsp;m²</strong> <span class="total-seuil">/ 150 m²</span></p>
+    <div class="pieces masque-ecran-bas">
+      <p class="pieces-titre">Ce que nous dessinons</p>
+      <ul class="pieces-liste" data-pieces data-dp="[&quot;Plan de situation&quot;,&quot;Plan de masse&quot;,&quot;Coupe&quot;,&quot;Façades et toitures&quot;,&quot;Insertion&quot;,&quot;Photos&quot;]" data-pc="[&quot;PCMI 1 · situation&quot;,&quot;PCMI 2 · masse&quot;,&quot;PCMI 3 · coupe&quot;,&quot;PCMI 4 · notice&quot;,&quot;PCMI 5 · façades&quot;,&quot;PCMI 6 · insertion&quot;,&quot;PCMI 7 et 8 · photos&quot;]"><li>Plan de situation</li><li>Plan de masse</li><li>Coupe</li><li>Façades et toitures</li><li>Insertion</li><li>Photos</li></ul>
+    </div>
+    <p class="dossier-actions"><a href="/contact?type=extension&amp;surface=32&amp;zone=u&amp;existant=110#formulaire" class="bouton" data-libelle="Contact" data-lien-etude>Demander l&#39;étude de ce projet</a></p>
+    <p class="dossier-source masque-ecran-bas">Seuils de service-public.gouv.fr (fiche F36777, vérifiée le 11 décembre 2026), sur la surface de plancher et l&#39;emprise au sol créées. Votre mairie confirme pour un cas précis.</p>
+  </div>
+  <template data-textes-verdict>{"dp":["Déclaration préalable","Un dossier plus court, déposé en mairie."],"pc":["Permis de construire","Le dossier complet : plans, coupe, façades, notice et insertion."],"pcArchi":["Permis et architecte","Plus de 150 m² au total : un architecte doit signer le permis. Parlons-en dès l'étude."],"existant":"maison actuelle","fantome":{"etendre":"Et en surélevant ?","surelever":"Et en étendant ?"}}</template>
+</section>
+<section class="prestations-accueil fond-papier" id="prestations">
+  <div class="conteneur">
+    <div class="section-tete">
+      <h2 data-anime="lignes">Trois façons de gagner de la place</h2>
+      <p data-anime>Chaque maison a sa réponse. Nous l&#39;étudions avec vous, selon vos besoins et votre budget.</p>
+    </div>
+    <ul class="trois" data-anime="cascade">
+      <li class="carte-presta">
+        <figure class="media carte-presta-media" style="--cadrage:50% 50%;aspect-ratio:4 / 3">
+  <picture>
+    <img src="/assets/images/v3d-eysines-1168.webp" srcset="/assets/images/v3d-eysines-480.webp 480w, /assets/images/v3d-eysines-640.webp 640w, /assets/images/v3d-eysines-1168.webp 1168w" sizes="(max-width: 760px) 90vw, 30vw" alt="" width="1168" height="778" loading="lazy" decoding="async">
+  </picture><figcaption class="media-legende">Visuel 3D · Eysines</figcaption>
+</figure>
+        <span class="cote-trait" data-effet="cote-qui-mesure" aria-hidden="true"></span>
+        <h3>Rénover</h3>
+        <p>Moderniser, réaménager les espaces, gagner en confort.</p>
+        <a href="/prestations#renovation" class="lien-fleche" data-libelle="Prestations" aria-label="Voir la prestation : Rénover">Voir la prestation</a>
+      </li><li class="carte-presta">
+        <figure class="media carte-presta-media" style="--cadrage:50% 50%;aspect-ratio:4 / 3">
+  <picture>
+    <img src="/assets/images/presta-etendre-1168.webp" srcset="/assets/images/presta-etendre-480.webp 480w, /assets/images/presta-etendre-640.webp 640w, /assets/images/presta-etendre-1168.webp 1168w" sizes="(max-width: 760px) 90vw, 30vw" alt="" width="1168" height="778" loading="lazy" decoding="async">
+  </picture><figcaption class="media-legende">Chantier · Bordeaux Caudéran</figcaption>
+</figure>
+        <span class="cote-trait" data-effet="cote-qui-mesure" aria-hidden="true"></span>
+        <h3>Étendre</h3>
+        <p>Agrandir la maison sans déménager, en continuité de l&#39;existant.</p>
+        <a href="/prestations#extension" class="lien-fleche" data-libelle="Prestations" aria-label="Voir la prestation : Étendre">Voir la prestation</a>
+      </li><li class="carte-presta">
+        <figure class="media carte-presta-media" style="--cadrage:50% 50%;aspect-ratio:4 / 3">
+  <picture>
+    <img src="/assets/images/presta-surelever-1168.webp" srcset="/assets/images/presta-surelever-480.webp 480w, /assets/images/presta-surelever-640.webp 640w, /assets/images/presta-surelever-1168.webp 1168w" sizes="(max-width: 760px) 90vw, 30vw" alt="" width="1168" height="778" loading="lazy" decoding="async">
+  </picture><figcaption class="media-legende">Chantier · Carbon-Blanc</figcaption>
+</figure>
+        <span class="cote-trait" data-effet="cote-qui-mesure" aria-hidden="true"></span>
+        <h3>Surélever</h3>
+        <p>Ajouter un étage sans rien prendre au jardin.</p>
+        <a href="/prestations#surelevation" class="lien-fleche" data-libelle="Prestations" aria-label="Voir la prestation : Surélever">Voir la prestation</a>
+      </li>
+    </ul>
+  </div>
+</section>
+<section class="chantier fond-bleu" id="chantier">
+  <div class="conteneur chantier-grille">
+    <div class="chantier-texte">
+      <p class="surtitre">Jusqu&#39;au chantier</p>
+      <h2 data-anime="lignes">Carbon-Blanc : un étage en ossature bois</h2>
+      <p data-anime>Surélévation d&#39;une maison individuelle, avril 2025. Les plans, le permis, puis la mise en relation avec les entreprises : un interlocuteur unique jusqu&#39;à la concrétisation.</p>
+      <p data-anime><a href="/realisations#carbon-blanc" class="lien-fleche" data-libelle="Réalisations">Le chantier en photos</a></p>
+    </div>
+    <ol class="tirages">
+      <li class="tirage" style="--i:0" data-effet="tirages-qui-se-posent"><figure class="media tirage-media" style="--cadrage:50% 50%;aspect-ratio:4 / 3">
+  <picture>
+    <img src="/assets/images/cb-depose-960.webp" srcset="/assets/images/cb-depose-480.webp 480w, /assets/images/cb-depose-640.webp 640w, /assets/images/cb-depose-960.webp 960w" sizes="(max-width: 760px) 45vw, 22vw" alt="" width="960" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure><p class="tirage-legende"><span>01</span> La toiture d&#39;origine est déposée.</p></li><li class="tirage" style="--i:1" data-effet="tirages-qui-se-posent"><figure class="media tirage-media" style="--cadrage:50% 50%;aspect-ratio:4 / 3">
+  <picture>
+    <img src="/assets/images/cb-levage-960.webp" srcset="/assets/images/cb-levage-480.webp 480w, /assets/images/cb-levage-640.webp 640w, /assets/images/cb-levage-960.webp 960w" sizes="(max-width: 760px) 45vw, 22vw" alt="" width="960" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure><p class="tirage-legende"><span>02</span> Les panneaux d&#39;ossature bois arrivent par la grue.</p></li><li class="tirage" style="--i:2" data-effet="tirages-qui-se-posent"><figure class="media tirage-media" style="--cadrage:50% 50%;aspect-ratio:4 / 3">
+  <picture>
+    <img src="/assets/images/cb-charpente-960.webp" srcset="/assets/images/cb-charpente-480.webp 480w, /assets/images/cb-charpente-640.webp 640w, /assets/images/cb-charpente-960.webp 960w" sizes="(max-width: 760px) 45vw, 22vw" alt="" width="960" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure><p class="tirage-legende"><span>03</span> La charpente du nouvel étage est posée.</p></li><li class="tirage" style="--i:3" data-effet="tirages-qui-se-posent"><figure class="media tirage-media" style="--cadrage:50% 50%;aspect-ratio:4 / 3">
+  <picture>
+    <img src="/assets/images/cb-fini-960.webp" srcset="/assets/images/cb-fini-480.webp 480w, /assets/images/cb-fini-640.webp 640w, /assets/images/cb-fini-960.webp 960w" sizes="(max-width: 760px) 45vw, 22vw" alt="" width="960" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure><p class="tirage-legende"><span>04</span> La maison avec son nouvel étage.</p></li>
+    </ol>
+  </div>
+</section>
+<section class="realisations-carte fond-papier" id="realisations">
+  <div class="conteneur carte-grille">
+    <div class="carte-cadre"><svg class="carte " viewBox="0 0 549 480" aria-hidden="true" focusable="false" data-fx="trace" data-visuel>
+  <g class="carte-quadrillage"><line x1="55" y1="0" x2="55" y2="480"/><line x1="110" y1="0" x2="110" y2="480"/><line x1="165" y1="0" x2="165" y2="480"/><line x1="220" y1="0" x2="220" y2="480"/><line x1="275" y1="0" x2="275" y2="480"/><line x1="330" y1="0" x2="330" y2="480"/><line x1="385" y1="0" x2="385" y2="480"/><line x1="440" y1="0" x2="440" y2="480"/><line x1="495" y1="0" x2="495" y2="480"/><line x1="0" y1="55" x2="549" y2="55"/><line x1="0" y1="110" x2="549" y2="110"/><line x1="0" y1="165" x2="549" y2="165"/><line x1="0" y1="220" x2="549" y2="220"/><line x1="0" y1="275" x2="549" y2="275"/><line x1="0" y1="330" x2="549" y2="330"/><line x1="0" y1="385" x2="549" y2="385"/><line x1="0" y1="440" x2="549" y2="440"/></g>
+  <path class="carte-cote" data-fx-trait d="M82 0 L72.1 18 L48.1 68 L43.8 128 L39.6 188 L33.9 248 L26.9 308 L19.8 368 L17.5 394"/><path class="carte-cote" data-fx-trait d="M31.1 408 L24 448 L19.8 480"/>
+  <path class="carte-bassin" data-fx-trait d="M18.4 393.6 L33.9 372 L50.9 352 L76.4 356 L84.8 380 L67.9 396 L45.2 404 L31.1 408 Z"/>
+  <path class="carte-eau carte-eau--large" data-fx-trait d="M72.1 18 L101.8 68 L141.4 128 L172.5 188 L198 228 L213.5 234"/>
+  <path class="carte-eau" data-fx-trait d="M213.5 234 L219.2 268 L217.8 304 L226.2 328 L248.9 360 L288.5 388 L336.5 412 L373.3 420 L415.7 448"/><path class="carte-eau" data-fx-trait d="M213.5 234 L246 252 L274.3 268 L305.4 282 L356.3 296 L415.7 312 L472.3 308 L509.9 306.8 L548.6 300"/>
+  <text class="carte-nom carte-nom--ocean" x="16.4" y="304" transform="rotate(-88 16.4 304)">Océan Atlantique</text>
+  <text class="carte-nom" x="73.5" y="426">Bassin d&#39;Arcachon</text>
+  <text class="carte-nom" x="294.1" y="392">Garonne</text>
+  <text class="carte-nom" x="395.9" y="268">Dordogne</text>
+  <g class="carte-bureau" transform="translate(180.7 350.8)"><g class="carte-bureau-onde" data-effet="onde-depuis-cestas"><circle r="22"/></g><rect x="-6" y="-6" width="12" height="12" transform="rotate(45)"/></g>
+  <g class="carte-visuel" transform="translate(199.4 339.2)"><g class="carte-point"><circle r="6"/></g></g><g class="carte-visuel" transform="translate(254.2 295.6)"><g class="carte-point"><circle r="6"/></g></g><g class="carte-visuel" transform="translate(189.5 294.4)"><g class="carte-point"><circle r="6"/></g></g><g class="carte-visuel" transform="translate(170.5 289.6)"><g class="carte-point"><circle r="6"/></g></g><g class="carte-visuel" transform="translate(71.5 393.6)"><g class="carte-point"><circle r="6"/></g></g><g class="carte-visuel" transform="translate(245.5 366.4)"><g class="carte-point"><circle r="6"/></g></g>
+  <g class="carte-chantier" data-point="cauderan" transform="translate(199.9 307.2)"><g class="carte-point" data-effet="carte-des-chantiers"><circle class="carte-halo" r="16"/><circle r="11"/><text y="4.5">1</text></g></g><g class="carte-chantier" data-point="carbon-blanc" transform="translate(230.5 290.4)"><g class="carte-point" data-effet="carte-des-chantiers"><circle class="carte-halo" r="16"/><circle r="11"/><text y="4.5">2</text></g></g><g class="carte-chantier" data-point="cestas-extension" transform="translate(188.1 343.2)"><g class="carte-point" data-effet="carte-des-chantiers"><circle class="carte-halo" r="16"/><circle r="11"/><text y="4.5">3</text></g></g><g class="carte-chantier" data-point="villenave" transform="translate(213.2 335.6)"><g class="carte-point" data-effet="carte-des-chantiers"><circle class="carte-halo" r="16"/><circle r="11"/><text y="4.5">4</text></g></g><g class="carte-chantier" data-point="camblanes" transform="translate(235.3 341.6)"><g class="carte-point" data-effet="carte-des-chantiers"><circle class="carte-halo" r="16"/><circle r="11"/><text y="4.5">5</text></g></g><g class="carte-chantier" data-point="cestas-surelevation" transform="translate(172.5 359.2)"><g class="carte-point" data-effet="carte-des-chantiers"><circle class="carte-halo" r="16"/><circle r="11"/><text y="4.5">6</text></g></g><g class="carte-chantier" data-point="bergerac" transform="translate(509.9 306.8)"><g class="carte-point" data-effet="carte-des-chantiers"><circle class="carte-halo" r="16"/><circle r="11"/><text y="4.5">7</text></g></g>
+</svg></div>
+    <div class="carte-texte">
+      <p class="surtitre">Réalisations</p>
+      <h2 data-anime="lignes">Sept chantiers, six visuels 3D</h2>
+      <p data-anime>De Cestas à Bergerac, chaque point est un projet dessiné par le bureau.</p>
+      <ol class="carte-liste">
+        <li><a href="/realisations#projet-cauderan" data-libelle="Réalisations" data-vers-point="cauderan"><span class="carte-num">1</span><span class="carte-lieu">Bordeaux Caudéran</span><span class="carte-quoi">Extension · Août 2025</span></a></li><li><a href="/realisations#projet-carbon-blanc" data-libelle="Réalisations" data-vers-point="carbon-blanc"><span class="carte-num">2</span><span class="carte-lieu">Carbon-Blanc</span><span class="carte-quoi">Surélévation · Avril 2025</span></a></li><li><a href="/realisations#projet-cestas-extension" data-libelle="Réalisations" data-vers-point="cestas-extension"><span class="carte-num">3</span><span class="carte-lieu">Cestas</span><span class="carte-quoi">Rénovation · Juin 2025</span></a></li><li><a href="/realisations#projet-villenave" data-libelle="Réalisations" data-vers-point="villenave"><span class="carte-num">4</span><span class="carte-lieu">Villenave-d&#39;Ornon</span><span class="carte-quoi">Extension · Avril 2025</span></a></li><li><a href="/realisations#projet-camblanes" data-libelle="Réalisations" data-vers-point="camblanes"><span class="carte-num">5</span><span class="carte-lieu">Camblanes-et-Meynac</span><span class="carte-quoi">Construction · Février 2023</span></a></li><li><a href="/realisations#projet-cestas-surelevation" data-libelle="Réalisations" data-vers-point="cestas-surelevation"><span class="carte-num">6</span><span class="carte-lieu">Cestas</span><span class="carte-quoi">Surélévation · Juillet 2021</span></a></li><li><a href="/realisations#projet-bergerac" data-libelle="Réalisations" data-vers-point="bergerac"><span class="carte-num">7</span><span class="carte-lieu">Bergerac</span><span class="carte-quoi">Rénovation · Octobre 2022 à juillet 2023</span></a></li>
+      </ol>
+      <p class="carte-legende"><span class="leg leg--chantier" aria-hidden="true"></span>Chantier suivi <span class="leg leg--visuel" aria-hidden="true"></span>Visuel 3D</p>
+      <p><a href="/realisations" class="lien-fleche" data-libelle="Réalisations">Toutes les réalisations</a></p>
+    </div>
+  </div>
+</section>
+<section class="avis fond-bleu" id="avis">
+  <div class="conteneur">
+    <div class="section-tete section-tete--large">
+      <p class="surtitre">Avis clients</p>
+      <h2 data-anime="lignes">« Notre permis du premier coup »</h2>
+      <p data-anime>Onze clients, onze projets : garages, extensions, maisons neuves.</p>
+    </div>
+    <ul class="calques" id="avis-liste">
+      <li class="calque" data-effet="avis-en-calques" style="--i:0"><blockquote><p>«&nbsp;Nous avons eu notre permis de construire du premier coup.&nbsp;»</p></blockquote><p class="calque-qui"><strong>Solène Ewseroff</strong><span>Extension et carport</span></p></li><li class="calque" data-effet="avis-en-calques" style="--i:1"><blockquote><p>«&nbsp;Le permis de construire a été obtenu sans aucune difficulté.&nbsp;»</p></blockquote><p class="calque-qui"><strong>Richard Mercier</strong><span>Extension</span></p></li><li class="calque" data-effet="avis-en-calques" style="--i:2"><blockquote><p>«&nbsp;Un suivi irréprochable, très disponible, nous ne pouvons que le recommander.&nbsp;»</p></blockquote><p class="calque-qui"><strong>Gérard Jeanne</strong><span>Garage</span></p></li><li class="calque" data-effet="avis-en-calques" style="--i:3"><blockquote><p>«&nbsp;Je recommande très fortement : sérieux, réactif, joignable, professionnel.&nbsp;»</p></blockquote><p class="calque-qui"><strong>Aurélien Guyot</strong><span>Projet de maison</span></p></li><li class="calque" data-effet="avis-en-calques" style="--i:4"><blockquote><p>«&nbsp;Boulot fait et bien fait pour un permis de construire compliqué.&nbsp;»</p></blockquote><p class="calque-qui"><strong>Benjamin Dutoit</strong><span>Permis de construire</span></p></li><li class="calque" data-effet="avis-en-calques" style="--i:5"><blockquote><p>«&nbsp;Votre projet est détaillé, et un suivi du début à la fin.&nbsp;»</p></blockquote><p class="calque-qui"><strong>Hassan Ben Ali</strong><span>Garage, clôtures et fenêtres</span></p></li><li class="calque calque--plus" data-effet="avis-en-calques" style="--i:0" data-avis-plus hidden><blockquote><p>«&nbsp;Merci à Monsieur Sanchez pour la qualité de son travail.&nbsp;»</p></blockquote><p class="calque-qui"><strong>Mathieu Kerguinas</strong><span>Accompagnement de projet</span></p></li><li class="calque calque--plus" data-effet="avis-en-calques" style="--i:1" data-avis-plus hidden><blockquote><p>«&nbsp;Travail de qualité, sérieux et rapide.&nbsp;»</p></blockquote><p class="calque-qui"><strong>Hélène Tekin</strong><span>Construction de maison</span></p></li><li class="calque calque--plus" data-effet="avis-en-calques" style="--i:2" data-avis-plus hidden><blockquote><p>«&nbsp;M. Sanchez est plus que professionnel.&nbsp;»</p></blockquote><p class="calque-qui"><strong>Mathilde Dubois</strong><span>Construction de maison</span></p></li><li class="calque calque--plus" data-effet="avis-en-calques" style="--i:3" data-avis-plus hidden><blockquote><p>«&nbsp;Un grand merci à Monsieur Sanchez, qui a su être professionnel.&nbsp;»</p></blockquote><p class="calque-qui"><strong>Jenni Foix</strong><span>Permis de construire</span></p></li><li class="calque calque--plus" data-effet="avis-en-calques" style="--i:4" data-avis-plus hidden><blockquote><p>«&nbsp;Je recommande sans hésitation.&nbsp;»</p></blockquote><p class="calque-qui"><strong>Emilie Lefevre</strong><span>Déclaration préalable, garage</span></p></li>
+    </ul>
+    <p class="avis-plus"><button type="button" class="bouton bouton--contour" data-avis-bouton aria-expanded="false" aria-controls="avis-liste" data-plus="Lire les cinq autres avis" data-moins="Masquer les cinq autres avis">Lire les cinq autres avis</button></p>
+  </div>
+</section>
+<section class="fin fond-jaune" id="fin">
+  <div class="conteneur fin-grille">
+    <div>
+      <h2 class="fin-titre" data-anime="lignes">Votre maison a de la place. Dessinons-la.</h2>
+      <p data-anime>Racontez-nous votre projet : nous vous recontactons pour l&#39;étude de faisabilité.</p>
+      <p class="fin-actions" data-anime><a href="/contact#formulaire" class="bouton bouton--bleu" data-libelle="Contact">Demander une étude</a> <a class="fin-tel" href="tel:+33673166466">06 73 16 64 66</a></p>
+      <p class="fin-zone" data-anime><strong>Où nous intervenons</strong> Cestas, Pessac, Mérignac, Canéjan, Léognan, Bordeaux Métropole, Bassin d&#39;Arcachon et toute la Gironde.</p>
+    </div>
+    <svg class="fin-dessin" viewBox="0 0 420 300" fill="none" aria-hidden="true" data-fx="trace" data-visuel>
+      <path d="M30 262H400"/><path d="M60 262V170L150 108L240 170V262"/><path d="M40 184L150 96L260 184"/><path d="M240 262V186H352V262"/><path d="M240 186H352" stroke-dasharray="6 6"/><path d="M98 262V214H128V262"/><path d="M168 196H212V228H168Z"/><path d="M262 262V218H330V262"/><path d="M240 282H352M240 276V288M352 276V288"/>
+    </svg>
+  </div>
+</section>
+</main>
+<footer class="pied" id="pied">
+  <div class="conteneur pied-grille">
+    <div>
+      <p class="pied-marque"><img src="/assets/images/logo.svg" alt="" width="58" height="40">Concept Plan 3D</p>
+      <p>Bureau d&#39;études · 33610 Cestas, Gironde<br><a href="tel:+33673166466">06 73 16 64 66</a><br><a href="mailto:contact@concept-plan-3d.fr">contact@concept-plan-3d.fr</a></p>
+      <p class="pied-legal">SIRET 814 547 204 00036</p>
+    </div>
+    <nav aria-label="Le site">
+      <p><strong>Le site</strong></p>
+      <ul><li><a href="/" data-libelle="Accueil" aria-current="page">Accueil</a></li><li><a href="/prestations" data-libelle="Prestations">Prestations</a></li><li><a href="/plans-permis" data-libelle="Plans et permis">Plans et permis</a></li><li><a href="/realisations" data-libelle="Réalisations">Réalisations</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div>
+      <p><strong>Suivre le bureau</strong></p>
+      <ul><li><a href="https://www.instagram.com/conceptplan3d" target="_blank" rel="noopener">Instagram</a></li><li><a href="https://www.facebook.com/CONCEPTPLAN3D" target="_blank" rel="noopener">Facebook</a></li><li><a href="https://www.tiktok.com/@conceptplan3d" target="_blank" rel="noopener">TikTok</a></li><li><a href="https://www.linkedin.com/in/jean-pierre-sanchez-3420a5193" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="#haut" data-sans-transition>Retour en haut</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="conteneur pied-bas"><p>Mentions légales&nbsp;: à compléter · Politique de confidentialité&nbsp;: à compléter</p><p>Maquette de démonstration : formulaires simulés, rien n&#39;est envoyé.</p><p>© Concept Plan 3D</p></div>
+</footer>
+<div data-barre-fixe>
+  <a class="bouton bouton--contour" href="tel:+33673166466">Appeler</a>
+  <a class="bouton" href="/contact#formulaire" data-libelle="Contact">Demander une étude</a>
+</div>
+</body>
+</html>

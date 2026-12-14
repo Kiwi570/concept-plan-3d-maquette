@@ -1,0 +1,7 @@
+{
+  "siteActuel": "www.concept-plan-3d.fr",
+  "pagesTypes": ["/", "/prestations", "/plans-permis", "/realisations", "/contact"],
+  "effets": ["maison-qui-grandit", "planche-qui-respire", "cote-qui-mesure", "tirages-qui-se-posent", "carte-des-chantiers", "onde-depuis-cestas", "avis-en-calques", "tampons-des-etapes", "numero-qui-glisse", "du-plan-au-rendu", "barres-des-seuils", "planches-qui-s-etalent", "rangee-qui-glisse", "mosaique-qui-se-pose"],
+  "lieuxReels": ["Cestas", "Bordeaux", "Caudéran", "Carbon-Blanc", "Villenave-d'Ornon", "Camblanes-et-Meynac", "Bergerac", "Saint-Médard-en-Jalles", "Montussan", "Gradignan", "Eysines", "Gujan-Mestras", "Beautiran", "Pessac", "Mérignac", "Canéjan", "Léognan", "Ayguemorte-les-Graves", "Gironde"],
+  "momentGestes": ["[data-mode=\"surelever\"]", "[data-pas=\"2\"]", "[data-zone=\"hors\"]"]
+}

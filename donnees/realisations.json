@@ -1,0 +1,262 @@
+{
+ "chantiers": [
+  {
+   "id": "cauderan",
+   "type": "extension",
+   "titre": "Extension d'une maison individuelle",
+   "commune": "Bordeaux Caudéran",
+   "cp": "33200",
+   "date": "Août 2025",
+   "image": "real-cauderan",
+   "lat": 44.852,
+   "lon": -0.613,
+   "recit": true
+  },
+  {
+   "id": "carbon-blanc",
+   "type": "surelevation",
+   "titre": "Surélévation d'une maison individuelle",
+   "commune": "Carbon-Blanc",
+   "cp": "33560",
+   "date": "Avril 2025",
+   "image": "real-carbon-blanc",
+   "lat": 44.894,
+   "lon": -0.505,
+   "recit": true
+  },
+  {
+   "id": "cestas-extension",
+   "type": "renovation",
+   "titre": "Rénovation et extension d'une maison",
+   "commune": "Cestas",
+   "cp": "33610",
+   "date": "Juin 2025",
+   "image": "real-cestas-ext",
+   "lat": 44.762,
+   "lon": -0.655
+  },
+  {
+   "id": "villenave",
+   "type": "extension",
+   "titre": "Extension d'une maison individuelle",
+   "commune": "Villenave-d'Ornon",
+   "cp": "33140",
+   "date": "Avril 2025",
+   "image": "real-villenave",
+   "lat": 44.781,
+   "lon": -0.566
+  },
+  {
+   "id": "camblanes",
+   "type": "construction",
+   "titre": "Construction d'un garage",
+   "commune": "Camblanes-et-Meynac",
+   "cp": "33360",
+   "date": "Février 2023",
+   "image": "real-camblanes",
+   "lat": 44.766,
+   "lon": -0.488
+  },
+  {
+   "id": "cestas-surelevation",
+   "type": "surelevation",
+   "titre": "Surélévation d'une maison individuelle",
+   "commune": "Cestas",
+   "cp": "33610",
+   "date": "Juillet 2021",
+   "image": "real-cestas-sur",
+   "lat": 44.722,
+   "lon": -0.71
+  },
+  {
+   "id": "bergerac",
+   "type": "renovation",
+   "titre": "Rénovation d'un immeuble en quatre appartements",
+   "commune": "Bergerac",
+   "cp": "24100",
+   "date": "Octobre 2022 à juillet 2023",
+   "image": "real-bergerac",
+   "lat": 44.853,
+   "lon": 0.483
+  }
+ ],
+ "visuels": [
+  {
+   "id": "gradignan",
+   "type": "visuel",
+   "titre": "Surélévation",
+   "commune": "Gradignan",
+   "image": "v3d-gradignan",
+   "lat": 44.772,
+   "lon": -0.615
+  },
+  {
+   "id": "montussan",
+   "type": "visuel",
+   "titre": "Maison individuelle, toiture en tuiles",
+   "commune": "Montussan",
+   "image": "v3d-montussan",
+   "lat": 44.881,
+   "lon": -0.421
+  },
+  {
+   "id": "eysines",
+   "type": "visuel",
+   "titre": "Rénovation complète et piscine",
+   "commune": "Eysines",
+   "image": "v3d-eysines",
+   "lat": 44.884,
+   "lon": -0.65
+  },
+  {
+   "id": "saint-medard",
+   "type": "visuel",
+   "titre": "Pool house au bord de la piscine",
+   "commune": "Saint-Médard-en-Jalles",
+   "image": "v3d-saint-medard",
+   "lat": 44.896,
+   "lon": -0.717
+  },
+  {
+   "id": "gujan",
+   "type": "visuel",
+   "titre": "Maison, dépendance et piscine",
+   "commune": "Gujan-Mestras",
+   "image": "v3d-gujan",
+   "lat": 44.636,
+   "lon": -1.067
+  },
+  {
+   "id": "beautiran",
+   "type": "visuel",
+   "titre": "Extension d'une maison",
+   "commune": "Beautiran",
+   "image": "v3d-beautiran",
+   "lat": 44.704,
+   "lon": -0.452
+  }
+ ],
+ "types": {
+  "extension": "Extension",
+  "surelevation": "Surélévation",
+  "renovation": "Rénovation",
+  "construction": "Construction",
+  "visuel": "Visuel 3D"
+ },
+ "surfaces": [
+  {
+   "valeur": "127,73",
+   "texte": "Maison individuelle avec étage, surface habitable"
+  },
+  {
+   "valeur": "267,34",
+   "texte": "Maison individuelle avec étage"
+  },
+  {
+   "valeur": "56,22",
+   "texte": "Ajoutés par une surélévation"
+  },
+  {
+   "valeur": "192,28",
+   "texte": "Maison individuelle"
+  },
+  {
+   "valeur": "383,42",
+   "texte": "Salle de sport, avec 42,75 m² de cabinets médicaux"
+  },
+  {
+   "valeur": "108,86",
+   "texte": "Maison individuelle"
+  }
+ ],
+ "pcmi": [
+  {
+   "image": "pcmi-1",
+   "code": "PCMI 1",
+   "titre": "Plan de situation",
+   "texte": "Le terrain sur le cadastre et dans sa commune."
+  },
+  {
+   "image": "pcmi-2-0",
+   "code": "PCMI 2",
+   "titre": "Plan de masse, état des lieux",
+   "texte": "Ce qui existe aujourd'hui sur la parcelle."
+  },
+  {
+   "image": "pcmi-2-1",
+   "code": "PCMI 2",
+   "titre": "Plan de masse, projet",
+   "texte": "Ce qui sera construit, coté et orienté."
+  },
+  {
+   "image": "pcmi-3",
+   "code": "PCMI 3",
+   "titre": "Coupe du terrain",
+   "texte": "La maison dans la pente, du sol au faîtage."
+  },
+  {
+   "image": "pcmi-4",
+   "code": "PCMI 4",
+   "titre": "Notice descriptive",
+   "texte": "Le terrain, le projet, les matériaux et les couleurs."
+  },
+  {
+   "image": "pcmi-5",
+   "code": "PCMI 5",
+   "titre": "Façades et toitures",
+   "texte": "Chaque façade dessinée, avant et après."
+  },
+  {
+   "image": "pcmi-6",
+   "code": "PCMI 6",
+   "titre": "Insertion graphique",
+   "texte": "Le projet dans son environnement réel."
+  },
+  {
+   "image": "pcmi-7",
+   "code": "PCMI 7 et 8",
+   "titre": "Photos de l'environnement",
+   "texte": "Le terrain vu de près, puis de loin."
+  }
+ ],
+ "carbonBlanc": [
+  {
+   "image": "cb-depose",
+   "texte": "La toiture d'origine est déposée."
+  },
+  {
+   "image": "cb-levage",
+   "texte": "Les panneaux d'ossature bois arrivent par la grue."
+  },
+  {
+   "image": "cb-charpente",
+   "texte": "La charpente du nouvel étage est posée."
+  },
+  {
+   "image": "cb-fini",
+   "texte": "La maison avec son nouvel étage."
+  }
+ ],
+ "cauderan": [
+  {
+   "image": "cau-terrain",
+   "texte": "Le terrain, côté jardin, avant les travaux."
+  },
+  {
+   "image": "cau-murs",
+   "texte": "Les murs de l'extension montent."
+  },
+  {
+   "image": "cau-charpente",
+   "texte": "La charpente, vue de l'intérieur."
+  },
+  {
+   "image": "real-cauderan",
+   "texte": "La toiture plate est terminée."
+  },
+  {
+   "image": "cau-interieur",
+   "texte": "Les finitions intérieures."
+  }
+ ]
+}

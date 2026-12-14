@@ -1,0 +1,3229 @@
+{
+  "dossier": "/home/claude/concept-plan-3d-maquette/recu/rognees",
+  "date": "2026-12-14T19:29:19.938Z",
+  "detection": "mesures sharp seulement",
+  "planches": [
+    "planche.jpg",
+    "planche-2.jpg",
+    "planche-3.jpg"
+  ],
+  "legende_planche": "cadre jaune : sujet ; croix rouge : cadrage ; fond rose : à vérifier",
+  "doublons": [
+    {
+      "garder": "projet-consistait-ajouter-etage-2.png",
+      "ecarter": "projet-surelevation-cestas.png",
+      "type": "doublon",
+      "distance": 0,
+      "ressemblance": 0.99
+    },
+    {
+      "garder": "extension-maison-cestas.png",
+      "ecarter": "extension-renovation-maison-individuelle-2.png",
+      "type": "doublon",
+      "distance": 1,
+      "ressemblance": 0.99
+    },
+    {
+      "garder": "construction-garage-camblanes-meynac-2.png",
+      "ecarter": "projet-construction-garage-camblanes.png",
+      "type": "doublon",
+      "distance": 0,
+      "ressemblance": 0.99
+    }
+  ],
+  "images": [
+    {
+      "fichier": "construction-garage-camblanes-meynac-2.png",
+      "nom": "construction-garage-camblanes-meynac-2",
+      "drapeau": null,
+      "largeur": 573,
+      "hauteur": 430,
+      "ratio": "4:3",
+      "ratio_valeur": 1.333,
+      "orientation": "paysage",
+      "format": "png",
+      "poids": 201577,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 0,
+        "l": 87.5,
+        "h": 100,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        45,
+        49
+      ],
+      "cadrage_css": "45% 49%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.32,
+          "ton": "moyen",
+          "recouvre_sujet": 0.69
+        },
+        {
+          "cote": "haut",
+          "score": 0.28,
+          "ton": "clair",
+          "recouvre_sujet": 0.88
+        },
+        {
+          "cote": "bas",
+          "score": 0.2,
+          "ton": "moyen",
+          "recouvre_sujet": 0.88
+        },
+        {
+          "cote": "gauche",
+          "score": 0.07,
+          "ton": "moyen",
+          "recouvre_sujet": 1
+        }
+      ],
+      "qualite": {
+        "nettete": 21.2,
+        "bruit": 0.51,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "573 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "7cf9c8c8f69a9896",
+      "drapeaux": [
+        "petite"
+      ]
+    },
+    {
+      "fichier": "construction-garage-camblanes-meynac-3.png",
+      "nom": "construction-garage-camblanes-meynac-3",
+      "drapeau": null,
+      "largeur": 588,
+      "hauteur": 440,
+      "ratio": "4:3",
+      "ratio_valeur": 1.336,
+      "orientation": "paysage",
+      "format": "png",
+      "poids": 361972,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 0,
+        "l": 96.9,
+        "h": 100,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        46,
+        54
+      ],
+      "cadrage_css": "46% 54%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0,
+          "ton": "clair",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "droite",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.92
+        },
+        {
+          "cote": "haut",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.97
+        },
+        {
+          "cote": "bas",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.97
+        }
+      ],
+      "qualite": {
+        "nettete": 48.5,
+        "bruit": 1.52,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "588 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "9c9157f165656759",
+      "drapeaux": [
+        "petite"
+      ]
+    },
+    {
+      "fichier": "construction-garage-camblanes-meynac.png",
+      "nom": "construction-garage-camblanes-meynac",
+      "drapeau": null,
+      "largeur": 572,
+      "hauteur": 404,
+      "ratio": "1.42",
+      "ratio_valeur": 1.416,
+      "orientation": "paysage",
+      "format": "png",
+      "poids": 146415,
+      "transparence": false,
+      "sujet": {
+        "x": 6.3,
+        "y": 21.7,
+        "l": 84.4,
+        "h": 56.5,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        45,
+        55
+      ],
+      "cadrage_css": "45% 55%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.6,
+          "ton": "clair",
+          "recouvre_sujet": 0.32
+        },
+        {
+          "cote": "bas",
+          "score": 0.35,
+          "ton": "clair",
+          "recouvre_sujet": 0.32
+        },
+        {
+          "cote": "gauche",
+          "score": 0.28,
+          "ton": "clair",
+          "recouvre_sujet": 0.48
+        },
+        {
+          "cote": "droite",
+          "score": 0.2,
+          "ton": "clair",
+          "recouvre_sujet": 0.43
+        }
+      ],
+      "qualite": {
+        "nettete": 52.8,
+        "bruit": 0.56,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "572 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "215a5b353563a761",
+      "drapeaux": [
+        "petite"
+      ]
+    },
+    {
+      "fichier": "creation-appartement-immeuble-bergerac.png",
+      "nom": "creation-appartement-immeuble-bergerac",
+      "drapeau": null,
+      "largeur": 564,
+      "hauteur": 420,
+      "ratio": "4:3",
+      "ratio_valeur": 1.343,
+      "orientation": "paysage",
+      "format": "png",
+      "poids": 314845,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 0,
+        "l": 100,
+        "h": 100,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        46,
+        37
+      ],
+      "cadrage_css": "46% 37%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.13,
+          "ton": "sombre",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "gauche",
+          "score": 0.04,
+          "ton": "moyen",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "haut",
+          "score": 0.03,
+          "ton": "clair",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "droite",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 1
+        }
+      ],
+      "qualite": {
+        "nettete": 37.9,
+        "bruit": 1.12,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "564 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "01008686ba9a9204",
+      "drapeaux": [
+        "petite"
+      ]
+    },
+    {
+      "fichier": "extension-maison-cestas.png",
+      "nom": "extension-maison-cestas",
+      "drapeau": null,
+      "largeur": 566,
+      "hauteur": 424,
+      "ratio": "4:3",
+      "ratio_valeur": 1.335,
+      "orientation": "paysage",
+      "format": "png",
+      "poids": 390598,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 0,
+        "l": 100,
+        "h": 100,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        41,
+        47
+      ],
+      "cadrage_css": "41% 47%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.03,
+          "ton": "moyen",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "gauche",
+          "score": 0,
+          "ton": "sombre",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "haut",
+          "score": 0,
+          "ton": "clair",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "bas",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 1
+        }
+      ],
+      "qualite": {
+        "nettete": 72.8,
+        "bruit": 1.67,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "566 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "f0b0b7b39ecfcece",
+      "drapeaux": [
+        "petite"
+      ]
+    },
+    {
+      "fichier": "extension-renovation-maison-individuelle-2.png",
+      "nom": "extension-renovation-maison-individuelle-2",
+      "drapeau": null,
+      "largeur": 566,
+      "hauteur": 424,
+      "ratio": "4:3",
+      "ratio_valeur": 1.335,
+      "orientation": "paysage",
+      "format": "png",
+      "poids": 418358,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 0,
+        "l": 100,
+        "h": 100,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        41,
+        47
+      ],
+      "cadrage_css": "41% 47%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.02,
+          "ton": "moyen",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "gauche",
+          "score": 0,
+          "ton": "sombre",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "haut",
+          "score": 0,
+          "ton": "clair",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "bas",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 1
+        }
+      ],
+      "qualite": {
+        "nettete": 108.2,
+        "bruit": 1.88,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "566 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "f0b0b7b39ececece",
+      "doublon_de": {
+        "fichier": "extension-maison-cestas.png",
+        "type": "doublon",
+        "distance": 1,
+        "ressemblance": 0.99
+      },
+      "drapeaux": [
+        "petite",
+        "doublon de extension-maison-cestas.png"
+      ]
+    },
+    {
+      "fichier": "extension-renovation-maison-individuelle-3.png",
+      "nom": "extension-renovation-maison-individuelle-3",
+      "drapeau": null,
+      "largeur": 566,
+      "hauteur": 425,
+      "ratio": "4:3",
+      "ratio_valeur": 1.332,
+      "orientation": "paysage",
+      "format": "png",
+      "poids": 482047,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 0,
+        "l": 93.8,
+        "h": 66.7,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        46,
+        32
+      ],
+      "cadrage_css": "46% 32%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.46,
+          "ton": "moyen",
+          "recouvre_sujet": 0.05
+        },
+        {
+          "cote": "droite",
+          "score": 0.24,
+          "ton": "moyen",
+          "recouvre_sujet": 0.56
+        },
+        {
+          "cote": "gauche",
+          "score": 0.04,
+          "ton": "moyen",
+          "recouvre_sujet": 0.67
+        },
+        {
+          "cote": "haut",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.94
+        }
+      ],
+      "qualite": {
+        "nettete": 69.2,
+        "bruit": 3.01,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "566 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "a8ea6d6d67431596",
+      "drapeaux": [
+        "petite"
+      ]
+    },
+    {
+      "fichier": "extension-renovation-maison-individuelle.png",
+      "nom": "extension-renovation-maison-individuelle",
+      "drapeau": null,
+      "largeur": 566,
+      "hauteur": 424,
+      "ratio": "4:3",
+      "ratio_valeur": 1.335,
+      "orientation": "paysage",
+      "format": "png",
+      "poids": 424300,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 4.2,
+        "l": 100,
+        "h": 95.8,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        51,
+        56
+      ],
+      "cadrage_css": "51% 56%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.36,
+          "ton": "moyen",
+          "recouvre_sujet": 0.88
+        },
+        {
+          "cote": "droite",
+          "score": 0.07,
+          "ton": "moyen",
+          "recouvre_sujet": 0.96
+        },
+        {
+          "cote": "gauche",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.96
+        },
+        {
+          "cote": "bas",
+          "score": 0,
+          "ton": "sombre",
+          "recouvre_sujet": 1
+        }
+      ],
+      "qualite": {
+        "nettete": 84.5,
+        "bruit": 1.69,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "566 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "9116be9a1b118b0b",
+      "drapeaux": [
+        "petite"
+      ]
+    },
+    {
+      "fichier": "facades-projet-montussan.png",
+      "nom": "facades-projet-montussan",
+      "drapeau": null,
+      "largeur": 578,
+      "hauteur": 407,
+      "ratio": "1.42",
+      "ratio_valeur": 1.42,
+      "orientation": "paysage",
+      "format": "png",
+      "poids": 174838,
+      "transparence": false,
+      "sujet": {
+        "x": 9.4,
+        "y": 0,
+        "l": 84.4,
+        "h": 82.6,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        47,
+        45
+      ],
+      "cadrage_css": "47% 45%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.26,
+          "ton": "clair",
+          "recouvre_sujet": 0.42
+        },
+        {
+          "cote": "gauche",
+          "score": 0.04,
+          "ton": "clair",
+          "recouvre_sujet": 0.63
+        },
+        {
+          "cote": "droite",
+          "score": 0.04,
+          "ton": "clair",
+          "recouvre_sujet": 0.7
+        },
+        {
+          "cote": "haut",
+          "score": 0,
+          "ton": "clair",
+          "recouvre_sujet": 0.84
+        }
+      ],
+      "qualite": {
+        "nettete": 73.1,
+        "bruit": 0.67,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "578 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "71314d29313334c3",
+      "drapeaux": [
+        "petite"
+      ]
+    },
+    {
+      "fichier": "facades-projet.png",
+      "nom": "facades-projet",
+      "drapeau": null,
+      "largeur": 578,
+      "hauteur": 406,
+      "ratio": "1.42",
+      "ratio_valeur": 1.424,
+      "orientation": "paysage",
+      "format": "png",
+      "poids": 162944,
+      "transparence": false,
+      "sujet": {
+        "x": 6.3,
+        "y": 0,
+        "l": 84.4,
+        "h": 65.2,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        52,
+        29
+      ],
+      "cadrage_css": "52% 29%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.48,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.27,
+          "ton": "clair",
+          "recouvre_sujet": 0.55
+        },
+        {
+          "cote": "droite",
+          "score": 0.19,
+          "ton": "clair",
+          "recouvre_sujet": 0.5
+        },
+        {
+          "cote": "haut",
+          "score": 0.1,
+          "ton": "clair",
+          "recouvre_sujet": 0.84
+        }
+      ],
+      "qualite": {
+        "nettete": 77.4,
+        "bruit": 0.69,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "578 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "19bacf2379734141",
+      "drapeaux": [
+        "petite"
+      ]
+    },
+    {
+      "fichier": "pcmi-1-0-plan.png",
+      "nom": "pcmi-1-0-plan",
+      "drapeau": null,
+      "largeur": 572,
+      "hauteur": 404,
+      "ratio": "1.42",
+      "ratio_valeur": 1.416,
+      "orientation": "paysage",
+      "format": "png",
+      "poids": 218084,
+      "transparence": false,
+      "sujet": {
+        "x": 31.3,
+        "y": 52.2,
+        "l": 62.5,
+        "h": 30.4,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        75,
+        65
+      ],
+      "cadrage_css": "75% 65%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.51,
+          "ton": "clair",
+          "recouvre_sujet": 0.07
+        },
+        {
+          "cote": "haut",
+          "score": 0.44,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 0.17,
+          "ton": "clair",
+          "recouvre_sujet": 0.31
+        },
+        {
+          "cote": "droite",
+          "score": 0.11,
+          "ton": "clair",
+          "recouvre_sujet": 0.26
+        }
+      ],
+      "qualite": {
+        "nettete": 81.1,
+        "bruit": 0.97,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "572 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "86d9e96d6361a147",
+      "drapeaux": [
+        "petite"
+      ]
+    },
+    {
+      "fichier": "pcmi-2-0-plan.png",
+      "nom": "pcmi-2-0-plan",
+      "drapeau": null,
+      "largeur": 572,
+      "hauteur": 404,
+      "ratio": "1.42",
+      "ratio_valeur": 1.416,
+      "orientation": "paysage",
+      "format": "png",
+      "poids": 152658,
+      "transparence": false,
+      "sujet": {
+        "x": 6.3,
+        "y": 8.7,
+        "l": 87.5,
+        "h": 87,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        59,
+        68
+      ],
+      "cadrage_css": "59% 68%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.54,
+          "ton": "clair",
+          "recouvre_sujet": 0.66
+        },
+        {
+          "cote": "gauche",
+          "score": 0.51,
+          "ton": "clair",
+          "recouvre_sujet": 0.73
+        },
+        {
+          "cote": "droite",
+          "score": 0.31,
+          "ton": "clair",
+          "recouvre_sujet": 0.74
+        },
+        {
+          "cote": "bas",
+          "score": 0.3,
+          "ton": "clair",
+          "recouvre_sujet": 0.77
+        }
+      ],
+      "qualite": {
+        "nettete": 60.4,
+        "bruit": 0.57,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "572 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "4901236921996161",
+      "drapeaux": [
+        "petite"
+      ]
+    },
+    {
+      "fichier": "pcmi-2-1-plan.png",
+      "nom": "pcmi-2-1-plan",
+      "drapeau": null,
+      "largeur": 572,
+      "hauteur": 404,
+      "ratio": "1.42",
+      "ratio_valeur": 1.416,
+      "orientation": "paysage",
+      "format": "png",
+      "poids": 280705,
+      "transparence": false,
+      "sujet": {
+        "x": 3.1,
+        "y": 8.7,
+        "l": 90.6,
+        "h": 82.6,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        47,
+        46
+      ],
+      "cadrage_css": "47% 46%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.3,
+          "ton": "clair",
+          "recouvre_sujet": 0.68
+        },
+        {
+          "cote": "gauche",
+          "score": 0.18,
+          "ton": "clair",
+          "recouvre_sujet": 0.76
+        },
+        {
+          "cote": "droite",
+          "score": 0.17,
+          "ton": "clair",
+          "recouvre_sujet": 0.7
+        },
+        {
+          "cote": "bas",
+          "score": 0.16,
+          "ton": "clair",
+          "recouvre_sujet": 0.68
+        }
+      ],
+      "qualite": {
+        "nettete": 87.9,
+        "bruit": 1.14,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "572 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "65d81a1ea98ce9a1",
+      "drapeaux": [
+        "petite"
+      ]
+    },
+    {
+      "fichier": "pcmi-3-coupe-terrain.png",
+      "nom": "pcmi-3-coupe-terrain",
+      "drapeau": null,
+      "largeur": 572,
+      "hauteur": 404,
+      "ratio": "1.42",
+      "ratio_valeur": 1.416,
+      "orientation": "paysage",
+      "format": "png",
+      "poids": 98856,
+      "transparence": false,
+      "sujet": {
+        "x": 31.3,
+        "y": 47.8,
+        "l": 43.8,
+        "h": 26.1,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        56,
+        57
+      ],
+      "cadrage_css": "56% 57%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.87,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.69,
+          "ton": "clair",
+          "recouvre_sujet": 0.06
+        },
+        {
+          "cote": "droite",
+          "score": 0.48,
+          "ton": "clair",
+          "recouvre_sujet": 0.1
+        },
+        {
+          "cote": "bas",
+          "score": 0.44,
+          "ton": "clair",
+          "recouvre_sujet": 0.11
+        }
+      ],
+      "qualite": {
+        "nettete": 97.4,
+        "bruit": 0.4,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "572 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "c006689696874141",
+      "drapeaux": [
+        "petite",
+        "calme haut/gauche"
+      ]
+    },
+    {
+      "fichier": "pcmi-4-notice-descriptive.png",
+      "nom": "pcmi-4-notice-descriptive",
+      "drapeau": null,
+      "largeur": 572,
+      "hauteur": 404,
+      "ratio": "1.42",
+      "ratio_valeur": 1.416,
+      "orientation": "paysage",
+      "format": "png",
+      "poids": 177968,
+      "transparence": false,
+      "sujet": {
+        "x": 65.6,
+        "y": 47.8,
+        "l": 31.3,
+        "h": 34.8,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        80,
+        70
+      ],
+      "cadrage_css": "80% 70%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.49,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.34,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 0.3,
+          "ton": "clair",
+          "recouvre_sujet": 0.16
+        },
+        {
+          "cote": "droite",
+          "score": 0.13,
+          "ton": "clair",
+          "recouvre_sujet": 0.27
+        }
+      ],
+      "qualite": {
+        "nettete": 98.4,
+        "bruit": 0.75,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "572 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "c3db494973d16143",
+      "drapeaux": [
+        "petite"
+      ]
+    },
+    {
+      "fichier": "pcmi-5-0-facades.png",
+      "nom": "pcmi-5-0-facades",
+      "drapeau": null,
+      "largeur": 572,
+      "hauteur": 404,
+      "ratio": "1.42",
+      "ratio_valeur": 1.416,
+      "orientation": "paysage",
+      "format": "png",
+      "poids": 179190,
+      "transparence": false,
+      "sujet": {
+        "x": 9.4,
+        "y": 13,
+        "l": 65.6,
+        "h": 56.5,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        47,
+        40
+      ],
+      "cadrage_css": "47% 40%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.48,
+          "ton": "clair",
+          "recouvre_sujet": 0.08
+        },
+        {
+          "cote": "gauche",
+          "score": 0.38,
+          "ton": "clair",
+          "recouvre_sujet": 0.43
+        },
+        {
+          "cote": "haut",
+          "score": 0.34,
+          "ton": "clair",
+          "recouvre_sujet": 0.41
+        },
+        {
+          "cote": "droite",
+          "score": 0.29,
+          "ton": "clair",
+          "recouvre_sujet": 0.21
+        }
+      ],
+      "qualite": {
+        "nettete": 82,
+        "bruit": 0.73,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "572 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "470f133319096943",
+      "drapeaux": [
+        "petite"
+      ]
+    },
+    {
+      "fichier": "pcmi-5-1-facades.png",
+      "nom": "pcmi-5-1-facades",
+      "drapeau": null,
+      "largeur": 572,
+      "hauteur": 404,
+      "ratio": "1.42",
+      "ratio_valeur": 1.416,
+      "orientation": "paysage",
+      "format": "png",
+      "poids": 177422,
+      "transparence": false,
+      "sujet": {
+        "x": 9.4,
+        "y": 8.7,
+        "l": 84.4,
+        "h": 65.2,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        58,
+        45
+      ],
+      "cadrage_css": "58% 45%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.4,
+          "ton": "clair",
+          "recouvre_sujet": 0.21
+        },
+        {
+          "cote": "gauche",
+          "score": 0.23,
+          "ton": "clair",
+          "recouvre_sujet": 0.5
+        },
+        {
+          "cote": "droite",
+          "score": 0.12,
+          "ton": "clair",
+          "recouvre_sujet": 0.55
+        },
+        {
+          "cote": "haut",
+          "score": 0.1,
+          "ton": "clair",
+          "recouvre_sujet": 0.63
+        }
+      ],
+      "qualite": {
+        "nettete": 81.4,
+        "bruit": 0.72,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "572 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "63674d1a3969c947",
+      "drapeaux": [
+        "petite"
+      ]
+    },
+    {
+      "fichier": "pcmi-6-insertion-graphique.png",
+      "nom": "pcmi-6-insertion-graphique",
+      "drapeau": null,
+      "largeur": 572,
+      "hauteur": 404,
+      "ratio": "1.42",
+      "ratio_valeur": 1.416,
+      "orientation": "paysage",
+      "format": "png",
+      "poids": 307616,
+      "transparence": false,
+      "sujet": {
+        "x": 6.3,
+        "y": 0,
+        "l": 90.6,
+        "h": 87,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        51,
+        50
+      ],
+      "cadrage_css": "51% 50%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0,
+          "ton": "clair",
+          "recouvre_sujet": 0.73
+        },
+        {
+          "cote": "droite",
+          "score": 0,
+          "ton": "clair",
+          "recouvre_sujet": 0.8
+        },
+        {
+          "cote": "haut",
+          "score": 0,
+          "ton": "clair",
+          "recouvre_sujet": 0.91
+        },
+        {
+          "cote": "bas",
+          "score": 0,
+          "ton": "clair",
+          "recouvre_sujet": 0.57
+        }
+      ],
+      "qualite": {
+        "nettete": 71.9,
+        "bruit": 1.36,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "572 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "6365256365252583",
+      "drapeaux": [
+        "petite"
+      ]
+    },
+    {
+      "fichier": "pcmi-7-photographie-environnement.png",
+      "nom": "pcmi-7-photographie-environnement",
+      "drapeau": null,
+      "largeur": 572,
+      "hauteur": 404,
+      "ratio": "1.42",
+      "ratio_valeur": 1.416,
+      "orientation": "paysage",
+      "format": "png",
+      "poids": 236620,
+      "transparence": false,
+      "sujet": {
+        "x": 3.1,
+        "y": 4.3,
+        "l": 93.8,
+        "h": 69.6,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        49,
+        43
+      ],
+      "cadrage_css": "49% 43%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.32,
+          "ton": "clair",
+          "recouvre_sujet": 0.24
+        },
+        {
+          "cote": "gauche",
+          "score": 0.02,
+          "ton": "clair",
+          "recouvre_sujet": 0.64
+        },
+        {
+          "cote": "droite",
+          "score": 0,
+          "ton": "clair",
+          "recouvre_sujet": 0.64
+        },
+        {
+          "cote": "haut",
+          "score": 0,
+          "ton": "clair",
+          "recouvre_sujet": 0.82
+        }
+      ],
+      "qualite": {
+        "nettete": 64.2,
+        "bruit": 0.97,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "572 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "6979696961616183",
+      "drapeaux": [
+        "petite"
+      ]
+    },
+    {
+      "fichier": "permis-construire-eysines.png",
+      "nom": "permis-construire-eysines",
+      "drapeau": null,
+      "largeur": 676,
+      "hauteur": 379,
+      "ratio": "16:9",
+      "ratio_valeur": 1.784,
+      "orientation": "paysage",
+      "format": "png",
+      "poids": 381699,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 0,
+        "l": 100,
+        "h": 100,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        38,
+        61
+      ],
+      "cadrage_css": "38% 61%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.18,
+          "ton": "moyen",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "droite",
+          "score": 0.13,
+          "ton": "moyen",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "haut",
+          "score": 0.1,
+          "ton": "moyen",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "gauche",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 1
+        }
+      ],
+      "qualite": {
+        "nettete": 44.7,
+        "bruit": 1.45,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "676 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "d9c9f9bdece74689",
+      "drapeaux": [
+        "petite"
+      ]
+    },
+    {
+      "fichier": "permis-construire-maison-individuelle-2.png",
+      "nom": "permis-construire-maison-individuelle-2",
+      "drapeau": null,
+      "largeur": 593,
+      "hauteur": 360,
+      "ratio": "1.65",
+      "ratio_valeur": 1.647,
+      "orientation": "paysage",
+      "format": "png",
+      "poids": 256158,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 25,
+        "l": 90.6,
+        "h": 70,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        39,
+        68
+      ],
+      "cadrage_css": "39% 68%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.85,
+          "ton": "clair",
+          "recouvre_sujet": 0.26
+        },
+        {
+          "cote": "droite",
+          "score": 0.42,
+          "ton": "clair",
+          "recouvre_sujet": 0.54
+        },
+        {
+          "cote": "gauche",
+          "score": 0.16,
+          "ton": "clair",
+          "recouvre_sujet": 0.7
+        },
+        {
+          "cote": "bas",
+          "score": 0.06,
+          "ton": "moyen",
+          "recouvre_sujet": 0.78
+        }
+      ],
+      "qualite": {
+        "nettete": 37.7,
+        "bruit": 1.12,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "593 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "4c0ca21119b93db3",
+      "drapeaux": [
+        "petite",
+        "calme haut"
+      ]
+    },
+    {
+      "fichier": "permis-construire-maison-individuelle-3.png",
+      "nom": "permis-construire-maison-individuelle-3",
+      "drapeau": null,
+      "largeur": 585,
+      "hauteur": 439,
+      "ratio": "4:3",
+      "ratio_valeur": 1.333,
+      "orientation": "paysage",
+      "format": "png",
+      "poids": 454603,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 4.2,
+        "l": 100,
+        "h": 87.5,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        47,
+        52
+      ],
+      "cadrage_css": "47% 52%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.06,
+          "ton": "moyen",
+          "recouvre_sujet": 0.88
+        },
+        {
+          "cote": "gauche",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.88
+        },
+        {
+          "cote": "haut",
+          "score": 0,
+          "ton": "clair",
+          "recouvre_sujet": 0.88
+        },
+        {
+          "cote": "bas",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.76
+        }
+      ],
+      "qualite": {
+        "nettete": 82.9,
+        "bruit": 2,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "585 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "5b3b9fdd81e7aff1",
+      "drapeaux": [
+        "petite"
+      ]
+    },
+    {
+      "fichier": "permis-construire-maison-individuelle-4.png",
+      "nom": "permis-construire-maison-individuelle-4",
+      "drapeau": null,
+      "largeur": 606,
+      "hauteur": 362,
+      "ratio": "1.67",
+      "ratio_valeur": 1.674,
+      "orientation": "paysage",
+      "format": "png",
+      "poids": 313558,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 30,
+        "l": 96.9,
+        "h": 65,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        48,
+        52
+      ],
+      "cadrage_css": "48% 52%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.71,
+          "ton": "moyen",
+          "recouvre_sujet": 0.14
+        },
+        {
+          "cote": "droite",
+          "score": 0.16,
+          "ton": "moyen",
+          "recouvre_sujet": 0.6
+        },
+        {
+          "cote": "gauche",
+          "score": 0.03,
+          "ton": "moyen",
+          "recouvre_sujet": 0.65
+        },
+        {
+          "cote": "bas",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.83
+        }
+      ],
+      "qualite": {
+        "nettete": 41.8,
+        "bruit": 1.6,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "606 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "abe7e8dcdecae5ce",
+      "drapeaux": [
+        "petite",
+        "calme haut"
+      ]
+    },
+    {
+      "fichier": "permis-construire-maison-individuelle-5.png",
+      "nom": "permis-construire-maison-individuelle-5",
+      "drapeau": null,
+      "largeur": 608,
+      "hauteur": 456,
+      "ratio": "4:3",
+      "ratio_valeur": 1.333,
+      "orientation": "paysage",
+      "format": "png",
+      "poids": 530675,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 0,
+        "l": 100,
+        "h": 95.8,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        53,
+        38
+      ],
+      "cadrage_css": "53% 38%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.29,
+          "ton": "moyen",
+          "recouvre_sujet": 0.88
+        },
+        {
+          "cote": "gauche",
+          "score": 0.03,
+          "ton": "moyen",
+          "recouvre_sujet": 0.96
+        },
+        {
+          "cote": "droite",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.96
+        },
+        {
+          "cote": "haut",
+          "score": 0,
+          "ton": "clair",
+          "recouvre_sujet": 1
+        }
+      ],
+      "qualite": {
+        "nettete": 72.7,
+        "bruit": 2.51,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "608 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "39383440e2709c83",
+      "drapeaux": [
+        "petite"
+      ]
+    },
+    {
+      "fichier": "permis-construire-maison-individuelle.png",
+      "nom": "permis-construire-maison-individuelle",
+      "drapeau": null,
+      "largeur": 606,
+      "hauteur": 377,
+      "ratio": "16:10",
+      "ratio_valeur": 1.607,
+      "orientation": "paysage",
+      "format": "png",
+      "poids": 365005,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 5,
+        "l": 100,
+        "h": 90,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        48,
+        60
+      ],
+      "cadrage_css": "48% 60%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.03,
+          "ton": "moyen",
+          "recouvre_sujet": 0.86
+        },
+        {
+          "cote": "gauche",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.9
+        },
+        {
+          "cote": "droite",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.9
+        },
+        {
+          "cote": "bas",
+          "score": 0,
+          "ton": "clair",
+          "recouvre_sujet": 0.86
+        }
+      ],
+      "qualite": {
+        "nettete": 43.4,
+        "bruit": 1.66,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "606 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "c4cceee40e03f21a",
+      "drapeaux": [
+        "petite"
+      ]
+    },
+    {
+      "fichier": "plan-garage-camblanes-meynac.png",
+      "nom": "plan-garage-camblanes-meynac",
+      "drapeau": null,
+      "largeur": 619,
+      "hauteur": 424,
+      "ratio": "1.46",
+      "ratio_valeur": 1.46,
+      "orientation": "paysage",
+      "format": "png",
+      "poids": 134925,
+      "transparence": false,
+      "sujet": {
+        "x": 9.4,
+        "y": 18.2,
+        "l": 87.5,
+        "h": 72.7,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        53,
+        47
+      ],
+      "cadrage_css": "53% 47%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.36,
+          "ton": "clair",
+          "recouvre_sujet": 0.42
+        },
+        {
+          "cote": "gauche",
+          "score": 0.31,
+          "ton": "clair",
+          "recouvre_sujet": 0.56
+        },
+        {
+          "cote": "bas",
+          "score": 0.23,
+          "ton": "clair",
+          "recouvre_sujet": 0.65
+        },
+        {
+          "cote": "droite",
+          "score": 0.18,
+          "ton": "clair",
+          "recouvre_sujet": 0.67
+        }
+      ],
+      "qualite": {
+        "nettete": 56,
+        "bruit": 0.45,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "619 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "7133333333334141",
+      "drapeaux": [
+        "petite"
+      ]
+    },
+    {
+      "fichier": "plan-interieur-accessibilite-projet.png",
+      "nom": "plan-interieur-accessibilite-projet",
+      "drapeau": null,
+      "largeur": 572,
+      "hauteur": 404,
+      "ratio": "1.42",
+      "ratio_valeur": 1.416,
+      "orientation": "paysage",
+      "format": "png",
+      "poids": 113694,
+      "transparence": false,
+      "sujet": {
+        "x": 12.5,
+        "y": 8.7,
+        "l": 78.1,
+        "h": 78.3,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        56,
+        48
+      ],
+      "cadrage_css": "56% 48%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.53,
+          "ton": "clair",
+          "recouvre_sujet": 0.54
+        },
+        {
+          "cote": "haut",
+          "score": 0.46,
+          "ton": "clair",
+          "recouvre_sujet": 0.59
+        },
+        {
+          "cote": "bas",
+          "score": 0.44,
+          "ton": "clair",
+          "recouvre_sujet": 0.49
+        },
+        {
+          "cote": "droite",
+          "score": 0.26,
+          "ton": "clair",
+          "recouvre_sujet": 0.6
+        }
+      ],
+      "qualite": {
+        "nettete": 83.7,
+        "bruit": 0.4,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "572 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "6131516d8d094141",
+      "drapeaux": [
+        "petite"
+      ]
+    },
+    {
+      "fichier": "plan-interieur-agrandissement-maison.png",
+      "nom": "plan-interieur-agrandissement-maison",
+      "drapeau": null,
+      "largeur": 596,
+      "hauteur": 420,
+      "ratio": "1.42",
+      "ratio_valeur": 1.419,
+      "orientation": "paysage",
+      "format": "png",
+      "poids": 85606,
+      "transparence": false,
+      "sujet": {
+        "x": 28.1,
+        "y": 8.7,
+        "l": 50,
+        "h": 82.6,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        51,
+        50
+      ],
+      "cadrage_css": "51% 50%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.62,
+          "ton": "clair",
+          "recouvre_sujet": 0.25
+        },
+        {
+          "cote": "haut",
+          "score": 0.55,
+          "ton": "clair",
+          "recouvre_sujet": 0.38
+        },
+        {
+          "cote": "droite",
+          "score": 0.51,
+          "ton": "clair",
+          "recouvre_sujet": 0.37
+        },
+        {
+          "cote": "bas",
+          "score": 0.46,
+          "ton": "clair",
+          "recouvre_sujet": 0.38
+        }
+      ],
+      "qualite": {
+        "nettete": 67.9,
+        "bruit": 0.33,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "596 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "1da713abb9170b41",
+      "drapeaux": [
+        "petite"
+      ]
+    },
+    {
+      "fichier": "plan-interieur-extension-cestas.png",
+      "nom": "plan-interieur-extension-cestas",
+      "drapeau": null,
+      "largeur": 598,
+      "hauteur": 420,
+      "ratio": "1.42",
+      "ratio_valeur": 1.424,
+      "orientation": "paysage",
+      "format": "png",
+      "poids": 89315,
+      "transparence": false,
+      "sujet": {
+        "x": 12.5,
+        "y": 17.4,
+        "l": 71.9,
+        "h": 56.5,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        44,
+        45
+      ],
+      "cadrage_css": "44% 45%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.58,
+          "ton": "clair",
+          "recouvre_sujet": 0.18
+        },
+        {
+          "cote": "droite",
+          "score": 0.55,
+          "ton": "clair",
+          "recouvre_sujet": 0.34
+        },
+        {
+          "cote": "haut",
+          "score": 0.47,
+          "ton": "clair",
+          "recouvre_sujet": 0.36
+        },
+        {
+          "cote": "gauche",
+          "score": 0.41,
+          "ton": "clair",
+          "recouvre_sujet": 0.39
+        }
+      ],
+      "qualite": {
+        "nettete": 64.8,
+        "bruit": 0.36,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "598 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "4536327a3a254961",
+      "drapeaux": [
+        "petite"
+      ]
+    },
+    {
+      "fichier": "plan-interieur-projet-ayguemorte.png",
+      "nom": "plan-interieur-projet-ayguemorte",
+      "drapeau": null,
+      "largeur": 616,
+      "hauteur": 434,
+      "ratio": "1.42",
+      "ratio_valeur": 1.419,
+      "orientation": "paysage",
+      "format": "png",
+      "poids": 145220,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 8.7,
+        "l": 75,
+        "h": 73.9,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        38,
+        48
+      ],
+      "cadrage_css": "38% 48%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.56,
+          "ton": "clair",
+          "recouvre_sujet": 0.28
+        },
+        {
+          "cote": "haut",
+          "score": 0.29,
+          "ton": "clair",
+          "recouvre_sujet": 0.56
+        },
+        {
+          "cote": "bas",
+          "score": 0.29,
+          "ton": "clair",
+          "recouvre_sujet": 0.38
+        },
+        {
+          "cote": "gauche",
+          "score": 0.07,
+          "ton": "clair",
+          "recouvre_sujet": 0.74
+        }
+      ],
+      "qualite": {
+        "nettete": 74.3,
+        "bruit": 0.56,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "616 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "b9990f5d3f362701",
+      "drapeaux": [
+        "petite"
+      ]
+    },
+    {
+      "fichier": "plan-interieur-projet-maison.png",
+      "nom": "plan-interieur-projet-maison",
+      "drapeau": null,
+      "largeur": 597,
+      "hauteur": 416,
+      "ratio": "1.44",
+      "ratio_valeur": 1.435,
+      "orientation": "paysage",
+      "format": "png",
+      "poids": 79439,
+      "transparence": false,
+      "sujet": {
+        "x": 12.5,
+        "y": 21.7,
+        "l": 68.8,
+        "h": 65.2,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        47,
+        38
+      ],
+      "cadrage_css": "47% 38%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.59,
+          "ton": "clair",
+          "recouvre_sujet": 0.43
+        },
+        {
+          "cote": "haut",
+          "score": 0.5,
+          "ton": "clair",
+          "recouvre_sujet": 0.26
+        },
+        {
+          "cote": "gauche",
+          "score": 0.42,
+          "ton": "clair",
+          "recouvre_sujet": 0.45
+        },
+        {
+          "cote": "droite",
+          "score": 0.38,
+          "ton": "clair",
+          "recouvre_sujet": 0.35
+        }
+      ],
+      "qualite": {
+        "nettete": 66.4,
+        "bruit": 0.33,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "597 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "411353537334c143",
+      "drapeaux": [
+        "petite"
+      ]
+    },
+    {
+      "fichier": "plan-interieur-projet-st.png",
+      "nom": "plan-interieur-projet-st",
+      "drapeau": null,
+      "largeur": 566,
+      "hauteur": 424,
+      "ratio": "4:3",
+      "ratio_valeur": 1.335,
+      "orientation": "paysage",
+      "format": "png",
+      "poids": 106658,
+      "transparence": false,
+      "sujet": {
+        "x": 12.5,
+        "y": 25,
+        "l": 62.5,
+        "h": 66.7,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        43,
+        49
+      ],
+      "cadrage_css": "43% 49%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.64,
+          "ton": "clair",
+          "recouvre_sujet": 0.18
+        },
+        {
+          "cote": "droite",
+          "score": 0.54,
+          "ton": "clair",
+          "recouvre_sujet": 0.25
+        },
+        {
+          "cote": "gauche",
+          "score": 0.47,
+          "ton": "clair",
+          "recouvre_sujet": 0.46
+        },
+        {
+          "cote": "bas",
+          "score": 0.44,
+          "ton": "clair",
+          "recouvre_sujet": 0.48
+        }
+      ],
+      "qualite": {
+        "nettete": 62,
+        "bruit": 0.44,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "566 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "400f27732b0b25c5",
+      "drapeaux": [
+        "petite"
+      ]
+    },
+    {
+      "fichier": "plan-interieur-surelevation-cestas.png",
+      "nom": "plan-interieur-surelevation-cestas",
+      "drapeau": null,
+      "largeur": 572,
+      "hauteur": 404,
+      "ratio": "1.42",
+      "ratio_valeur": 1.416,
+      "orientation": "paysage",
+      "format": "png",
+      "poids": 185738,
+      "transparence": false,
+      "sujet": {
+        "x": 3.1,
+        "y": 4.3,
+        "l": 84.4,
+        "h": 91.3,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        44,
+        52
+      ],
+      "cadrage_css": "44% 52%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.22,
+          "ton": "clair",
+          "recouvre_sujet": 0.84
+        },
+        {
+          "cote": "haut",
+          "score": 0.14,
+          "ton": "clair",
+          "recouvre_sujet": 0.74
+        },
+        {
+          "cote": "bas",
+          "score": 0.14,
+          "ton": "clair",
+          "recouvre_sujet": 0.74
+        },
+        {
+          "cote": "droite",
+          "score": 0.12,
+          "ton": "clair",
+          "recouvre_sujet": 0.63
+        }
+      ],
+      "qualite": {
+        "nettete": 88.3,
+        "bruit": 0.72,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "572 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "cb898bc961ded953",
+      "drapeaux": [
+        "petite"
+      ]
+    },
+    {
+      "fichier": "projet-consistait-ajouter-etage-2.png",
+      "nom": "projet-consistait-ajouter-etage-2",
+      "drapeau": null,
+      "largeur": 596,
+      "hauteur": 446,
+      "ratio": "4:3",
+      "ratio_valeur": 1.336,
+      "orientation": "paysage",
+      "format": "png",
+      "poids": 470931,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 0,
+        "l": 100,
+        "h": 95.8,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        52,
+        37
+      ],
+      "cadrage_css": "52% 37%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.19,
+          "ton": "moyen",
+          "recouvre_sujet": 0.88
+        },
+        {
+          "cote": "gauche",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.96
+        },
+        {
+          "cote": "droite",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.96
+        },
+        {
+          "cote": "haut",
+          "score": 0,
+          "ton": "clair",
+          "recouvre_sujet": 1
+        }
+      ],
+      "qualite": {
+        "nettete": 97.5,
+        "bruit": 1.88,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "596 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "8b41f1e9cbcb4f5c",
+      "drapeaux": [
+        "petite"
+      ]
+    },
+    {
+      "fichier": "projet-consistait-ajouter-etage.png",
+      "nom": "projet-consistait-ajouter-etage",
+      "drapeau": null,
+      "largeur": 596,
+      "hauteur": 446,
+      "ratio": "4:3",
+      "ratio_valeur": 1.336,
+      "orientation": "paysage",
+      "format": "png",
+      "poids": 517945,
+      "transparence": false,
+      "sujet": {
+        "x": 9.4,
+        "y": 4.2,
+        "l": 87.5,
+        "h": 83.3,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        49,
+        37
+      ],
+      "cadrage_css": "49% 37%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.13,
+          "ton": "moyen",
+          "recouvre_sujet": 0.56
+        },
+        {
+          "cote": "gauche",
+          "score": 0.01,
+          "ton": "sombre",
+          "recouvre_sujet": 0.64
+        },
+        {
+          "cote": "droite",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.77
+        },
+        {
+          "cote": "haut",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.77
+        }
+      ],
+      "qualite": {
+        "nettete": 53.1,
+        "bruit": 2.45,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "596 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "61736868f0f8e1f1",
+      "drapeaux": [
+        "petite"
+      ]
+    },
+    {
+      "fichier": "projet-construction-garage-camblanes.png",
+      "nom": "projet-construction-garage-camblanes",
+      "drapeau": null,
+      "largeur": 561,
+      "hauteur": 421,
+      "ratio": "4:3",
+      "ratio_valeur": 1.333,
+      "orientation": "paysage",
+      "format": "png",
+      "poids": 194843,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 0,
+        "l": 87.5,
+        "h": 100,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        45,
+        49
+      ],
+      "cadrage_css": "45% 49%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.31,
+          "ton": "moyen",
+          "recouvre_sujet": 0.69
+        },
+        {
+          "cote": "haut",
+          "score": 0.27,
+          "ton": "clair",
+          "recouvre_sujet": 0.88
+        },
+        {
+          "cote": "bas",
+          "score": 0.2,
+          "ton": "moyen",
+          "recouvre_sujet": 0.88
+        },
+        {
+          "cote": "gauche",
+          "score": 0.07,
+          "ton": "moyen",
+          "recouvre_sujet": 1
+        }
+      ],
+      "qualite": {
+        "nettete": 22.5,
+        "bruit": 0.53,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "561 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "7cf9c8c8f69a9896",
+      "doublon_de": {
+        "fichier": "construction-garage-camblanes-meynac-2.png",
+        "type": "doublon",
+        "distance": 0,
+        "ressemblance": 0.99
+      },
+      "drapeaux": [
+        "petite",
+        "doublon de construction-garage-camblanes-meynac-2.png"
+      ]
+    },
+    {
+      "fichier": "projet-extension-maison-individuelle-2.png",
+      "nom": "projet-extension-maison-individuelle-2",
+      "drapeau": null,
+      "largeur": 566,
+      "hauteur": 424,
+      "ratio": "4:3",
+      "ratio_valeur": 1.335,
+      "orientation": "paysage",
+      "format": "png",
+      "poids": 487087,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 0,
+        "l": 96.9,
+        "h": 95.8,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        39,
+        41
+      ],
+      "cadrage_css": "39% 41%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.22,
+          "ton": "moyen",
+          "recouvre_sujet": 0.88
+        },
+        {
+          "cote": "bas",
+          "score": 0.15,
+          "ton": "sombre",
+          "recouvre_sujet": 0.85
+        },
+        {
+          "cote": "gauche",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.96
+        },
+        {
+          "cote": "haut",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.97
+        }
+      ],
+      "qualite": {
+        "nettete": 113.1,
+        "bruit": 2.54,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "566 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "8acaf8e8ec152272",
+      "drapeaux": [
+        "petite"
+      ]
+    },
+    {
+      "fichier": "projet-extension-maison-individuelle.png",
+      "nom": "projet-extension-maison-individuelle",
+      "drapeau": null,
+      "largeur": 595,
+      "hauteur": 424,
+      "ratio": "1.4",
+      "ratio_valeur": 1.403,
+      "orientation": "paysage",
+      "format": "png",
+      "poids": 94978,
+      "transparence": false,
+      "sujet": {
+        "x": 21.9,
+        "y": 21.7,
+        "l": 59.4,
+        "h": 73.9,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        46,
+        42
+      ],
+      "cadrage_css": "46% 42%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.55,
+          "ton": "clair",
+          "recouvre_sujet": 0.23
+        },
+        {
+          "cote": "gauche",
+          "score": 0.53,
+          "ton": "clair",
+          "recouvre_sujet": 0.33
+        },
+        {
+          "cote": "droite",
+          "score": 0.47,
+          "ton": "clair",
+          "recouvre_sujet": 0.39
+        },
+        {
+          "cote": "bas",
+          "score": 0.37,
+          "ton": "clair",
+          "recouvre_sujet": 0.52
+        }
+      ],
+      "qualite": {
+        "nettete": 84.4,
+        "bruit": 0.32,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "595 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "400f272e3f23490b",
+      "drapeaux": [
+        "petite"
+      ]
+    },
+    {
+      "fichier": "projet-extension-maison-villenave-2.png",
+      "nom": "projet-extension-maison-villenave-2",
+      "drapeau": null,
+      "largeur": 360,
+      "hauteur": 486,
+      "ratio": "3:4",
+      "ratio_valeur": 0.741,
+      "orientation": "portrait",
+      "format": "png",
+      "poids": 325058,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 0,
+        "l": 95.8,
+        "h": 100,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        43,
+        41
+      ],
+      "cadrage_css": "43% 41%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "droite",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.89
+        },
+        {
+          "cote": "haut",
+          "score": 0,
+          "ton": "clair",
+          "recouvre_sujet": 0.96
+        },
+        {
+          "cote": "bas",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.96
+        }
+      ],
+      "qualite": {
+        "nettete": 66.9,
+        "bruit": 2.79,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "360 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "c0e2c70bf1f1c981",
+      "drapeaux": [
+        "petite"
+      ]
+    },
+    {
+      "fichier": "projet-extension-maison-villenave-3.png",
+      "nom": "projet-extension-maison-villenave-3",
+      "drapeau": null,
+      "largeur": 566,
+      "hauteur": 424,
+      "ratio": "4:3",
+      "ratio_valeur": 1.335,
+      "orientation": "paysage",
+      "format": "png",
+      "poids": 256352,
+      "transparence": false,
+      "sujet": {
+        "x": 21.9,
+        "y": 33.3,
+        "l": 78.1,
+        "h": 62.5,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        61,
+        58
+      ],
+      "cadrage_css": "61% 58%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.84,
+          "ton": "moyen",
+          "recouvre_sujet": 0.04
+        },
+        {
+          "cote": "gauche",
+          "score": 0.59,
+          "ton": "moyen",
+          "recouvre_sujet": 0.28
+        },
+        {
+          "cote": "droite",
+          "score": 0.31,
+          "ton": "moyen",
+          "recouvre_sujet": 0.63
+        },
+        {
+          "cote": "bas",
+          "score": 0.3,
+          "ton": "moyen",
+          "recouvre_sujet": 0.69
+        }
+      ],
+      "qualite": {
+        "nettete": 50.5,
+        "bruit": 1.2,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "566 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "fad86120c892b2b8",
+      "drapeaux": [
+        "petite",
+        "calme haut"
+      ]
+    },
+    {
+      "fichier": "projet-extension-maison-villenave.png",
+      "nom": "projet-extension-maison-villenave",
+      "drapeau": null,
+      "largeur": 567,
+      "hauteur": 424,
+      "ratio": "4:3",
+      "ratio_valeur": 1.337,
+      "orientation": "paysage",
+      "format": "png",
+      "poids": 312475,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 0,
+        "l": 100,
+        "h": 100,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        51,
+        51
+      ],
+      "cadrage_css": "51% 51%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.57,
+          "ton": "clair",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "gauche",
+          "score": 0.02,
+          "ton": "moyen",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "droite",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "bas",
+          "score": 0,
+          "ton": "sombre",
+          "recouvre_sujet": 1
+        }
+      ],
+      "qualite": {
+        "nettete": 37.7,
+        "bruit": 1.18,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "567 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "ecf0f019b4e27727",
+      "drapeaux": [
+        "petite"
+      ]
+    },
+    {
+      "fichier": "projet-extension-villenave-d4ornon.png",
+      "nom": "projet-extension-villenave-d4ornon",
+      "drapeau": null,
+      "largeur": 612,
+      "hauteur": 458,
+      "ratio": "4:3",
+      "ratio_valeur": 1.336,
+      "orientation": "paysage",
+      "format": "png",
+      "poids": 560612,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 0,
+        "l": 100,
+        "h": 100,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        47,
+        37
+      ],
+      "cadrage_css": "47% 37%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.04,
+          "ton": "sombre",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "gauche",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "droite",
+          "score": 0,
+          "ton": "sombre",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "haut",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 1
+        }
+      ],
+      "qualite": {
+        "nettete": 101.1,
+        "bruit": 2.32,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "612 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "d0f0d8c8c8fcf0e0",
+      "drapeaux": [
+        "petite"
+      ]
+    },
+    {
+      "fichier": "projet-renovation-batiment-bergerac-2.png",
+      "nom": "projet-renovation-batiment-bergerac-2",
+      "drapeau": null,
+      "largeur": 596,
+      "hauteur": 446,
+      "ratio": "4:3",
+      "ratio_valeur": 1.336,
+      "orientation": "paysage",
+      "format": "png",
+      "poids": 286993,
+      "transparence": false,
+      "sujet": {
+        "x": 12.5,
+        "y": 20.8,
+        "l": 62.5,
+        "h": 79.2,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        38,
+        64
+      ],
+      "cadrage_css": "38% 64%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.54,
+          "ton": "moyen",
+          "recouvre_sujet": 0.25
+        },
+        {
+          "cote": "droite",
+          "score": 0.52,
+          "ton": "moyen",
+          "recouvre_sujet": 0.3
+        },
+        {
+          "cote": "gauche",
+          "score": 0.19,
+          "ton": "moyen",
+          "recouvre_sujet": 0.54
+        },
+        {
+          "cote": "bas",
+          "score": 0.15,
+          "ton": "moyen",
+          "recouvre_sujet": 0.63
+        }
+      ],
+      "qualite": {
+        "nettete": 26.1,
+        "bruit": 0.87,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "596 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "d2c2b2b2a28a8e2b",
+      "drapeaux": [
+        "petite"
+      ]
+    },
+    {
+      "fichier": "projet-renovation-batiment-bergerac-3.png",
+      "nom": "projet-renovation-batiment-bergerac-3",
+      "drapeau": null,
+      "largeur": 638,
+      "hauteur": 425,
+      "ratio": "3:2",
+      "ratio_valeur": 1.501,
+      "orientation": "paysage",
+      "format": "png",
+      "poids": 291715,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 0,
+        "l": 100,
+        "h": 95.5,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        46,
+        59
+      ],
+      "cadrage_css": "46% 59%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.25,
+          "ton": "moyen",
+          "recouvre_sujet": 0.96
+        },
+        {
+          "cote": "haut",
+          "score": 0.23,
+          "ton": "moyen",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "gauche",
+          "score": 0.04,
+          "ton": "moyen",
+          "recouvre_sujet": 0.96
+        },
+        {
+          "cote": "bas",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.87
+        }
+      ],
+      "qualite": {
+        "nettete": 25.2,
+        "bruit": 1.09,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "638 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "d171715171715153",
+      "drapeaux": [
+        "petite"
+      ]
+    },
+    {
+      "fichier": "projet-renovation-batiment-bergerac.png",
+      "nom": "projet-renovation-batiment-bergerac",
+      "drapeau": null,
+      "largeur": 596,
+      "hauteur": 446,
+      "ratio": "4:3",
+      "ratio_valeur": 1.336,
+      "orientation": "paysage",
+      "format": "png",
+      "poids": 326834,
+      "transparence": false,
+      "sujet": {
+        "x": 28.1,
+        "y": 25,
+        "l": 43.8,
+        "h": 70.8,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        53,
+        45
+      ],
+      "cadrage_css": "53% 45%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.58,
+          "ton": "moyen",
+          "recouvre_sujet": 0.13
+        },
+        {
+          "cote": "gauche",
+          "score": 0.52,
+          "ton": "moyen",
+          "recouvre_sujet": 0.21
+        },
+        {
+          "cote": "bas",
+          "score": 0.51,
+          "ton": "moyen",
+          "recouvre_sujet": 0.39
+        },
+        {
+          "cote": "droite",
+          "score": 0.46,
+          "ton": "moyen",
+          "recouvre_sujet": 0.21
+        }
+      ],
+      "qualite": {
+        "nettete": 22.4,
+        "bruit": 0.79,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "596 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "78d86969682ae8f8",
+      "drapeaux": [
+        "petite"
+      ]
+    },
+    {
+      "fichier": "projet-surelevation-cestas.png",
+      "nom": "projet-surelevation-cestas",
+      "drapeau": null,
+      "largeur": 596,
+      "hauteur": 445,
+      "ratio": "4:3",
+      "ratio_valeur": 1.339,
+      "orientation": "paysage",
+      "format": "png",
+      "poids": 470338,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 0,
+        "l": 100,
+        "h": 95.8,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        52,
+        37
+      ],
+      "cadrage_css": "52% 37%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.19,
+          "ton": "moyen",
+          "recouvre_sujet": 0.88
+        },
+        {
+          "cote": "gauche",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.96
+        },
+        {
+          "cote": "droite",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.96
+        },
+        {
+          "cote": "haut",
+          "score": 0,
+          "ton": "clair",
+          "recouvre_sujet": 1
+        }
+      ],
+      "qualite": {
+        "nettete": 97.9,
+        "bruit": 1.88,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "596 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "8b41f1e9cbcb4f5c",
+      "doublon_de": {
+        "fichier": "projet-consistait-ajouter-etage-2.png",
+        "type": "doublon",
+        "distance": 0,
+        "ressemblance": 0.99
+      },
+      "drapeaux": [
+        "petite",
+        "doublon de projet-consistait-ajouter-etage-2.png"
+      ]
+    },
+    {
+      "fichier": "projet-surelevation-maison-individuelle-2.png",
+      "nom": "projet-surelevation-maison-individuelle-2",
+      "drapeau": null,
+      "largeur": 566,
+      "hauteur": 425,
+      "ratio": "4:3",
+      "ratio_valeur": 1.332,
+      "orientation": "paysage",
+      "format": "png",
+      "poids": 342974,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 0,
+        "l": 100,
+        "h": 100,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        45,
+        46
+      ],
+      "cadrage_css": "45% 46%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.3,
+          "ton": "clair",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "droite",
+          "score": 0.01,
+          "ton": "moyen",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "gauche",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "bas",
+          "score": 0,
+          "ton": "sombre",
+          "recouvre_sujet": 1
+        }
+      ],
+      "qualite": {
+        "nettete": 37.4,
+        "bruit": 1.29,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "566 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "800e82b29418b2e7",
+      "drapeaux": [
+        "petite"
+      ]
+    },
+    {
+      "fichier": "projet-surelevation-maison-individuelle.png",
+      "nom": "projet-surelevation-maison-individuelle",
+      "drapeau": null,
+      "largeur": 589,
+      "hauteur": 420,
+      "ratio": "1.4",
+      "ratio_valeur": 1.402,
+      "orientation": "paysage",
+      "format": "png",
+      "poids": 122351,
+      "transparence": false,
+      "sujet": {
+        "x": 6.3,
+        "y": 8.7,
+        "l": 87.5,
+        "h": 82.6,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        42,
+        45
+      ],
+      "cadrage_css": "42% 45%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.54,
+          "ton": "clair",
+          "recouvre_sujet": 0.66
+        },
+        {
+          "cote": "droite",
+          "score": 0.4,
+          "ton": "clair",
+          "recouvre_sujet": 0.7
+        },
+        {
+          "cote": "haut",
+          "score": 0.34,
+          "ton": "clair",
+          "recouvre_sujet": 0.66
+        },
+        {
+          "cote": "gauche",
+          "score": 0.18,
+          "ton": "clair",
+          "recouvre_sujet": 0.7
+        }
+      ],
+      "qualite": {
+        "nettete": 70.3,
+        "bruit": 0.45,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "589 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "7036262326b4b130",
+      "drapeaux": [
+        "petite"
+      ]
+    }
+  ]
+}

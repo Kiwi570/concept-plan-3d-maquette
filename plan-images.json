@@ -1,0 +1,330 @@
+[
+ {
+  "source": "recu/site/concept-plan-3d-recu/logo-2.png",
+  "nom": "logo",
+  "role": "logo",
+  "alt": "Concept Plan 3D"
+ },
+ {
+  "source": "recu/site/concept-plan-3d-recu/construction-pool-house-saint.png",
+  "nom": "accueil-pool-house",
+  "role": "ouverture",
+  "alt": "Visuel 3D d'une maison et de son pool house au bord de la piscine, à Saint-Médard-en-Jalles",
+  "beaute": 5,
+  "ratio": "3:2",
+  "mobile": "4:3",
+  "page": "accueil"
+ },
+ {
+  "source": "recu/site/concept-plan-3d-recu/renovation-complete-piscine-eysines.jpg",
+  "nom": "v3d-eysines",
+  "role": "carte-service",
+  "alt": "Visuel 3D d'une maison rénovée avec piscine, à Eysines",
+  "beaute": 4
+ },
+ {
+  "source": "recu/site/concept-plan-3d-recu/facade-exterieure-extension-maison.jpg",
+  "nom": "presta-etendre",
+  "role": "carte-service",
+  "alt": "Extension en cours d'enduit à Bordeaux Caudéran",
+  "beaute": 3
+ },
+ {
+  "source": "recu/site/concept-plan-3d-recu/surelevation-maison-carbon-blanc-2.png",
+  "nom": "presta-surelever",
+  "role": "carte-service",
+  "alt": "Maison surélevée d'un étage à Carbon Blanc",
+  "beaute": 4
+ },
+ {
+  "source": "recu/site/concept-plan-3d-recu/debut-depose-tuiles-maison.jpg",
+  "nom": "cb-depose",
+  "role": "galerie",
+  "alt": "Carbon Blanc : la toiture d'origine est déposée",
+  "beaute": 3
+ },
+ {
+  "source": "recu/site/concept-plan-3d-recu/levage-panneaux-ossature-bois.jpg",
+  "nom": "cb-levage",
+  "role": "galerie",
+  "alt": "Carbon Blanc : levage des panneaux d'ossature bois",
+  "beaute": 4
+ },
+ {
+  "source": "recu/site/concept-plan-3d-recu/installation-charpente-bois-nouvel.jpg",
+  "nom": "cb-charpente",
+  "role": "galerie",
+  "alt": "Carbon Blanc : la charpente du nouvel étage",
+  "beaute": 4
+ },
+ {
+  "source": "recu/site/concept-plan-3d-recu/surelevation-maison-carbon-blanc.jpg",
+  "nom": "cb-fini",
+  "role": "galerie",
+  "alt": "Carbon Blanc : la maison avec son nouvel étage",
+  "beaute": 4
+ },
+ {
+  "source": "recu/site/concept-plan-3d-recu/facade-avant-maison-surelevee.png",
+  "nom": "real-carbon-blanc",
+  "role": "galerie",
+  "alt": "Façade de la maison surélevée à Carbon Blanc",
+  "beaute": 4,
+  "page": "realisations"
+ },
+ {
+  "source": "recu/site/concept-plan-3d-recu/finitions-toiture-plate-extension.jpg",
+  "nom": "real-cauderan",
+  "role": "galerie",
+  "alt": "Toiture plate de l'extension à Bordeaux Caudéran",
+  "beaute": 3
+ },
+ {
+  "source": "recu/site/concept-plan-3d-recu/terrain-terrasse-proximite-maison.jpg",
+  "nom": "cau-terrain",
+  "role": "galerie",
+  "alt": "Caudéran : le terrain avant l'extension",
+  "beaute": 3
+ },
+ {
+  "source": "recu/site/concept-plan-3d-recu/murs-maconnerie-extension-cours.jpg",
+  "nom": "cau-murs",
+  "role": "galerie",
+  "alt": "Caudéran : les murs de l'extension montent",
+  "beaute": 3
+ },
+ {
+  "source": "recu/site/concept-plan-3d-recu/vue-interieure-charpente-extension.jpg",
+  "nom": "cau-charpente",
+  "role": "galerie",
+  "alt": "Caudéran : la charpente vue de l'intérieur",
+  "beaute": 3
+ },
+ {
+  "source": "recu/site/concept-plan-3d-recu/finitions-interieures-extension-maison.jpg",
+  "nom": "cau-interieur",
+  "role": "galerie",
+  "alt": "Caudéran : finitions intérieures de l'extension",
+  "beaute": 3
+ },
+ {
+  "source": "recu/rognees/extension-maison-cestas.png",
+  "nom": "real-cestas-ext",
+  "role": "vignette",
+  "alt": "Extension d'une maison à Cestas",
+  "beaute": 2
+ },
+ {
+  "source": "recu/rognees/projet-extension-villenave-d4ornon.png",
+  "nom": "real-villenave",
+  "role": "vignette",
+  "alt": "Extension d'une maison à Villenave d'Ornon",
+  "beaute": 3
+ },
+ {
+  "source": "recu/rognees/construction-garage-camblanes-meynac-3.png",
+  "nom": "real-camblanes",
+  "role": "vignette",
+  "alt": "Garage construit à Camblanes-et-Meynac",
+  "beaute": 2
+ },
+ {
+  "source": "recu/rognees/projet-surelevation-cestas.png",
+  "nom": "real-cestas-sur",
+  "role": "vignette",
+  "alt": "Maison surélevée à Cestas",
+  "beaute": 3
+ },
+ {
+  "source": "recu/rognees/creation-appartement-immeuble-bergerac.png",
+  "nom": "real-bergerac",
+  "role": "vignette",
+  "alt": "Immeuble rénové en quatre appartements à Bergerac",
+  "beaute": 2
+ },
+ {
+  "source": "recu/site/concept-plan-3d-recu/construction-surelevation-gradignan.png",
+  "nom": "v3d-gradignan",
+  "role": "galerie",
+  "alt": "Visuel 3D d'une surélévation à Gradignan",
+  "beaute": 4
+ },
+ {
+  "source": "recu/site/concept-plan-3d-recu/construction-maison-individuelle.png",
+  "nom": "v3d-montussan",
+  "role": "galerie",
+  "alt": "Visuel 3D d'une maison individuelle à Montussan",
+  "beaute": 4
+ },
+ {
+  "source": "recu/site/concept-plan-3d-recu/construction-pool-house-saint.png",
+  "nom": "v3d-saint-medard",
+  "role": "galerie",
+  "alt": "Visuel 3D d'un pool house à Saint-Médard-en-Jalles",
+  "beaute": 5
+ },
+ {
+  "source": "recu/site/concept-plan-3d-recu/construction-maison-individuelle-2.jpg",
+  "nom": "v3d-gujan",
+  "role": "galerie",
+  "alt": "Visuel 3D d'une maison, de sa dépendance et de sa piscine à Gujan-Mestras",
+  "beaute": 4
+ },
+ {
+  "source": "recu/site/concept-plan-3d-recu/extension-maison-individuelle-beautiran.jpg",
+  "nom": "v3d-beautiran",
+  "role": "vignette",
+  "alt": "Visuel 3D d'une extension à Beautiran",
+  "beaute": 2
+ },
+ {
+  "source": "recu/site/concept-plan-3d-recu/construction-surelevation-gradignan.png",
+  "nom": "presta-ouverture",
+  "role": "ouverture",
+  "alt": "Visuel 3D d'une maison surélevée d'un étage à Gradignan",
+  "beaute": 4,
+  "ratio": "4:3",
+  "mobile": "4:3",
+  "page": "prestations"
+ },
+ {
+  "source": "recu/site/concept-plan-3d-recu/vue-interieure-ossature-bois.jpg",
+  "nom": "presta-ossature",
+  "role": "galerie",
+  "alt": "Ossature bois d'un nouvel étage, vue de l'intérieur",
+  "beaute": 4
+ },
+ {
+  "source": "recu/rognees/facades-projet-montussan.png",
+  "nom": "plan-montussan",
+  "role": "vignette",
+  "alt": "Façades dessinées pour le projet de Montussan",
+  "beaute": 3
+ },
+ {
+  "source": "recu/grok/echantillons-materiaux.jpg",
+  "nom": "grok/echantillons-materiaux",
+  "role": "carte-service",
+  "alt": "Échantillons de bardage bois, de tuile et d'enduit posés sur une table",
+  "emplacement": "Prestations · Visualisation 3D et budget : matériaux à comparer",
+  "priorite": "Conseillée",
+  "consigne_scene": "Overhead view of material samples laid on a pale birch drafting table: a strip of vertical wood cladding, a terracotta roof tile, two small render swatches in off-white and sand, a sheet of tracing paper half rolled, a graphite pencil, soft north daylight, generous negative space on the left, no lettering anywhere.",
+  "page": "prestations",
+  "beaute": 4
+ },
+ {
+  "source": "recu/grok/table-a-dessin.jpg",
+  "nom": "grok/table-a-dessin",
+  "role": "ouverture",
+  "alt": "Table à dessin avec calques, règle d'architecte et crayon",
+  "page": "plans-permis",
+  "emplacement": "Plans et permis · ouverture",
+  "priorite": "Indispensable",
+  "source_mobile": "recu/grok/table-a-dessin-portrait.jpg",
+  "zone_texte": "gauche",
+  "consigne_scene": "Top-down view of a drafting table covered with overlapping sheets of tracing paper showing faint pencil line drawings of floor plans and elevations, an architect's triangular scale ruler, a mechanical pencil and a soft eraser, one corner of a deep prussian blue blueprint sheet peeking out, soft north daylight, calm and precise, the left third of the frame kept nearly empty pale paper for text, no lettering, no numbers, no readable text anywhere.",
+  "mobile": true,
+  "beaute": 4
+ },
+ {
+  "source": "recu/rognees/pcmi-1-0-plan.png",
+  "nom": "pcmi-1",
+  "role": "vignette",
+  "alt": "Planche PCMI 1 · plan de situation, extraite d'un vrai dossier de permis",
+  "beaute": 3,
+  "ratio": "7:5"
+ },
+ {
+  "source": "recu/rognees/pcmi-2-0-plan.png",
+  "nom": "pcmi-2-0",
+  "role": "vignette",
+  "alt": "Planche PCMI 2 · plan de masse, état des lieux, extraite d'un vrai dossier de permis",
+  "beaute": 3,
+  "ratio": "7:5"
+ },
+ {
+  "source": "recu/rognees/pcmi-2-1-plan.png",
+  "nom": "pcmi-2-1",
+  "role": "vignette",
+  "alt": "Planche PCMI 2 · plan de masse, projet, extraite d'un vrai dossier de permis",
+  "beaute": 3,
+  "ratio": "7:5"
+ },
+ {
+  "source": "recu/rognees/pcmi-3-coupe-terrain.png",
+  "nom": "pcmi-3",
+  "role": "vignette",
+  "alt": "Planche PCMI 3 · coupe du terrain, extraite d'un vrai dossier de permis",
+  "beaute": 3,
+  "ratio": "7:5"
+ },
+ {
+  "source": "recu/rognees/pcmi-4-notice-descriptive.png",
+  "nom": "pcmi-4",
+  "role": "vignette",
+  "alt": "Planche PCMI 4 · notice descriptive, extraite d'un vrai dossier de permis",
+  "beaute": 3,
+  "ratio": "7:5"
+ },
+ {
+  "source": "recu/rognees/pcmi-5-0-facades.png",
+  "nom": "pcmi-5",
+  "role": "vignette",
+  "alt": "Planche PCMI 5 · façades, extraite d'un vrai dossier de permis",
+  "beaute": 3,
+  "ratio": "7:5"
+ },
+ {
+  "source": "recu/rognees/pcmi-6-insertion-graphique.png",
+  "nom": "pcmi-6",
+  "role": "vignette",
+  "alt": "Planche PCMI 6 · insertion graphique, extraite d'un vrai dossier de permis",
+  "beaute": 3,
+  "ratio": "7:5"
+ },
+ {
+  "source": "recu/rognees/pcmi-7-photographie-environnement.png",
+  "nom": "pcmi-7",
+  "role": "vignette",
+  "alt": "Planche PCMI 7 et 8 · photos de l'environnement, extraite d'un vrai dossier de permis",
+  "beaute": 3,
+  "ratio": "7:5"
+ },
+ {
+  "source": "recu/rognees/plan-interieur-projet-ayguemorte.png",
+  "nom": "dossier-ayguemorte",
+  "role": "vignette",
+  "alt": "Plan intérieur du projet d'Ayguemorte-les-Graves",
+  "beaute": 3
+ },
+ {
+  "source": "recu/rognees/permis-construire-eysines.png",
+  "nom": "dossier-eysines",
+  "role": "vignette",
+  "alt": "Vue du projet de permis à Eysines",
+  "beaute": 3
+ },
+ {
+  "source": "recu/site/concept-plan-3d-recu/structure-toiture-surelevation-avant.jpg",
+  "nom": "contact-ouverture",
+  "role": "ouverture",
+  "alt": "Charpente bois d'une surélévation sous le ciel bleu",
+  "beaute": 4,
+  "ratio": "4:3",
+  "mobile": "4:3",
+  "page": "contact"
+ },
+ {
+  "source": "recu/grok/calque-froisse.jpg",
+  "nom": "grok/calque-froisse",
+  "role": "404",
+  "alt": "Boule de papier calque froissée près d'un crayon",
+  "page": "404",
+  "emplacement": "Page 404 · en tête de page",
+  "priorite": "Conseillée",
+  "source_mobile": "recu/grok/calque-froisse-portrait.jpg",
+  "consigne_scene": "A single crumpled ball of tracing paper resting on a pale birch drafting table next to a graphite pencil and an architect's triangular scale ruler, a few faint pencil lines visible on the unfolded edge, soft north daylight, gentle humour, calm, no lettering, no numbers, nobody.",
+  "mobile": true,
+  "beaute": 4
+ }
+]

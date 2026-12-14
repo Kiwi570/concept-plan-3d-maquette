@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="fr" data-v="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Prestations : rénover, étendre, surélever · Concept Plan 3D</title>
+<meta name="description" content="Rénovation, extension et surélévation de maisons en Gironde : étude, plans 2D et 3D, démarches et suivi jusqu&#39;au chantier.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://concept-plan-3d-maquette.vercel.app/prestations">
+<style>:root{--fond:#12305a;--texte:#ffffff;--voile-fond:#12305a;--ouverture-fond:#12305a;--menu-fond:#12305a}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<link rel="preload" href="/assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/schibsted.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=1">
+<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<style>@font-face{font-family:'Archivo';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Schibsted Grotesk';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Archivo secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Schibsted secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}</style>
+<link rel="modulepreload" href="/assets/js/site.js?v=1">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=1"></script>
+<meta name="theme-color" content="#12305a">
+<link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Concept Plan 3D">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Prestations : rénover, étendre, surélever · Concept Plan 3D">
+<meta property="og:description" content="Rénovation, extension et surélévation de maisons en Gironde : étude, plans 2D et 3D, démarches et suivi jusqu&#39;au chantier.">
+<meta property="og:url" content="https://concept-plan-3d-maquette.vercel.app/prestations">
+<meta property="og:image" content="https://concept-plan-3d-maquette.vercel.app/assets/partage/prestations-fr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Prestations de Concept Plan 3D, visuel 3D d&#39;une surélévation">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"HomeAndConstructionBusiness","name":"Concept Plan 3D","url":"https://concept-plan-3d-maquette.vercel.app/","telephone":"+33673166466","email":"contact@concept-plan-3d.fr","address":{"@type":"PostalAddress","postalCode":"33610","addressLocality":"Cestas","addressRegion":"Gironde","addressCountry":"FR"},"areaServed":["Cestas","Pessac","Mérignac","Canéjan","Léognan","Bordeaux Métropole","Bassin d'Arcachon","Gironde"],"description":"Bureau d'études à Cestas : plans 2D et 3D, permis de construire et déclarations préalables, accompagnement des projets de rénovation, d'extension et de surélévation de maisons en Gironde.","sameAs":["https://www.instagram.com/conceptplan3d","https://www.facebook.com/CONCEPTPLAN3D","https://www.tiktok.com/@conceptplan3d"]}</script>
+</head>
+<body id="haut">
+<div data-voile data-forme="glisse" aria-hidden="true"><div class="voile-contenu"><img src="/assets/images/logo-clair.svg" alt="" width="56" height="56"><span data-voile-libelle>Prestations</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <img class="ouverture-logo" src="/assets/images/logo-clair.svg" alt="" width="64" height="64" data-ouverture-objet>
+  <p class="ouverture-nom">Concept Plan 3D</p>
+  <span class="ouverture-trait"></span>
+  <p class="ouverture-ligne">Du premier trait à votre nouveau chez vous</p>
+</div>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/" aria-label="Concept Plan 3D" data-libelle="Accueil">
+      <img src="/assets/images/logo.svg" alt="" width="44" height="30"><span>Concept Plan 3D</span>
+    </a>
+    <nav data-nav aria-label="Navigation principale">
+      <ul><li><a href="/prestations" data-libelle="Prestations" aria-current="page">Prestations</a></li><li><a href="/plans-permis" data-libelle="Plans et permis">Plans et permis</a></li><li><a href="/realisations" data-libelle="Réalisations">Réalisations</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <a class="bouton" href="/contact#formulaire" data-libelle="Contact">Demander une étude</a>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil">Accueil</a></li><li style="--i:1"><a href="/prestations" class="menu-lien" data-libelle="Prestations" aria-current="page">Prestations</a></li><li style="--i:2"><a href="/plans-permis" class="menu-lien" data-libelle="Plans et permis">Plans et permis</a></li><li style="--i:3"><a href="/realisations" class="menu-lien" data-libelle="Réalisations">Réalisations</a></li><li style="--i:4"><a href="/contact" class="menu-lien" data-libelle="Contact">Contact</a></li></ul>
+  <p><a class="bouton" href="tel:+33673166466">Appeler 06 73 16 64 66</a></p>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="p-ouv fond-bleu" id="debut">
+  <h1 class="p-ouv-titre">Rénover, étendre, surélever.</h1>
+  <div class="p-ouv-texte">
+    <p class="surtitre">Prestations</p>
+    <p class="masque-ecran-bas">Un interlocuteur unique pour concevoir votre projet et vous accompagner jusqu&#39;à sa concrétisation.</p>
+    <p class="p-actions"><a href="/contact#formulaire" class="bouton" data-libelle="Contact" data-action-principale>Demander une étude</a> <span class="ouv-info" data-info-cle><span class="pastille" aria-hidden="true"></span>Étude · Conception · Réalisation</span></p>
+  </div>
+  <ul class="p-ouv-ancres">
+    <li><a href="#renovation" data-sans-transition><b>01</b>Rénover</a></li><li><a href="#extension" data-sans-transition><b>02</b>Étendre</a></li><li><a href="#surelevation" data-sans-transition><b>03</b>Surélever</a></li>
+  </ul>
+  <div class="p-ouv-bandeau">
+    <figure class="media p-ouv-media" data-prioritaire data-iris-centre data-effet="bandeau-qui-s-ouvre" style="--cadrage:50% 55%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/presta-ouverture-mobile-640.webp 640w, /assets/images/presta-ouverture-mobile-1080.webp 1080w" sizes="100vw">
+    <img src="/assets/images/presta-ouverture-1280.webp" srcset="/assets/images/presta-ouverture-640.webp 640w, /assets/images/presta-ouverture-1280.webp 1280w, /assets/images/presta-ouverture-1920.webp 1920w" sizes="100vw" alt="Visuel 3D d&#39;une maison surélevée d&#39;un étage à Gradignan" width="1280" height="960" fetchpriority="high" loading="eager" decoding="sync">
+  </picture><figcaption class="media-legende">Visuel 3D · surélévation · Gradignan</figcaption>
+</figure>
+  </div>
+</section>
+<section class="bloc-section fond-papier" id="projets">
+  <div class="conteneur">
+    <div class="section-tete"><h2 data-anime="lignes">Trois projets, trois façons de faire</h2></div>
+    <div class="projets3">
+      <article class="projet3" id="renovation">
+        <figure class="media projet3-media" data-fx="parallaxe" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/v3d-eysines-1168.webp" srcset="/assets/images/v3d-eysines-480.webp 480w, /assets/images/v3d-eysines-640.webp 640w, /assets/images/v3d-eysines-1168.webp 1168w" sizes="(max-width: 760px) 100vw, 50vw" alt="" width="1168" height="778" loading="lazy" decoding="async">
+  </picture><figcaption class="media-legende">Visuel 3D · rénovation complète · Eysines</figcaption>
+</figure>
+        <div>
+          <span class="projet3-num" aria-hidden="true" data-effet="numero-qui-glisse">01</span>
+          <h3>Rénover</h3>
+          <p>Moderniser une maison, réaménager ses espaces, améliorer son confort, selon vos besoins et votre budget.</p>
+          <ul class="points"><li>L&#39;existant étudié avant tout trait</li><li>Nouveaux aménagements dessinés en 2D et en 3D</li><li>Démarches d&#39;urbanisme si l&#39;aspect extérieur change</li></ul>
+        </div>
+      </article><article class="projet3" id="extension">
+        <figure class="media projet3-media" data-fx="parallaxe" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/cau-murs-960.webp" srcset="/assets/images/cau-murs-480.webp 480w, /assets/images/cau-murs-640.webp 640w, /assets/images/cau-murs-960.webp 960w" sizes="(max-width: 760px) 100vw, 50vw" alt="" width="960" height="640" loading="lazy" decoding="async">
+  </picture><figcaption class="media-legende">Chantier · extension · Bordeaux Caudéran</figcaption>
+</figure>
+        <div>
+          <span class="projet3-num" aria-hidden="true" data-effet="numero-qui-glisse">02</span>
+          <h3>Étendre</h3>
+          <p>Agrandir votre maison sans déménager, en continuité de ce qui existe.</p>
+          <ul class="points"><li>Fondations et raccordement à l&#39;existant</li><li>Isolation et toiture pensées avec la maison</li><li>Déclaration préalable ou permis selon la surface</li></ul>
+        </div>
+      </article><article class="projet3" id="surelevation">
+        <figure class="media projet3-media" data-fx="parallaxe" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/presta-ossature-960.webp" srcset="/assets/images/presta-ossature-480.webp 480w, /assets/images/presta-ossature-640.webp 640w, /assets/images/presta-ossature-960.webp 960w" sizes="(max-width: 760px) 100vw, 50vw" alt="" width="960" height="640" loading="lazy" decoding="async">
+  </picture><figcaption class="media-legende">Chantier · ossature bois d&#39;un nouvel étage</figcaption>
+</figure>
+        <div>
+          <span class="projet3-num" aria-hidden="true" data-effet="numero-qui-glisse">03</span>
+          <h3>Surélever</h3>
+          <p>Créer un étage sans agrandir l&#39;emprise au sol ni réduire le jardin.</p>
+          <ul class="points"><li>Capacité portante du bâtiment vérifiée</li><li>Hauteur autorisée par le PLU</li><li>Escalier, dépose de la toiture et renforts</li></ul>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+<section class="bloc-section fond-bleu" id="etapes">
+  <div class="conteneur">
+    <div class="section-tete">
+      <p class="surtitre">L&#39;accompagnement</p>
+      <h2 data-anime="lignes">Six étapes, un seul interlocuteur</h2>
+    </div>
+    <ul class="etapes-temps" aria-hidden="true"><li>Étude</li><li>Conception</li><li>Réalisation</li></ul>
+    <ol class="etapes">
+      <li class="etape"><span class="etape-num" aria-hidden="true" data-effet="tampons-des-etapes">01</span><h3>Étude de faisabilité</h3><p>Anticiper les contraintes techniques et les règles d&#39;urbanisme.</p></li><li class="etape"><span class="etape-num" aria-hidden="true" data-effet="tampons-des-etapes">02</span><h3>Démarches d&#39;urbanisme</h3><p>Permis de construire ou déclaration préalable, préparés pour vous.</p></li><li class="etape"><span class="etape-num" aria-hidden="true" data-effet="tampons-des-etapes">03</span><h3>Conception personnalisée</h3><p>Des plans adaptés à vos besoins, à votre maison et à votre budget.</p></li><li class="etape"><span class="etape-num" aria-hidden="true" data-effet="tampons-des-etapes">04</span><h3>Visualisation 3D</h3><p>Voir votre futur logement avant de lancer les travaux.</p></li><li class="etape"><span class="etape-num" aria-hidden="true" data-effet="tampons-des-etapes">05</span><h3>Entreprises partenaires</h3><p>Une mise en relation avec des professionnels adaptés à votre projet.</p></li><li class="etape"><span class="etape-num" aria-hidden="true" data-effet="tampons-des-etapes">06</span><h3>Budget et devis</h3><p>Comparer les propositions pour décider en connaissance de cause.</p></li>
+    </ol>
+  </div>
+</section>
+<section class="bloc-section fond-papier" id="visualisation">
+  <div class="conteneur">
+    <div class="section-tete">
+      <p class="surtitre">Visualisation 3D</p>
+      <h2 data-anime="lignes">Du plan au rendu</h2>
+      <p data-anime>À Montussan, les façades dessinées pour le permis sont devenues un visuel photoréaliste : la maison se découvre sous tous les angles avant le premier coup de pelle.</p>
+    </div>
+    <div class="plan-rendu">
+      <figure class="media " style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/plan-montussan-640.webp" srcset="/assets/images/plan-montussan-480.webp 480w, /assets/images/plan-montussan-640.webp 640w" sizes="(max-width: 760px) 100vw, 35vw" alt="Façades du projet · Montussan" width="640" height="426" loading="lazy" decoding="async">
+  </picture><figcaption class="media-legende">Façades du projet · Montussan</figcaption>
+</figure>
+      <svg class="plan-rendu-fleche" viewBox="0 0 80 40" aria-hidden="true" data-fx="trace" data-visuel><path d="M4 20H72M58 8L74 20L58 32"/></svg>
+      <figure class="media plan-rendu-rendu" data-effet="du-plan-au-rendu" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/v3d-montussan-960.webp" srcset="/assets/images/v3d-montussan-480.webp 480w, /assets/images/v3d-montussan-640.webp 640w, /assets/images/v3d-montussan-960.webp 960w" sizes="(max-width: 760px) 100vw, 50vw" alt="Visuel 3D · Montussan" width="960" height="640" loading="lazy" decoding="async">
+  </picture><figcaption class="media-legende">Visuel 3D · Montussan</figcaption>
+</figure>
+    </div>
+  </div>
+</section>
+<section class="bloc-section fond-bleu" id="budget">
+  <div class="conteneur budget-grille">
+    <figure class="media budget-media" data-grok data-anime="rideau" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/grok/echantillons-materiaux-1168.webp" srcset="/assets/images/grok/echantillons-materiaux-480.webp 480w, /assets/images/grok/echantillons-materiaux-640.webp 640w, /assets/images/grok/echantillons-materiaux-1168.webp 1168w" sizes="(max-width: 760px) 100vw, 50vw" alt="" width="1168" height="779" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+    <div>
+      <h2 data-anime="lignes">Comparer, puis décider</h2>
+      <p data-anime>Pas de tarif affiché : chaque projet fait l&#39;objet d&#39;une estimation sur mesure. Les visuels 3D comparent matériaux, couleurs et aménagements, puis les propositions des entreprises se lisent côte à côte.</p>
+      <p data-anime class="p-actions"><a href="/contact?type=renovation#formulaire" class="bouton" data-libelle="Contact">Demander une estimation</a> <a class="lien-fleche" href="tel:+33673166466">06 73 16 64 66</a></p>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="pied" id="pied">
+  <div class="conteneur pied-grille">
+    <div>
+      <p class="pied-marque"><img src="/assets/images/logo.svg" alt="" width="58" height="40">Concept Plan 3D</p>
+      <p>Bureau d&#39;études · 33610 Cestas, Gironde<br><a href="tel:+33673166466">06 73 16 64 66</a><br><a href="mailto:contact@concept-plan-3d.fr">contact@concept-plan-3d.fr</a></p>
+      <p class="pied-legal">SIRET 814 547 204 00036</p>
+    </div>
+    <nav aria-label="Le site">
+      <p><strong>Le site</strong></p>
+      <ul><li><a href="/" data-libelle="Accueil">Accueil</a></li><li><a href="/prestations" data-libelle="Prestations" aria-current="page">Prestations</a></li><li><a href="/plans-permis" data-libelle="Plans et permis">Plans et permis</a></li><li><a href="/realisations" data-libelle="Réalisations">Réalisations</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div>
+      <p><strong>Suivre le bureau</strong></p>
+      <ul><li><a href="https://www.instagram.com/conceptplan3d" target="_blank" rel="noopener">Instagram</a></li><li><a href="https://www.facebook.com/CONCEPTPLAN3D" target="_blank" rel="noopener">Facebook</a></li><li><a href="https://www.tiktok.com/@conceptplan3d" target="_blank" rel="noopener">TikTok</a></li><li><a href="https://www.linkedin.com/in/jean-pierre-sanchez-3420a5193" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="#haut" data-sans-transition>Retour en haut</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="conteneur pied-bas"><p>Mentions légales&nbsp;: à compléter · Politique de confidentialité&nbsp;: à compléter</p><p>Maquette de démonstration : formulaires simulés, rien n&#39;est envoyé.</p><p>© Concept Plan 3D</p></div>
+</footer>
+<div data-barre-fixe>
+  <a class="bouton bouton--contour" href="tel:+33673166466">Appeler</a>
+  <a class="bouton" href="/contact#formulaire" data-libelle="Contact">Demander une étude</a>
+</div>
+</body>
+</html>

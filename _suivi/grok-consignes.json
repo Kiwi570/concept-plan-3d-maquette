@@ -1,0 +1,73 @@
+{
+  "client": "Concept Plan 3D",
+  "activite": "bâtiment",
+  "direction": "Bleu de tirage",
+  "date": "2026-12-14T19:25:03.820Z",
+  "images": [
+    {
+      "nom": "grok/echantillons-materiaux",
+      "fichier": "echantillons-materiaux.jpg",
+      "page": "prestations",
+      "emplacement": "Prestations · Visualisation 3D et budget : matériaux à comparer",
+      "role": "carte-service",
+      "format": "3:2",
+      "grok": "1168×784",
+      "priorite": "Conseillée",
+      "gabarit": "scene-metier",
+      "pieges": [],
+      "consigne": "Overhead view of material samples laid on a pale birch drafting table: a strip of vertical wood cladding, a terracotta roof tile, two small render swatches in off-white and sand, a sheet of tracing paper half rolled, a graphite pencil, soft north daylight, generous negative space on the left, no lettering anywhere. Landscape composition, aspect ratio 3:2. Editorial architectural photography, realistic and natural, calm, precise, reassuring mood, palette of deep prussian blue, off-white tracing paper, pencil graphite, a touch of warm yellow, soft north daylight from a large window, tactile tracing paper, matte drawing paper, pale birch plywood, graphite, set in a quiet design office on an early spring morning, muted contrast, fine real textures, full-frame camera, sharp focus, clean composition with generous negative space. No before/after, no damaged or broken work, no unsafe scaffolding, no worker without protective equipment, no company vehicle, no site sign, no recognizable house presented as a real project. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "grok/table-a-dessin",
+      "fichier": "table-a-dessin.jpg",
+      "page": "plans-permis",
+      "emplacement": "Plans et permis · ouverture (ordinateur)",
+      "role": "ouverture",
+      "format": "16:9",
+      "grok": "1168×784",
+      "priorite": "Indispensable",
+      "gabarit": "ouverture",
+      "pieges": [],
+      "consigne": "Top-down view of a drafting table covered with overlapping sheets of tracing paper showing faint pencil line drawings of floor plans and elevations, an architect's triangular scale ruler, a mechanical pencil and a soft eraser, one corner of a deep prussian blue blueprint sheet peeking out, soft north daylight, calm and precise, the left third of the frame kept nearly empty pale paper for text, no lettering, no numbers, no readable text anywhere. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. Editorial architectural photography, realistic and natural, calm, precise, reassuring mood, palette of deep prussian blue, off-white tracing paper, pencil graphite, a touch of warm yellow, soft north daylight from a large window, tactile tracing paper, matte drawing paper, pale birch plywood, graphite, set in a quiet design office on an early spring morning, muted contrast, fine real textures, full-frame camera, sharp focus, clean composition with generous negative space. No before/after, no damaged or broken work, no unsafe scaffolding, no worker without protective equipment, no company vehicle, no site sign, no recognizable house presented as a real project. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "grok/table-a-dessin",
+      "fichier": "table-a-dessin-portrait.jpg",
+      "page": "plans-permis",
+      "emplacement": "Plans et permis · ouverture (téléphone)",
+      "role": "ouverture",
+      "format": "9:16",
+      "grok": "784×1168",
+      "priorite": "Indispensable",
+      "gabarit": "ouverture",
+      "pieges": [],
+      "consigne": "Top-down view of a drafting table covered with overlapping sheets of tracing paper showing faint pencil line drawings of floor plans and elevations, an architect's triangular scale ruler, a mechanical pencil and a soft eraser, one corner of a deep prussian blue blueprint sheet peeking out, soft north daylight, calm and precise, the left third of the frame kept nearly empty pale paper for text, no lettering, no numbers, no readable text anywhere. Vertical composition, aspect ratio 9:16, highest resolution available, at least 1080 pixels wide, main subject well inside the central area with generous margins on every side, so the image can be cropped, main subject in the lower half, quiet uncluttered area in the upper half for a title. Editorial architectural photography, realistic and natural, calm, precise, reassuring mood, palette of deep prussian blue, off-white tracing paper, pencil graphite, a touch of warm yellow, soft north daylight from a large window, tactile tracing paper, matte drawing paper, pale birch plywood, graphite, set in a quiet design office on an early spring morning, muted contrast, fine real textures, full-frame camera, sharp focus, clean composition with generous negative space. No before/after, no damaged or broken work, no unsafe scaffolding, no worker without protective equipment, no company vehicle, no site sign, no recognizable house presented as a real project. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "grok/calque-froisse",
+      "fichier": "calque-froisse.jpg",
+      "page": "404",
+      "emplacement": "Page 404 · en tête de page (ordinateur)",
+      "role": "404",
+      "format": "16:9",
+      "grok": "1168×784",
+      "priorite": "Conseillée",
+      "gabarit": "404",
+      "pieges": [],
+      "consigne": "A single crumpled ball of tracing paper resting on a pale birch drafting table next to a graphite pencil and an architect's triangular scale ruler, a few faint pencil lines visible on the unfolded edge, soft north daylight, gentle humour, calm, no lettering, no numbers, nobody. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, quiet uncluttered area in the upper half for a title. Editorial architectural photography, realistic and natural, calm, precise, reassuring mood, palette of deep prussian blue, off-white tracing paper, pencil graphite, a touch of warm yellow, soft north daylight from a large window, tactile tracing paper, matte drawing paper, pale birch plywood, graphite, set in a quiet design office on an early spring morning, muted contrast, fine real textures, full-frame camera, sharp focus, clean composition with generous negative space. No before/after, no damaged or broken work, no unsafe scaffolding, no worker without protective equipment, no company vehicle, no site sign, no recognizable house presented as a real project. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "grok/calque-froisse",
+      "fichier": "calque-froisse-portrait.jpg",
+      "page": "404",
+      "emplacement": "Page 404 · en tête de page (téléphone)",
+      "role": "404",
+      "format": "9:16",
+      "grok": "784×1168",
+      "priorite": "Conseillée",
+      "gabarit": "404",
+      "pieges": [],
+      "consigne": "A single crumpled ball of tracing paper resting on a pale birch drafting table next to a graphite pencil and an architect's triangular scale ruler, a few faint pencil lines visible on the unfolded edge, soft north daylight, gentle humour, calm, no lettering, no numbers, nobody. Vertical composition, aspect ratio 9:16, highest resolution available, at least 1080 pixels wide, main subject well inside the central area with generous margins on every side, so the image can be cropped, main subject in the lower half, quiet uncluttered area in the upper half for a title. Editorial architectural photography, realistic and natural, calm, precise, reassuring mood, palette of deep prussian blue, off-white tracing paper, pencil graphite, a touch of warm yellow, soft north daylight from a large window, tactile tracing paper, matte drawing paper, pale birch plywood, graphite, set in a quiet design office on an early spring morning, muted contrast, fine real textures, full-frame camera, sharp focus, clean composition with generous negative space. No before/after, no damaged or broken work, no unsafe scaffolding, no worker without protective equipment, no company vehicle, no site sign, no recognizable house presented as a real project. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    }
+  ]
+}

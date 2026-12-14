@@ -1,0 +1,18 @@
+{
+ "id": "20261214-213934-standard-cible-partiel",
+ "date": "2026-12-14T20:41:25.172Z",
+ "date_locale": "2026-12-14T21:41:25+01:00",
+ "niveau": "standard",
+ "pages": "/realisations",
+ "etapes": [
+  "mouvement",
+  "parcours",
+  "films"
+ ],
+ "version": "1",
+ "echecs": 0,
+ "aRegarder": 1,
+ "nonLances": 0,
+ "manquants": 0,
+ "statut": "complet"
+}

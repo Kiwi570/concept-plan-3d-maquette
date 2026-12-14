@@ -1,0 +1,351 @@
+{
+ "commun": {
+  "navigation": "Navigation principale",
+  "menu": "Menu",
+  "fermer": "Fermer",
+  "actionEntete": "Demander une étude",
+  "appeler": "Appeler",
+  "sommaire": "Le site",
+  "retourHaut": "Retour en haut",
+  "maquette": "Maquette de démonstration : formulaires simulés, rien n'est envoyé.",
+  "evitement": "Aller au contenu",
+  "mentionIa": "Illustration générée",
+  "pause": "Pause",
+  "lecture": "Lecture",
+  "introLigne": "Du premier trait à votre nouveau chez vous",
+  "mentions": "Mentions légales",
+  "confidentialite": "Politique de confidentialité",
+  "aCompleter": "à compléter",
+  "siret": "SIRET 814 547 204 00036",
+  "reseaux": "Suivre le bureau",
+  "zone": "Cestas, Bordeaux Métropole, Bassin d'Arcachon et Gironde",
+  "bureau": "Bureau d'études"
+ },
+ "pages": {
+  "accueil": {
+   "titre": "Concept Plan 3D : plans, permis et suivi de travaux à Cestas et en Gironde",
+   "description": "Bureau d'études à Cestas : plans 2D et 3D, permis de construire, rénovation, extension et surélévation de maisons en Gironde.",
+   "nav": "Accueil",
+   "partageAlt": "Concept Plan 3D : agrandir sans déménager, visuel 3D d'un pool house",
+   "accroche": "Agrandir sans déménager"
+  },
+  "prestations": {
+   "titre": "Prestations : rénover, étendre, surélever · Concept Plan 3D",
+   "description": "Rénovation, extension et surélévation de maisons en Gironde : étude, plans 2D et 3D, démarches et suivi jusqu'au chantier.",
+   "nav": "Prestations",
+   "partageAlt": "Prestations de Concept Plan 3D, visuel 3D d'une surélévation",
+   "accroche": "Rénover, étendre, surélever"
+  },
+  "plans-permis": {
+   "titre": "Plans et permis de construire · Concept Plan 3D",
+   "description": "Déclaration préalable ou permis de construire : les seuils, les pièces d'un vrai dossier et les questions fréquentes.",
+   "nav": "Plans et permis",
+   "partageAlt": "Plans et permis : table à dessin et calques",
+   "accroche": "Déclaration ou permis ?"
+  },
+  "realisations": {
+   "titre": "Réalisations : extensions, surélévations, visuels 3D · Concept Plan 3D",
+   "description": "Sept chantiers suivis et six visuels 3D en Gironde et à Bergerac, avec deux chantiers racontés en photos.",
+   "nav": "Réalisations",
+   "partageAlt": "Réalisations de Concept Plan 3D : surélévation à Carbon-Blanc",
+   "accroche": "Treize projets"
+  },
+  "contact": {
+   "titre": "Contact · Concept Plan 3D, Cestas",
+   "description": "Demander une étude de faisabilité pour votre rénovation, extension ou surélévation en Gironde.",
+   "nav": "Contact",
+   "partageAlt": "Contacter Concept Plan 3D",
+   "accroche": "Parlons de votre maison"
+  },
+  "404": {
+   "titre": "Page introuvable · Concept Plan 3D",
+   "description": "Cette page n'existe pas ou plus.",
+   "nav": "Page introuvable",
+   "partageAlt": "Page introuvable",
+   "accroche": "Page introuvable"
+  }
+ },
+ "accueil": {
+  "hero": {
+   "surtitre": "Bureau d'études · Cestas, Gironde",
+   "titre1": "Agrandir",
+   "titre2": "sans déménager.",
+   "texte": "Plans 2D et 3D, permis de construire et suivi de vos travaux de rénovation, d'extension ou de surélévation, partout en Gironde.",
+   "action": "Demander une étude",
+   "action2": "Faut-il un permis ?",
+   "info": "Un seul interlocuteur, du premier trait au chantier",
+   "cartouche": "Visuel 3D · pool house · Saint-Médard-en-Jalles",
+   "planche": "Planche 01",
+   "alt": "Visuel 3D d'une maison et de son pool house au bord de la piscine, à Saint-Médard-en-Jalles"
+  },
+  "dossier": {
+   "surtitre": "Avant de dessiner",
+   "titre": "Quel dossier pour agrandir ?",
+   "texte": "Tirez la poignée jaune : la maison grandit, et la règle d'urbanisme suit.",
+   "modes": "Type de projet",
+   "etendre": "Étendre",
+   "surelever": "Surélever",
+   "poignee": "Surface créée",
+   "moins": "Retirer 2 m²",
+   "plus": "Ajouter 2 m²",
+   "surface": "Surface créée",
+   "total": "Total après travaux",
+   "zone": "Terrain en zone urbaine d'un PLU",
+   "oui": "Oui",
+   "non": "Non",
+   "existant": "Maison aujourd'hui",
+   "existantMoins": "Retirer 10 m² à la maison actuelle",
+   "existantPlus": "Ajouter 10 m² à la maison actuelle",
+   "verdict": "Votre dossier",
+   "dp": "Déclaration préalable",
+   "pc": "Permis de construire",
+   "pcArchi": "Permis et architecte",
+   "dpTexte": "Un dossier plus court, déposé en mairie.",
+   "pcTexte": "Le dossier complet : plans, coupe, façades, notice et insertion.",
+   "pcArchiTexte": "Plus de 150 m² au total : un architecte doit signer le permis. Parlons-en dès l'étude.",
+   "pieces": "Ce que nous dessinons",
+   "source": "Seuils de service-public.gouv.fr (fiche F36777, vérifiée le 11 décembre 2026), sur la surface de plancher et l'emprise au sol créées. Votre mairie confirme pour un cas précis.",
+   "action": "Demander l'étude de ce projet",
+   "existantCote": "maison actuelle",
+   "creeCote": "créés",
+   "fantomeSur": "Et en surélevant ?",
+   "fantomeExt": "Et en étendant ?"
+  },
+  "prestations": {
+   "titre": "Trois façons de gagner de la place",
+   "texte": "Chaque maison a sa réponse. Nous l'étudions avec vous, selon vos besoins et votre budget.",
+   "lien": "Voir la prestation",
+   "renover": {
+    "titre": "Rénover",
+    "texte": "Moderniser, réaménager les espaces, gagner en confort.",
+    "legende": "Visuel 3D · Eysines"
+   },
+   "etendre": {
+    "titre": "Étendre",
+    "texte": "Agrandir la maison sans déménager, en continuité de l'existant.",
+    "legende": "Chantier · Bordeaux Caudéran"
+   },
+   "surelever": {
+    "titre": "Surélever",
+    "texte": "Ajouter un étage sans rien prendre au jardin.",
+    "legende": "Chantier · Carbon-Blanc"
+   }
+  },
+  "chantier": {
+   "surtitre": "Jusqu'au chantier",
+   "titre": "Carbon-Blanc : un étage en ossature bois",
+   "texte": "Surélévation d'une maison individuelle, avril 2025. Les plans, le permis, puis la mise en relation avec les entreprises : un interlocuteur unique jusqu'à la concrétisation.",
+   "lien": "Le chantier en photos"
+  },
+  "carte": {
+   "surtitre": "Réalisations",
+   "titre": "Sept chantiers, six visuels 3D",
+   "texte": "De Cestas à Bergerac, chaque point est un projet dessiné par le bureau.",
+   "chantier": "Chantier suivi",
+   "visuel": "Visuel 3D",
+   "lien": "Toutes les réalisations",
+   "ocean": "Océan Atlantique",
+   "bassin": "Bassin d'Arcachon",
+   "garonne": "Garonne",
+   "dordogne": "Dordogne",
+   "estuaire": "Estuaire"
+  },
+  "avis": {
+   "surtitre": "Avis clients",
+   "titre": "« Notre permis du premier coup »",
+   "texte": "Onze clients, onze projets : garages, extensions, maisons neuves.",
+   "plus": "Lire les cinq autres avis",
+   "moins": "Masquer les cinq autres avis"
+  },
+  "fin": {
+   "titre": "Votre maison a de la place. Dessinons-la.",
+   "texte": "Racontez-nous votre projet : nous vous recontactons pour l'étude de faisabilité.",
+   "action": "Demander une étude",
+   "zoneTitre": "Où nous intervenons",
+   "zone": "Cestas, Pessac, Mérignac, Canéjan, Léognan, Bordeaux Métropole, Bassin d'Arcachon et toute la Gironde."
+  }
+ },
+ "prestations": {
+  "tete": {
+   "surtitre": "Prestations",
+   "titre": "Rénover, étendre, surélever.",
+   "texte": "Un interlocuteur unique pour concevoir votre projet et vous accompagner jusqu'à sa concrétisation.",
+   "action": "Demander une étude",
+   "info": "Étude · Conception · Réalisation",
+   "alt": "Visuel 3D d'une maison surélevée d'un étage à Gradignan",
+   "legende": "Visuel 3D · surélévation · Gradignan"
+  },
+  "trois": {
+   "titre": "Trois projets, trois façons de faire",
+   "renovation": {
+    "num": "01",
+    "titre": "Rénover",
+    "texte": "Moderniser une maison, réaménager ses espaces, améliorer son confort, selon vos besoins et votre budget.",
+    "legende": "Visuel 3D · rénovation complète · Eysines"
+   },
+   "extension": {
+    "num": "02",
+    "titre": "Étendre",
+    "texte": "Agrandir votre maison sans déménager, en continuité de ce qui existe.",
+    "legende": "Chantier · extension · Bordeaux Caudéran"
+   },
+   "surelevation": {
+    "num": "03",
+    "titre": "Surélever",
+    "texte": "Créer un étage sans agrandir l'emprise au sol ni réduire le jardin.",
+    "legende": "Chantier · ossature bois d'un nouvel étage"
+   }
+  },
+  "etapes": {
+   "surtitre": "L'accompagnement",
+   "titre": "Six étapes, un seul interlocuteur"
+  },
+  "rendu": {
+   "surtitre": "Visualisation 3D",
+   "titre": "Du plan au rendu",
+   "texte": "À Montussan, les façades dessinées pour le permis sont devenues un visuel photoréaliste : la maison se découvre sous tous les angles avant le premier coup de pelle.",
+   "legendePlan": "Façades du projet · Montussan",
+   "legendeRendu": "Visuel 3D · Montussan"
+  },
+  "budget": {
+   "titre": "Comparer, puis décider",
+   "texte": "Pas de tarif affiché : chaque projet fait l'objet d'une estimation sur mesure. Les visuels 3D comparent matériaux, couleurs et aménagements, puis les propositions des entreprises se lisent côte à côte.",
+   "action": "Demander une estimation"
+  }
+ },
+ "plans": {
+  "tete": {
+   "surtitre": "Plans et permis",
+   "titre": "Déclaration ou permis ?",
+   "texte": "Nous dessinons toutes les pièces graphiques de votre dossier et préparons vos démarches d'urbanisme.",
+   "action": "Préparer mon dossier",
+   "action2": "Tester mon projet",
+   "info": "Situation, masse, coupe, façades, insertion : le dossier complet"
+  },
+  "seuils": {
+   "titre": "Ce que dit la règle",
+   "texte": "Tout dépend de la surface créée, de la zone de votre terrain et de la surface totale après travaux.",
+   "zoneU": "En zone urbaine d'un PLU",
+   "horsU": "Ailleurs",
+   "dp": "Déclaration préalable",
+   "pc": "Permis de construire",
+   "dpOuPc": "Déclaration, ou permis au-delà de 150 m² au total",
+   "jusque20": "Jusqu'à 20 m²",
+   "de20a40": "De 20 à 40 m²",
+   "plus40": "Plus de 40 m²",
+   "plus20": "Plus de 20 m²",
+   "archi": "Au-delà de 150 m² au total après travaux, un architecte doit signer le permis.",
+   "source": "Source : service-public.gouv.fr, fiche F36777, vérifiée le 11 décembre 2026.",
+   "lien": "Tester mon projet sur la maison dessinée"
+  },
+  "dossier": {
+   "surtitre": "Exemple d'un vrai dossier",
+   "titre": "Un permis, planche par planche",
+   "texte": "Les pièces d'un permis de construire préparé par le bureau. Ouvrez une planche pour la voir en grand.",
+   "ouvrir": "Ouvrir la planche",
+   "fermer": "Fermer",
+   "precedente": "Planche précédente",
+   "suivante": "Planche suivante"
+  },
+  "surfaces": {
+   "surtitre": "Dossiers déposés",
+   "titre": "Quelques surfaces dessinées",
+   "texte": "Des maisons, une surélévation, une salle de sport : chaque chiffre vient d'un dossier du bureau.",
+   "legendeA": "Plan intérieur · Ayguemorte-les-Graves",
+   "legendeB": "Projet de permis · Eysines"
+  },
+  "faq": {
+   "titre": "Vos questions"
+  },
+  "appel": {
+   "titre": "Un terrain, une idée ?",
+   "texte": "Envoyez-nous l'adresse du projet et ce que vous imaginez.",
+   "action": "Préparer mon dossier"
+  }
+ },
+ "realisations": {
+  "tete": {
+   "surtitre": "Réalisations",
+   "titre": "Treize projets, du Bassin à Bergerac.",
+   "texte": "Sept chantiers suivis et six visuels 3D : extensions, surélévations, rénovations, pool house.",
+   "action": "Voir les projets",
+   "info": "Chantiers datés de 2021 à 2025",
+   "nombre": "13"
+  },
+  "projets": {
+   "titre": "Tous les projets",
+   "filtres": "Filtrer par type",
+   "tous": "Tous",
+   "vide": "Aucun projet de ce type pour le moment.",
+   "voir": "Voir le chantier",
+   "visuel": "Visuel 3D"
+  },
+  "carbon": {
+   "surtitre": "Chantier raconté",
+   "titre": "Carbon-Blanc, un étage en ossature bois",
+   "texte": "Surélévation d'une maison individuelle, avril 2025.",
+   "glisser": "Faites défiler les photos"
+  },
+  "cauderan": {
+   "surtitre": "Chantier raconté",
+   "titre": "Caudéran, une extension à toit plat",
+   "texte": "Extension d'une maison individuelle à Bordeaux Caudéran, août 2025."
+  },
+  "appel": {
+   "titre": "Votre projet sera le prochain.",
+   "texte": "Une extension, un étage, une rénovation : parlons-en.",
+   "action": "Demander une étude"
+  }
+ },
+ "contact": {
+  "tete": {
+   "surtitre": "Contact",
+   "titre": "Parlons de votre maison.",
+   "texte": "Un appel ou quelques lignes suffisent pour démarrer l'étude de faisabilité.",
+   "action": "Écrire au bureau",
+   "alt": "Charpente bois d'une surélévation sous le ciel bleu",
+   "telephone": "Téléphone",
+   "email": "E-mail",
+   "lieu": "Bureau"
+  },
+  "form": {
+   "titre": "Votre projet",
+   "texte": "Tous les champs ne sont pas obligatoires : dites-nous ce que vous savez.",
+   "depuisOutil": "Repris de la maison dessinée de l'accueil : vérifiez et complétez.",
+   "nom": "Nom",
+   "prenom": "Prénom",
+   "email": "E-mail",
+   "tel": "Téléphone",
+   "commune": "Commune du projet",
+   "type": "Type de projet",
+   "types": {
+    "construction": "Construction",
+    "renovation": "Rénovation",
+    "extension": "Extension",
+    "surelevation": "Surélévation"
+   },
+   "surface": "Surface envisagée (m²)",
+   "existant": "Surface de la maison aujourd'hui (m²)",
+   "zone": "Terrain en zone urbaine d'un PLU",
+   "zones": {
+    "inconnu": "Je ne sais pas",
+    "u": "Oui",
+    "hors": "Non"
+   },
+   "message": "Votre projet en quelques mots",
+   "donnees": "Vos informations servent seulement à vous recontacter au sujet de votre projet. Politique de confidentialité : à compléter.",
+   "envoyer": "Envoyer ma demande"
+  },
+  "zone": {
+   "titre": "Zone d'intervention",
+   "texte": "Depuis Cestas : Pessac, Mérignac, Canéjan, Léognan, Bordeaux Métropole, le Bassin d'Arcachon et toute la Gironde."
+  }
+ },
+ "p404": {
+  "titre": "Ce plan n'existe pas (encore).",
+  "texte": "La page demandée n'est pas dans le dossier. Revenez à l'accueil, ou dites-nous ce que vous cherchiez.",
+  "action": "Retour à l'accueil",
+  "lien": "Nous contacter",
+  "alt": "Boule de papier calque froissée près d'un crayon"
+ }
+}

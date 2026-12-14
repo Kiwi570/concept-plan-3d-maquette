@@ -1,0 +1,363 @@
+<!doctype html>
+<html lang="fr" data-v="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Réalisations : extensions, surélévations, visuels 3D · Concept Plan 3D</title>
+<meta name="description" content="Sept chantiers suivis et six visuels 3D en Gironde et à Bergerac, avec deux chantiers racontés en photos.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://concept-plan-3d-maquette.vercel.app/realisations">
+<style>:root{--fond:#12305a;--texte:#ffffff;--voile-fond:#12305a;--ouverture-fond:#12305a;--menu-fond:#12305a}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<link rel="preload" href="/assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/schibsted.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=1">
+<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<style>@font-face{font-family:'Archivo';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Schibsted Grotesk';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Archivo secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Schibsted secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}</style>
+<link rel="modulepreload" href="/assets/js/site.js?v=1">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=1"></script>
+<meta name="theme-color" content="#12305a">
+<link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Concept Plan 3D">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Réalisations : extensions, surélévations, visuels 3D · Concept Plan 3D">
+<meta property="og:description" content="Sept chantiers suivis et six visuels 3D en Gironde et à Bergerac, avec deux chantiers racontés en photos.">
+<meta property="og:url" content="https://concept-plan-3d-maquette.vercel.app/realisations">
+<meta property="og:image" content="https://concept-plan-3d-maquette.vercel.app/assets/partage/realisations-fr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Réalisations de Concept Plan 3D : surélévation à Carbon-Blanc">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"HomeAndConstructionBusiness","name":"Concept Plan 3D","url":"https://concept-plan-3d-maquette.vercel.app/","telephone":"+33673166466","email":"contact@concept-plan-3d.fr","address":{"@type":"PostalAddress","postalCode":"33610","addressLocality":"Cestas","addressRegion":"Gironde","addressCountry":"FR"},"areaServed":["Cestas","Pessac","Mérignac","Canéjan","Léognan","Bordeaux Métropole","Bassin d'Arcachon","Gironde"],"description":"Bureau d'études à Cestas : plans 2D et 3D, permis de construire et déclarations préalables, accompagnement des projets de rénovation, d'extension et de surélévation de maisons en Gironde.","sameAs":["https://www.instagram.com/conceptplan3d","https://www.facebook.com/CONCEPTPLAN3D","https://www.tiktok.com/@conceptplan3d"]}</script>
+</head>
+<body id="haut">
+<div data-voile data-forme="glisse" aria-hidden="true"><div class="voile-contenu"><img src="/assets/images/logo-clair.svg" alt="" width="56" height="56"><span data-voile-libelle>Réalisations</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <img class="ouverture-logo" src="/assets/images/logo-clair.svg" alt="" width="64" height="64" data-ouverture-objet>
+  <p class="ouverture-nom">Concept Plan 3D</p>
+  <span class="ouverture-trait"></span>
+  <p class="ouverture-ligne">Du premier trait à votre nouveau chez vous</p>
+</div>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/" aria-label="Concept Plan 3D" data-libelle="Accueil">
+      <img src="/assets/images/logo.svg" alt="" width="44" height="30"><span>Concept Plan 3D</span>
+    </a>
+    <nav data-nav aria-label="Navigation principale">
+      <ul><li><a href="/prestations" data-libelle="Prestations">Prestations</a></li><li><a href="/plans-permis" data-libelle="Plans et permis">Plans et permis</a></li><li><a href="/realisations" data-libelle="Réalisations" aria-current="page">Réalisations</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <a class="bouton" href="/contact#formulaire" data-libelle="Contact">Demander une étude</a>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil">Accueil</a></li><li style="--i:1"><a href="/prestations" class="menu-lien" data-libelle="Prestations">Prestations</a></li><li style="--i:2"><a href="/plans-permis" class="menu-lien" data-libelle="Plans et permis">Plans et permis</a></li><li style="--i:3"><a href="/realisations" class="menu-lien" data-libelle="Réalisations" aria-current="page">Réalisations</a></li><li style="--i:4"><a href="/contact" class="menu-lien" data-libelle="Contact">Contact</a></li></ul>
+  <p><a class="bouton" href="tel:+33673166466">Appeler 06 73 16 64 66</a></p>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="r-ouv fond-bleu" id="debut">
+  <div class="r-ouv-texte">
+    <p class="surtitre">Réalisations</p>
+    <span class="r-nombre" aria-hidden="true" data-compteur="13" data-effet="treize">13</span>
+    <h1 data-anime="lignes">Treize projets, du Bassin à Bergerac.</h1>
+    <p class="masque-ecran-bas">Sept chantiers suivis et six visuels 3D : extensions, surélévations, rénovations, pool house.</p>
+    <p class="p-actions"><a class="bouton" href="#projets" data-sans-transition data-action-principale>Voir les projets</a> <span class="ouv-info" data-info-cle><span class="pastille" aria-hidden="true"></span>Chantiers datés de 2021 à 2025</span></p>
+  </div>
+  <ul class="mosaique" data-iris-centre>
+    <li data-effet="mosaique-qui-se-pose"><figure class="media " data-prioritaire style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/v3d-gujan-960.webp" srcset="/assets/images/v3d-gujan-480.webp 480w, /assets/images/v3d-gujan-640.webp 640w, /assets/images/v3d-gujan-960.webp 960w" sizes="(max-width: 760px) 45vw, 26vw" alt="" width="960" height="640" fetchpriority="high" loading="eager" decoding="sync">
+  </picture>
+</figure></li><li data-effet="mosaique-qui-se-pose"><figure class="media " data-prioritaire style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/real-carbon-blanc-960.webp" srcset="/assets/images/real-carbon-blanc-480.webp 480w, /assets/images/real-carbon-blanc-640.webp 640w, /assets/images/real-carbon-blanc-960.webp 960w" sizes="(max-width: 760px) 45vw, 26vw" alt="" width="960" height="640" fetchpriority="high" loading="eager" decoding="sync">
+  </picture>
+</figure></li><li data-effet="mosaique-qui-se-pose"><figure class="media " style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/v3d-gradignan-960.webp" srcset="/assets/images/v3d-gradignan-480.webp 480w, /assets/images/v3d-gradignan-640.webp 640w, /assets/images/v3d-gradignan-960.webp 960w" sizes="(max-width: 760px) 45vw, 26vw" alt="" width="960" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure></li><li data-effet="mosaique-qui-se-pose"><figure class="media " style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/v3d-saint-medard-960.webp" srcset="/assets/images/v3d-saint-medard-480.webp 480w, /assets/images/v3d-saint-medard-640.webp 640w, /assets/images/v3d-saint-medard-960.webp 960w" sizes="(max-width: 760px) 45vw, 26vw" alt="" width="960" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure></li>
+  </ul>
+</section>
+<section class="bloc-section fond-papier" id="projets">
+  <div class="conteneur">
+    <div class="section-tete"><h2 data-anime="lignes">Tous les projets</h2></div>
+    <ul class="filtres" aria-label="Filtrer par type" data-filtres>
+      <li><button type="button" data-filtre="tous" aria-pressed="true">Tous</button></li>
+      <li><button type="button" data-filtre="extension" aria-pressed="false">Extension</button></li><li><button type="button" data-filtre="surelevation" aria-pressed="false">Surélévation</button></li><li><button type="button" data-filtre="renovation" aria-pressed="false">Rénovation</button></li><li><button type="button" data-filtre="construction" aria-pressed="false">Construction</button></li><li><button type="button" data-filtre="visuel" aria-pressed="false">Visuel 3D</button></li>
+    </ul>
+    <ul class="grille-projets" data-grille-projets>
+      <li class="projet" id="projet-cauderan" data-type="extension">
+        <figure class="media " style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/real-cauderan-960.webp" srcset="/assets/images/real-cauderan-480.webp 480w, /assets/images/real-cauderan-640.webp 640w, /assets/images/real-cauderan-960.webp 960w" sizes="(max-width: 560px) 100vw, (max-width: 1000px) 50vw, 30vw" alt="" width="960" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <span class="projet-type">Extension</span>
+        <h3>Extension d&#39;une maison individuelle</h3>
+        <p>Bordeaux Caudéran · Août 2025</p>
+        <a class="lien-fleche" href="#cauderan" data-sans-transition>Voir le chantier</a>
+      </li><li class="projet" id="projet-carbon-blanc" data-type="surelevation">
+        <figure class="media " style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/real-carbon-blanc-960.webp" srcset="/assets/images/real-carbon-blanc-480.webp 480w, /assets/images/real-carbon-blanc-640.webp 640w, /assets/images/real-carbon-blanc-960.webp 960w" sizes="(max-width: 560px) 100vw, (max-width: 1000px) 50vw, 30vw" alt="" width="960" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <span class="projet-type">Surélévation</span>
+        <h3>Surélévation d&#39;une maison individuelle</h3>
+        <p>Carbon-Blanc · Avril 2025</p>
+        <a class="lien-fleche" href="#carbon-blanc" data-sans-transition>Voir le chantier</a>
+      </li><li class="projet" id="projet-cestas-extension" data-type="renovation">
+        <figure class="media " style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/real-cestas-ext-640.webp" srcset="/assets/images/real-cestas-ext-480.webp 480w, /assets/images/real-cestas-ext-640.webp 640w" sizes="(max-width: 560px) 100vw, (max-width: 1000px) 50vw, 30vw" alt="" width="640" height="426" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <span class="projet-type">Rénovation</span>
+        <h3>Rénovation et extension d&#39;une maison</h3>
+        <p>Cestas · Juin 2025</p>
+      </li><li class="projet" id="projet-villenave" data-type="extension">
+        <figure class="media " style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/real-villenave-640.webp" srcset="/assets/images/real-villenave-480.webp 480w, /assets/images/real-villenave-640.webp 640w" sizes="(max-width: 560px) 100vw, (max-width: 1000px) 50vw, 30vw" alt="" width="640" height="427" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <span class="projet-type">Extension</span>
+        <h3>Extension d&#39;une maison individuelle</h3>
+        <p>Villenave-d&#39;Ornon · Avril 2025</p>
+      </li><li class="projet" id="projet-camblanes" data-type="construction">
+        <figure class="media " style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/real-camblanes-640.webp" srcset="/assets/images/real-camblanes-480.webp 480w, /assets/images/real-camblanes-640.webp 640w" sizes="(max-width: 560px) 100vw, (max-width: 1000px) 50vw, 30vw" alt="" width="640" height="427" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <span class="projet-type">Construction</span>
+        <h3>Construction d&#39;un garage</h3>
+        <p>Camblanes-et-Meynac · Février 2023</p>
+      </li><li class="projet" id="projet-cestas-surelevation" data-type="surelevation">
+        <figure class="media " style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/real-cestas-sur-640.webp" srcset="/assets/images/real-cestas-sur-480.webp 480w, /assets/images/real-cestas-sur-640.webp 640w" sizes="(max-width: 560px) 100vw, (max-width: 1000px) 50vw, 30vw" alt="" width="640" height="426" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <span class="projet-type">Surélévation</span>
+        <h3>Surélévation d&#39;une maison individuelle</h3>
+        <p>Cestas · Juillet 2021</p>
+      </li><li class="projet" id="projet-bergerac" data-type="renovation">
+        <figure class="media " style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/real-bergerac-640.webp" srcset="/assets/images/real-bergerac-480.webp 480w, /assets/images/real-bergerac-640.webp 640w" sizes="(max-width: 560px) 100vw, (max-width: 1000px) 50vw, 30vw" alt="" width="640" height="427" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <span class="projet-type">Rénovation</span>
+        <h3>Rénovation d&#39;un immeuble en quatre appartements</h3>
+        <p>Bergerac · Octobre 2022 à juillet 2023</p>
+      </li><li class="projet" id="projet-gradignan" data-type="visuel">
+        <figure class="media " style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/v3d-gradignan-960.webp" srcset="/assets/images/v3d-gradignan-480.webp 480w, /assets/images/v3d-gradignan-640.webp 640w, /assets/images/v3d-gradignan-960.webp 960w" sizes="(max-width: 560px) 100vw, (max-width: 1000px) 50vw, 30vw" alt="" width="960" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <span class="projet-type">Visuel 3D</span>
+        <h3>Surélévation</h3>
+        <p>Gradignan</p>
+      </li><li class="projet" id="projet-montussan" data-type="visuel">
+        <figure class="media " style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/v3d-montussan-960.webp" srcset="/assets/images/v3d-montussan-480.webp 480w, /assets/images/v3d-montussan-640.webp 640w, /assets/images/v3d-montussan-960.webp 960w" sizes="(max-width: 560px) 100vw, (max-width: 1000px) 50vw, 30vw" alt="" width="960" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <span class="projet-type">Visuel 3D</span>
+        <h3>Maison individuelle, toiture en tuiles</h3>
+        <p>Montussan</p>
+      </li><li class="projet" id="projet-eysines" data-type="visuel">
+        <figure class="media " style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/v3d-eysines-1168.webp" srcset="/assets/images/v3d-eysines-480.webp 480w, /assets/images/v3d-eysines-640.webp 640w, /assets/images/v3d-eysines-1168.webp 1168w" sizes="(max-width: 560px) 100vw, (max-width: 1000px) 50vw, 30vw" alt="" width="1168" height="778" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <span class="projet-type">Visuel 3D</span>
+        <h3>Rénovation complète et piscine</h3>
+        <p>Eysines</p>
+      </li><li class="projet" id="projet-saint-medard" data-type="visuel">
+        <figure class="media " style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/v3d-saint-medard-960.webp" srcset="/assets/images/v3d-saint-medard-480.webp 480w, /assets/images/v3d-saint-medard-640.webp 640w, /assets/images/v3d-saint-medard-960.webp 960w" sizes="(max-width: 560px) 100vw, (max-width: 1000px) 50vw, 30vw" alt="" width="960" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <span class="projet-type">Visuel 3D</span>
+        <h3>Pool house au bord de la piscine</h3>
+        <p>Saint-Médard-en-Jalles</p>
+      </li><li class="projet" id="projet-gujan" data-type="visuel">
+        <figure class="media " style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/v3d-gujan-960.webp" srcset="/assets/images/v3d-gujan-480.webp 480w, /assets/images/v3d-gujan-640.webp 640w, /assets/images/v3d-gujan-960.webp 960w" sizes="(max-width: 560px) 100vw, (max-width: 1000px) 50vw, 30vw" alt="" width="960" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <span class="projet-type">Visuel 3D</span>
+        <h3>Maison, dépendance et piscine</h3>
+        <p>Gujan-Mestras</p>
+      </li><li class="projet" id="projet-beautiran" data-type="visuel">
+        <figure class="media " style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/v3d-beautiran-1280.webp" srcset="/assets/images/v3d-beautiran-480.webp 480w, /assets/images/v3d-beautiran-640.webp 640w, /assets/images/v3d-beautiran-1280.webp 1280w" sizes="(max-width: 560px) 100vw, (max-width: 1000px) 50vw, 30vw" alt="" width="1280" height="853" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <span class="projet-type">Visuel 3D</span>
+        <h3>Extension d&#39;une maison</h3>
+        <p>Beautiran</p>
+      </li>
+    </ul>
+    <p class="projets-vide" data-projets-vide hidden>Aucun projet de ce type pour le moment.</p>
+  </div>
+</section>
+<section class="recit fond-bleu" id="carbon-blanc">
+  <div class="conteneur recit-tete">
+    <div><p class="surtitre">Chantier raconté</p><h2 data-anime="lignes">Carbon-Blanc, un étage en ossature bois</h2></div>
+    <p data-anime>Surélévation d&#39;une maison individuelle, avril 2025.</p>
+  </div>
+  <div class="rangee-cadre" data-galerie data-rangee-cadre tabindex="0" role="region" aria-label="Carbon-Blanc, un étage en ossature bois">
+  <ul class="rangee" data-rangee data-effet="rangee-qui-glisse">
+    <li><figure class="media " style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/cb-depose-960.webp" srcset="/assets/images/cb-depose-480.webp 480w, /assets/images/cb-depose-640.webp 640w, /assets/images/cb-depose-960.webp 960w" sizes="(max-width: 760px) 78vw, 440px" alt="" width="960" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure><p><span class="rangee-num">01</span>La toiture d&#39;origine est déposée.</p></li><li><figure class="media " style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/cb-levage-960.webp" srcset="/assets/images/cb-levage-480.webp 480w, /assets/images/cb-levage-640.webp 640w, /assets/images/cb-levage-960.webp 960w" sizes="(max-width: 760px) 78vw, 440px" alt="" width="960" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure><p><span class="rangee-num">02</span>Les panneaux d&#39;ossature bois arrivent par la grue.</p></li><li><figure class="media " style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/cb-charpente-960.webp" srcset="/assets/images/cb-charpente-480.webp 480w, /assets/images/cb-charpente-640.webp 640w, /assets/images/cb-charpente-960.webp 960w" sizes="(max-width: 760px) 78vw, 440px" alt="" width="960" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure><p><span class="rangee-num">03</span>La charpente du nouvel étage est posée.</p></li><li><figure class="media " style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/cb-fini-960.webp" srcset="/assets/images/cb-fini-480.webp 480w, /assets/images/cb-fini-640.webp 640w, /assets/images/cb-fini-960.webp 960w" sizes="(max-width: 760px) 78vw, 440px" alt="" width="960" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure><p><span class="rangee-num">04</span>La maison avec son nouvel étage.</p></li><li><figure class="media " style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/real-carbon-blanc-960.webp" srcset="/assets/images/real-carbon-blanc-480.webp 480w, /assets/images/real-carbon-blanc-640.webp 640w, /assets/images/real-carbon-blanc-960.webp 960w" sizes="(max-width: 760px) 78vw, 440px" alt="" width="960" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure><p><span class="rangee-num">05</span>Surélévation d&#39;une maison individuelle, avril 2025.</p></li>
+  </ul>
+  </div>
+</section>
+<section class="recit fond-papier" id="cauderan">
+  <div class="conteneur">
+    <div class="recit-tete">
+      <div><p class="surtitre">Chantier raconté</p><h2 data-anime="lignes">Caudéran, une extension à toit plat</h2></div>
+      <p data-anime>Extension d&#39;une maison individuelle à Bordeaux Caudéran, août 2025.</p>
+    </div>
+    <ul class="mur-photos" data-anime="cascade">
+      <li><figure class="media " style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/cau-terrain-960.webp" srcset="/assets/images/cau-terrain-480.webp 480w, /assets/images/cau-terrain-640.webp 640w, /assets/images/cau-terrain-960.webp 960w" sizes="(max-width: 760px) 100vw, 45vw" alt="" width="960" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure><p>Le terrain, côté jardin, avant les travaux.</p></li><li><figure class="media " style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/cau-murs-960.webp" srcset="/assets/images/cau-murs-480.webp 480w, /assets/images/cau-murs-640.webp 640w, /assets/images/cau-murs-960.webp 960w" sizes="(max-width: 760px) 100vw, 45vw" alt="" width="960" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure><p>Les murs de l&#39;extension montent.</p></li><li><figure class="media " style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/cau-charpente-960.webp" srcset="/assets/images/cau-charpente-480.webp 480w, /assets/images/cau-charpente-640.webp 640w, /assets/images/cau-charpente-960.webp 960w" sizes="(max-width: 760px) 100vw, 45vw" alt="" width="960" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure><p>La charpente, vue de l&#39;intérieur.</p></li><li><figure class="media " style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/real-cauderan-960.webp" srcset="/assets/images/real-cauderan-480.webp 480w, /assets/images/real-cauderan-640.webp 640w, /assets/images/real-cauderan-960.webp 960w" sizes="(max-width: 760px) 100vw, 45vw" alt="" width="960" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure><p>La toiture plate est terminée.</p></li><li><figure class="media " style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/cau-interieur-960.webp" srcset="/assets/images/cau-interieur-480.webp 480w, /assets/images/cau-interieur-640.webp 640w, /assets/images/cau-interieur-960.webp 960w" sizes="(max-width: 760px) 100vw, 45vw" alt="" width="960" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure><p>Les finitions intérieures.</p></li>
+    </ul>
+  </div>
+</section>
+<section class="appel-bande fond-bleu" id="appel">
+  <div class="conteneur">
+    <div><h2 data-anime="lignes">Votre projet sera le prochain.</h2><p>Une extension, un étage, une rénovation : parlons-en.</p></div>
+    <p class="appel-actions" data-anime><a href="/contact#formulaire" class="bouton" data-libelle="Contact">Demander une étude</a></p>
+  </div>
+</section>
+</main>
+<footer class="pied" id="pied">
+  <div class="conteneur pied-grille">
+    <div>
+      <p class="pied-marque"><img src="/assets/images/logo.svg" alt="" width="58" height="40">Concept Plan 3D</p>
+      <p>Bureau d&#39;études · 33610 Cestas, Gironde<br><a href="tel:+33673166466">06 73 16 64 66</a><br><a href="mailto:contact@concept-plan-3d.fr">contact@concept-plan-3d.fr</a></p>
+      <p class="pied-legal">SIRET 814 547 204 00036</p>
+    </div>
+    <nav aria-label="Le site">
+      <p><strong>Le site</strong></p>
+      <ul><li><a href="/" data-libelle="Accueil">Accueil</a></li><li><a href="/prestations" data-libelle="Prestations">Prestations</a></li><li><a href="/plans-permis" data-libelle="Plans et permis">Plans et permis</a></li><li><a href="/realisations" data-libelle="Réalisations" aria-current="page">Réalisations</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div>
+      <p><strong>Suivre le bureau</strong></p>
+      <ul><li><a href="https://www.instagram.com/conceptplan3d" target="_blank" rel="noopener">Instagram</a></li><li><a href="https://www.facebook.com/CONCEPTPLAN3D" target="_blank" rel="noopener">Facebook</a></li><li><a href="https://www.tiktok.com/@conceptplan3d" target="_blank" rel="noopener">TikTok</a></li><li><a href="https://www.linkedin.com/in/jean-pierre-sanchez-3420a5193" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="#haut" data-sans-transition>Retour en haut</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="conteneur pied-bas"><p>Mentions légales&nbsp;: à compléter · Politique de confidentialité&nbsp;: à compléter</p><p>Maquette de démonstration : formulaires simulés, rien n&#39;est envoyé.</p><p>© Concept Plan 3D</p></div>
+</footer>
+<div data-barre-fixe>
+  <a class="bouton bouton--contour" href="tel:+33673166466">Appeler</a>
+  <a class="bouton" href="/contact#formulaire" data-libelle="Contact">Demander une étude</a>
+</div>
+</body>
+</html>

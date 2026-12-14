@@ -1,0 +1,59 @@
+{
+  "nom": "Concept Plan 3D",
+  "adresse": "https://concept-plan-3d-maquette.vercel.app",
+  "siteActuel": "www.concept-plan-3d.fr",
+  "version": 1,
+  "langues": [
+    "fr"
+  ],
+  "navigation": [
+    "accueil",
+    "prestations",
+    "plans-permis",
+    "realisations",
+    "contact"
+  ],
+  "actionEntete": {
+    "page": "contact",
+    "ancre": "formulaire"
+  },
+  "couleurs": {
+    "fond": "#12305a",
+    "texte": "#ffffff",
+    "voile": "#12305a",
+    "theme": "#12305a",
+    "ouverture": "#12305a",
+    "menu": "#12305a"
+  },
+  "formeVoile": "glisse",
+  "contact": {
+    "telephone": "06 73 16 64 66",
+    "telephoneLien": "+33673166466",
+    "email": "contact@concept-plan-3d.fr",
+    "adresse": "33610 Cestas, Gironde"
+  },
+  "polices": [
+    "/assets/fonts/archivo.woff2",
+    "/assets/fonts/schibsted.woff2"
+  ],
+  "imagePartage": "accueil-pool-house-1280.webp",
+  "curseur": false,
+  "reseaux": [
+    {
+      "nom": "Instagram",
+      "url": "https://www.instagram.com/conceptplan3d"
+    },
+    {
+      "nom": "Facebook",
+      "url": "https://www.facebook.com/CONCEPTPLAN3D"
+    },
+    {
+      "nom": "TikTok",
+      "url": "https://www.tiktok.com/@conceptplan3d"
+    },
+    {
+      "nom": "LinkedIn",
+      "url": "https://www.linkedin.com/in/jean-pierre-sanchez-3420a5193"
+    }
+  ]
+}
