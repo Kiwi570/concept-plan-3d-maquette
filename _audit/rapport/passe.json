@@ -1,17 +1,17 @@
 {
- "id": "20261214-213934-standard-cible-partiel",
- "date": "2026-12-14T20:41:25.172Z",
- "date_locale": "2026-12-14T21:41:25+01:00",
- "niveau": "standard",
- "pages": "/realisations",
+ "id": "20261215-001502-complet-cible-partiel",
+ "date": "2026-12-14T23:17:37.788Z",
+ "date_locale": "2026-12-15T00:17:37+01:00",
+ "niveau": "complet",
+ "pages": "/,/contact",
  "etapes": [
-  "mouvement",
-  "parcours",
-  "films"
+  "fichiers",
+  "mesures",
+  "mouvement"
  ],
- "version": "1",
+ "version": "2",
  "echecs": 0,
- "aRegarder": 1,
+ "aRegarder": 3,
  "nonLances": 0,
  "manquants": 0,
  "statut": "complet"

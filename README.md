@@ -1,4 +1,4 @@
-# Concept Plan 3D · maquette v1
+# Concept Plan 3D · maquette v2
 
 Maquette du site de Concept Plan 3D, bureau d'études à Cestas (Gironde). Direction « Bleu de tirage » : fond bleu de tirage, papier calque, jaune crayon ; titres Archivo, texte Schibsted Grotesk.
 

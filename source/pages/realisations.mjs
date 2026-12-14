@@ -30,8 +30,8 @@ export default (c) => {
       ${types.map((t) => html`<li><button type="button" data-filtre="${t}" aria-pressed="false">${R.types[t]}</button></li>`)}
     </ul>
     <ul class="grille-projets" data-grille-projets>
-      ${tous.map((p) => html`<li class="projet" id="projet-${p.id}" data-type="${p.type}">
-        ${c.media({ nom: p.image, alt: '', sizes: '(max-width: 560px) 100vw, (max-width: 1000px) 50vw, 30vw' })}
+      ${tous.map((p) => html`<li class="projet${p.recit ? ' projet--grand' : ''}" id="projet-${p.id}" data-type="${p.type}">
+        ${c.media({ nom: p.image, alt: '', sizes: p.recit ? '(max-width: 560px) 100vw, 60vw' : '(max-width: 560px) 100vw, (max-width: 1000px) 50vw, 30vw', attrs: 'data-survol="incline" data-survol-force="4"' })}
         <span class="projet-type">${R.types[p.type]}</span>
         <h3>${p.titre}</h3>
         <p>${p.commune}${p.date ? html` · ${p.date}` : ''}</p>

@@ -7,7 +7,7 @@
   "epingle": null,
   "change": null,
   "seul": 0,
-  "main": 32,
+  "main": 29,
   "arret": 0,
   "gestes": {
    "balayage": true,
@@ -24,11 +24,11 @@
   "nombre": 1,
   "part": 100,
   "longueur": 1.5,
-  "epingle": false,
-  "change": 67,
-  "seul": 27,
-  "main": 77,
-  "arret": 25,
+  "epingle": null,
+  "change": null,
+  "seul": 50,
+  "main": 88,
+  "arret": 29,
   "gestes": {
    "balayage": true,
    "boutons": 3,
@@ -45,16 +45,15 @@
   "part": 100,
   "longueur": 1.7,
   "epingle": false,
-  "change": 71,
-  "seul": 15,
-  "main": 65,
+  "change": 90,
+  "seul": 49,
+  "main": 74,
   "arret": 0,
   "gestes": {
    "balayage": true,
-   "boutons": 2,
+   "boutons": 1,
    "cibles": [
-    "Ajouter 2 m²",
-    "Non"
+    "Ajouter 2 m²"
    ]
   }
  }

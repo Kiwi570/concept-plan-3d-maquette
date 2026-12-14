@@ -1,27 +1,14 @@
 … fichiers
   fait en 0 s
 … mesures
-  19/39
-  fait en 56 s
+  20/78
+  45/78
+  76/78
+  fait en 96 s
 … mesures:balayage
-  fait en 9 s
-
-Échecs : 0 · À regarder : 2 · Non lancé : 0
-Rapport : /home/claude/concept-plan-3d-maquette/_audit/rapport/rapport.md (passe 20261214-213828-complet-cible-partiel)
-… films
-  fait en 33 s
-… parcours:intro
-  fait en 17 s
-… parcours:menu
-  fait en 4 s
-… parcours:liens
-  fait en 26 s
-… parcours:hauteur
-  fait en 12 s
-… parcours:projet
-  fait en 0 s
-… mouvement
   fait en 18 s
+… mouvement
+  fait en 41 s
 
-Échecs : 0 · À regarder : 1 · Non lancé : 0
-Rapport : /home/claude/concept-plan-3d-maquette/_audit/rapport/rapport.md (passe 20261214-213934-standard-cible-partiel)
+Échecs : 0 · À regarder : 3 · Non lancé : 0
+Rapport : /home/claude/concept-plan-3d-maquette/_audit/rapport/rapport.md (passe 20261215-001502-complet-cible-partiel)

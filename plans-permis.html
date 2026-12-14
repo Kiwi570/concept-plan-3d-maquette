@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr" data-v="1">
+<html lang="fr" data-v="2">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -35,15 +35,15 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 })();</script>
 <link rel="preload" href="/assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/schibsted.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/socle.css?v=1">
-<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<link rel="stylesheet" href="/assets/css/socle.css?v=2">
+<link rel="stylesheet" href="/assets/css/site.css?v=2">
 <style>@font-face{font-family:'Archivo';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Schibsted Grotesk';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Archivo secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Schibsted secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}</style>
-<link rel="modulepreload" href="/assets/js/site.js?v=1">
-<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<link rel="modulepreload" href="/assets/js/site.js?v=2">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=2">
 <script src="/assets/vendor/gsap.min.js" defer></script>
 <script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
 <script src="/assets/vendor/SplitText.min.js" defer></script>
-<script type="module" src="/assets/js/site.js?v=1"></script>
+<script type="module" src="/assets/js/site.js?v=2"></script>
 <meta name="theme-color" content="#12305a">
 <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
@@ -127,16 +127,25 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     <div class="seuils">
       <div class="seuil-col">
         <h3>En zone urbaine d&#39;un PLU</h3>
-        <div class="seuil"><p class="seuil-nom">Jusqu&#39;à 20 m²</p><div class="seuil-barre"><span class="dp" style="--l:100%" data-effet="barres-des-seuils">Déclaration préalable</span></div></div>
-        <div class="seuil"><p class="seuil-nom">De 20 à 40 m²</p><div class="seuil-barre"><span class="dp" style="--l:100%" data-effet="barres-des-seuils">Déclaration, ou permis au-delà de 150 m² au total</span></div></div>
-        <div class="seuil"><p class="seuil-nom">Plus de 40 m²</p><div class="seuil-barre"><span class="pc" style="--l:100%" data-effet="barres-des-seuils">Permis de construire</span></div></div>
-      </div>
-      <div class="seuil-col">
+        <div class="regle" role="img" aria-label="En zone urbaine d&#39;un PLU : Déclaration, Déclaration*, Permis">
+          <div class="regle-piste"><span class="regle-seg dp" style="--de:0%;--a:33.333%" data-effet="barres-des-seuils"><b>Déclaration</b></span><span class="regle-seg dp-ou" style="--de:33.333%;--a:66.667%" data-effet="barres-des-seuils"><b>Déclaration*</b></span><span class="regle-seg pc" style="--de:66.667%;--a:100%" data-effet="barres-des-seuils"><b>Permis</b></span></div>
+          <div class="regle-graduations" aria-hidden="true"><span style="--x:0%">0</span><span style="--x:33.333%">20 m²</span><span style="--x:66.667%">40 m²</span><span style="--x:100%">60 m²</span></div>
+        </div>
+        <ul class="seuil-liste">
+          <li><strong>Jusqu&#39;à 20 m²</strong>&nbsp;: Déclaration préalable</li><li><strong>De 20 à 40 m²</strong>&nbsp;: Déclaration, ou permis au-delà de 150 m² au total</li><li><strong>Plus de 40 m²</strong>&nbsp;: Permis de construire</li>
+        </ul>
+      </div><div class="seuil-col">
         <h3>Ailleurs</h3>
-        <div class="seuil"><p class="seuil-nom">Jusqu&#39;à 20 m²</p><div class="seuil-barre"><span class="dp" style="--l:100%" data-effet="barres-des-seuils">Déclaration préalable</span></div></div>
-        <div class="seuil"><p class="seuil-nom">Plus de 20 m²</p><div class="seuil-barre"><span class="pc" style="--l:100%" data-effet="barres-des-seuils">Permis de construire</span></div></div>
+        <div class="regle" role="img" aria-label="Ailleurs : Déclaration, Permis">
+          <div class="regle-piste"><span class="regle-seg dp" style="--de:0%;--a:33.333%" data-effet="barres-des-seuils"><b>Déclaration</b></span><span class="regle-seg pc" style="--de:33.333%;--a:100%" data-effet="barres-des-seuils"><b>Permis</b></span></div>
+          <div class="regle-graduations" aria-hidden="true"><span style="--x:0%">0</span><span style="--x:33.333%">20 m²</span><span style="--x:66.667%">40 m²</span><span style="--x:100%">60 m²</span></div>
+        </div>
+        <ul class="seuil-liste">
+          <li><strong>Jusqu&#39;à 20 m²</strong>&nbsp;: Déclaration préalable</li><li><strong>Plus de 20 m²</strong>&nbsp;: Permis de construire</li>
+        </ul>
       </div>
     </div>
+    <p class="seuil-etoile">* Déclaration jusqu&#39;à 40 m² si la maison ne dépasse pas 150 m² au total après travaux ; sinon permis et architecte.</p>
     <p class="seuil-archi" data-anime><strong>Au-delà de 150 m² au total après travaux, un architecte doit signer le permis.</strong></p>
     <p class="seuil-source">Source : service-public.gouv.fr, fiche F36777, vérifiée le 11 décembre 2026. <a href="/#dossier" class="lien-fleche" data-libelle="Accueil">Tester mon projet sur la maison dessinée</a></p>
   </div>
@@ -241,9 +250,18 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 </section>
 <section class="bloc-section fond-bleu" id="faq">
   <div class="conteneur">
-    <div class="section-tete"><h2 data-anime="lignes">Vos questions</h2></div>
-    <div class="faq-liste" data-anime="cascade">
-      <details class="faq-item"><summary>Qu&#39;est-ce qui distingue Concept Plan 3D ?</summary><p>Un interlocuteur unique pour votre maison individuelle : construction, rénovation, extension ou surélévation. Nous concevons les plans 2D et 3D, préparons les démarches et le permis de construire, puis vous mettons en relation avec des professionnels qualifiés.</p></details><details class="faq-item"><summary>Où intervenez-vous ?</summary><p>Depuis Cestas : Pessac, Mérignac, Canéjan, Léognan, toute Bordeaux Métropole, le Bassin d&#39;Arcachon et la Gironde. Nous étudions l&#39;aménagement, cherchons la solution adaptée à votre maison et vérifions les règles d&#39;urbanisme de votre commune.</p></details><details class="faq-item"><summary>Combien coûte une extension ?</summary><p>Le coût dépend de la surface, du type de construction, des matériaux, des finitions et de la nature du projet. Les fondations, le raccordement à l&#39;existant, l&#39;isolation et la toiture pèsent aussi. Chaque projet fait l&#39;objet d&#39;une estimation sur mesure.</p></details><details class="faq-item"><summary>Combien coûte une surélévation ?</summary><p>Surélever, c&#39;est rehausser tout ou partie de la toiture pour créer un étage sans agrandir l&#39;emprise au sol. Il faut étudier la capacité portante du bâtiment, la hauteur autorisée par le PLU et la place de l&#39;escalier. Le coût dépend de la dépose de la toiture, des renforts éventuels et de la création du niveau.</p></details><details class="faq-item"><summary>Et une charpente métallique ?</summary><p>Elle convient aux bâtiments industriels, entrepôts, hangars agricoles, ateliers et locaux professionnels. Son coût dépend de la superficie, de la hauteur, des portées, des charges, des réseaux et des équipements : bardage, couverture, isolation, menuiseries.</p></details><details class="faq-item"><summary>Quelles pièces graphiques pour un permis ou une déclaration préalable ?</summary><p>Le plan de situation et le cadastre, les plans de masse, les plans de coupe, les plans des façades et des toitures, la notice architecturale, l&#39;insertion paysagère et les photos de l&#39;environnement. Elles permettent au service urbanisme de vérifier que votre projet respecte le PLU. Nous les réalisons toutes.</p></details>
+    <div class="faq-grille">
+      <div class="faq-cote">
+        <h2 data-anime="lignes">Vos questions</h2>
+        <div class="faq-carte" data-anime>
+          <p class="faq-carte-titre">Votre terrain a ses règles</p>
+          <p>Chaque PLU fixe ses hauteurs, ses reculs et ses matériaux. Le plus simple : en parler au bureau.</p>
+          <p><a class="bouton" href="tel:+33673166466">Appeler le bureau · 06 73 16 64 66</a></p>
+        </div>
+      </div>
+      <div class="faq-liste" data-anime="cascade">
+        <details class="faq-item"><summary>Qu&#39;est-ce qui distingue Concept Plan 3D ?</summary><p>Un interlocuteur unique pour votre maison individuelle : construction, rénovation, extension ou surélévation. Nous concevons les plans 2D et 3D, préparons les démarches et le permis de construire, puis vous mettons en relation avec des professionnels qualifiés.</p></details><details class="faq-item"><summary>Où intervenez-vous ?</summary><p>Depuis Cestas : Pessac, Mérignac, Canéjan, Léognan, toute Bordeaux Métropole, le Bassin d&#39;Arcachon et la Gironde. Nous étudions l&#39;aménagement, cherchons la solution adaptée à votre maison et vérifions les règles d&#39;urbanisme de votre commune.</p></details><details class="faq-item"><summary>Combien coûte une extension ?</summary><p>Le coût dépend de la surface, du type de construction, des matériaux, des finitions et de la nature du projet. Les fondations, le raccordement à l&#39;existant, l&#39;isolation et la toiture pèsent aussi. Chaque projet fait l&#39;objet d&#39;une estimation sur mesure.</p></details><details class="faq-item"><summary>Combien coûte une surélévation ?</summary><p>Surélever, c&#39;est rehausser tout ou partie de la toiture pour créer un étage sans agrandir l&#39;emprise au sol. Il faut étudier la capacité portante du bâtiment, la hauteur autorisée par le PLU et la place de l&#39;escalier. Le coût dépend de la dépose de la toiture, des renforts éventuels et de la création du niveau.</p></details><details class="faq-item"><summary>Et une charpente métallique ?</summary><p>Elle convient aux bâtiments industriels, entrepôts, hangars agricoles, ateliers et locaux professionnels. Son coût dépend de la superficie, de la hauteur, des portées, des charges, des réseaux et des équipements : bardage, couverture, isolation, menuiseries.</p></details><details class="faq-item"><summary>Quelles pièces graphiques pour un permis ou une déclaration préalable ?</summary><p>Le plan de situation et le cadastre, les plans de masse, les plans de coupe, les plans des façades et des toitures, la notice architecturale, l&#39;insertion paysagère et les photos de l&#39;environnement. Elles permettent au service urbanisme de vérifier que votre projet respecte le PLU. Nous les réalisons toutes.</p></details>
+      </div>
     </div>
   </div>
 </section>

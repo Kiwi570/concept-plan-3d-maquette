@@ -48,7 +48,7 @@ export default (c) => {
     <aside>
       <h2 class="h3-like" data-anime="lignes">${c.t('contact.zone.titre')}</h2>
       <p>${c.t('contact.zone.texte')}</p>
-      <div class="zone-carte">${carte(c, { chantiers: [], visuels: [], effet: 'onde-depuis-cestas' })}</div>
+      <div class="zone-carte">${carte(c, { chantiers: [], visuels: [], communes: true })}</div>
     </aside>
   </div>
 </section>

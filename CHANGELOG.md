@@ -1,5 +1,30 @@
 # Journal des versions
 
+## v2 · 15 décembre 2026
+
+Audit complet de l'expérience (13 tailles d'écran, avec et sans JavaScript, films, fluidité, parcours) et réglages pour une version plus lisible, plus ludique et mieux tenue.
+
+**Accueil**
+- Le moment « Quel dossier pour agrandir ? » tient maintenant dans un seul écran sur ordinateur (1366×768 compris) : le titre passe dans la colonne du dessin, le panneau du verdict occupe la hauteur à droite, la maison dessinée est plus grande.
+- La poignée jaune invite au geste : un halo bat et les deux flèches s'écartent, jusqu'au premier toucher.
+- Surface de 8 à 60 m² (au lieu de 80) : les repères 20 et 40 m² se lisent au tiers et aux deux tiers de la jauge.
+- Sur téléphone, le verdict vient juste sous le dessin, avant les réglages, et la barre du bas se retire pendant le moment : on voit le tampon changer en tirant la poignée.
+- Le premier écran bouge davantage tout seul : le visuel 3D respire plus nettement et un trait jaune balaie la planche.
+- La carte des réalisations est recadrée sur Bordeaux et le Bassin : les points ne s'entassent plus, Bergerac est signalé par une flèche au bord.
+
+**Plans et permis**
+- Les seuils deviennent une règle graduée de 0 à 60 m², en couleurs (déclaration, déclaration sous condition, permis), qui se dessine au défilement, avec la lecture en clair dessous.
+- La FAQ passe en deux colonnes, avec une carte « Votre terrain a ses règles » et le téléphone du bureau.
+
+**Prestations**
+- Le bandeau d'ouverture tient dans le premier écran ; le plan et le visuel 3D de Montussan sont à la même hauteur.
+
+**Réalisations**
+- Les deux chantiers racontés (Caudéran, Carbon-Blanc) sont mis en avant en grand dans la grille, sans trou ; les cartes s'inclinent sous la souris.
+
+**Contact**
+- La carte de la zone d'intervention nomme Bordeaux, Mérignac, Pessac, Canéjan, Léognan et Cestas.
+
 ## v1 · 14 décembre 2026
 
 La base de la maquette, direction « Bleu de tirage » (bleu de tirage, papier calque, jaune crayon ; Archivo et Schibsted Grotesk).

@@ -1,8 +1,8 @@
 /* Géométrie de la maison dessinée du moment de l'accueil (« Quel dossier pour agrandir ? »).
    Même calcul côté page (état sans JavaScript) et côté navigateur (assets/js/maison.js, copie conforme) :
    1 m = G.e unités ; extension de 6 m de profondeur, surélévation sur 9 m de profondeur. */
-export const GEO_ORDI = { e: 26, x0: 30, sol: 300, W: 680, H: 360 };
-export const GEO_TEL = { e: 15, x0: 12, sol: 200, W: 400, H: 238 };
+export const GEO_ORDI = { e: 24, x0: 22, sol: 280, W: 560, H: 336 };
+export const GEO_TEL = { e: 18, x0: 10, sol: 196, W: 400, H: 250 };
 
 const f = (n) => Math.round(n * 10) / 10;
 export function geometrie(G, mode, m2) {

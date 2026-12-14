@@ -1,17 +1,17 @@
 Aperçu de / · dossier /home/claude/concept-plan-3d-maquette/_audit/apercu
-  ordinateur : intro 2.7 s, défilement 10.6 s, voile vers /prestations · accueil-ordinateur.mp4 (2449 Ko)
-  telephone : intro 2.5 s, défilement 20 s, voile vers /prestations · accueil-telephone.mp4 (1234 Ko)
+  ordinateur : intro 2.6 s, défilement 10.6 s, voile vers /prestations · accueil-ordinateur.mp4 (2475 Ko)
+  telephone : intro 2.5 s, défilement 20 s, voile vers /prestations · accueil-telephone.mp4 (1397 Ko)
   planche.jpg (avec la vitrine en tête)
-  ordinateur : premier écran, 0 % bouge seul en 2 s, 1 % réagit à la souris : A REGARDER, rien ne bouge seul après l’intro (une petite boucle discrète tirée du métier est attendue)
-  telephone : premier écran, 3 % bouge seul en 2 s : A REGARDER, rien ne bouge seul après l’intro (une petite boucle discrète tirée du métier est attendue)
-  ordinateur : au milieu du moment, 0 % de l’écran change tout seul en 2 s, 32 % au geste (3 bouton(s) touché(s), un balayage), 0 % après 4 s sans bouger
+  ordinateur : premier écran, 20 % bouge seul en 2 s, 16 % réagit à la souris
+  telephone : premier écran, 26 % bouge seul en 2 s
+  ordinateur : au milieu du moment, 0 % de l’écran change tout seul en 2 s, 29 % au geste (3 bouton(s) touché(s), un balayage), 0 % après 4 s sans bouger
   ordinateur : le moment occupe 99 % de l’écran, scène de 1 écran(s)
-  téléphone : au milieu du moment, 27 % de l’écran change tout seul en 2 s, 77 % au geste (3 bouton(s) touché(s), un balayage), 25 % après 4 s sans bouger (il bouge déjà seul : le chiffre « au geste » ne dit pas ce que la main ajoute, regarder le film)
-  téléphone : le moment occupe 100 % de l’écran, scène de 1,5 écran(s), défile avec la page
-  petit téléphone (320×568) : au milieu du moment, 15 % de l’écran change tout seul en 2 s, 65 % au geste (2 bouton(s) touché(s), un balayage), 0 % après 4 s sans bouger (il bouge déjà seul : le chiffre « au geste » ne dit pas ce que la main ajoute, regarder le film)
+  téléphone : au milieu du moment, 50 % de l’écran change tout seul en 2 s, 88 % au geste (3 bouton(s) touché(s), un balayage), 29 % après 4 s sans bouger (il bouge déjà seul : le chiffre « au geste » ne dit pas ce que la main ajoute, regarder le film)
+  téléphone : le moment occupe 100 % de l’écran, scène de 1,5 écran(s)
+  petit téléphone (320×568) : au milieu du moment, 49 % de l’écran change tout seul en 2 s, 74 % au geste (1 bouton(s) touché(s), un balayage), 0 % après 4 s sans bouger (il bouge déjà seul : le chiffre « au geste » ne dit pas ce que la main ajoute, regarder le film)
   petit téléphone (320×568) : le moment occupe 100 % de l’écran, scène de 1,7 écran(s), défile avec la page
   ordinateur : accueil de 7.6 écrans de défilement, scènes épinglées comprises · aucun écran presque vide sur 13
-  telephone : accueil de 11.4 écrans de défilement, scènes épinglées comprises · aucun écran presque vide sur 19
+  telephone : accueil de 11.3 écrans de défilement, scènes épinglées comprises · aucun écran presque vide sur 19
   images-ordinateur.jpg, images-telephone.jpg (le film en mosaïque), vides.json, moment.json
   ordinateur : sur le moment, le film s’arrête, balaie au pointeur, touche 3 bouton(s) (Surélever · Ajouter 2 m² · Non), puis attend 4 s
   telephone : sur le moment, le film s’arrête, balaie au doigt, touche 2 bouton(s) (Ajouter 2 m² · Non), puis attend 4 s

@@ -221,6 +221,101 @@
       },
       "effetsRetires": [],
       "notes": ""
+    },
+    {
+      "version": 2,
+      "skill": "v11.2.4",
+      "perimetre": [],
+      "etapes": [
+        {
+          "etape": "v2 : regard complet sur l'expérience",
+          "budget": 25,
+          "debut": "2026-12-14T23:40:55+01:00",
+          "fin": "2026-12-14T23:44:50+01:00",
+          "horloge": true
+        },
+        {
+          "etape": "v2 : corrections de l'expérience",
+          "budget": 45,
+          "debut": "2026-12-14T23:44:50+01:00",
+          "fin": "2026-12-14T23:49:51+01:00",
+          "horloge": true
+        },
+        {
+          "etape": "v2 : audit complet",
+          "budget": 50,
+          "debut": "2026-12-14T23:49:51+01:00",
+          "fin": "2026-12-15T00:17:57+01:00",
+          "horloge": true
+        },
+        {
+          "etape": "v2 : livraison",
+          "budget": 0,
+          "debut": "2026-12-15T00:17:57+01:00",
+          "fin": "2026-12-15T00:18:18+01:00",
+          "horloge": true
+        }
+      ],
+      "attentes": [],
+      "allersRetours": 0,
+      "modules": [],
+      "moment": {
+        "famille": "",
+        "phrase": "",
+        "forme": "",
+        "avance": "",
+        "minutes": 0
+      },
+      "wouhaou": null,
+      "audit": {
+        "niveau": "",
+        "echecsPremierPassage": 6,
+        "passes": 2,
+        "minutesDePasses": 23,
+        "relances": 0,
+        "corrections": [],
+        "passesNotees": [
+          {
+            "id": "20261214-235300-complet",
+            "niveau": "complet",
+            "pages": "toutes",
+            "etapes": "toutes",
+            "debut": "2026-12-14T23:53:00+01:00",
+            "fin": "2026-12-15T00:13:43+01:00",
+            "minutes": 20.7,
+            "echecs": 6,
+            "aRegarder": 12,
+            "statut": "échecs",
+            "parControle": {
+              "texte coupé": 5,
+              "effet qui dérive sous la souris immobile": 1
+            }
+          },
+          {
+            "id": "20261215-001502-complet-cible-partiel",
+            "niveau": "complet",
+            "pages": "/,/contact",
+            "etapes": "fichiers,mesures,mouvement",
+            "debut": "2026-12-15T00:15:02+01:00",
+            "fin": "2026-12-15T00:17:37+01:00",
+            "minutes": 2.6,
+            "echecs": 0,
+            "aRegarder": 3,
+            "statut": "complet",
+            "parControle": {}
+          }
+        ],
+        "premierPassage": {
+          "id": "20261214-235300-complet",
+          "echecs": 6,
+          "parControle": {
+            "texte coupé": 5,
+            "effet qui dérive sous la souris immobile": 1
+          }
+        }
+      },
+      "effetsRetires": [],
+      "notes": ""
     }
   ]
 }

@@ -59,20 +59,20 @@ export default (c) => {
   </div>
 </section>
 
-<section class="dossier fond-bleu" id="dossier" data-moment>
-  <div class="dossier-tete">
-    <p class="surtitre">${c.t('accueil.dossier.surtitre')}</p>
-    <h2 class="dossier-titre" data-anime="lignes">${c.t('accueil.dossier.titre')}</h2>
-    <p class="dossier-intro">${c.t('accueil.dossier.texte')}</p>
-  </div>
+<section class="dossier fond-bleu" id="dossier" data-moment data-masque-barre>
   <div class="dossier-dessin">
+    <div class="dossier-tete">
+      <p class="surtitre">${c.t('accueil.dossier.surtitre')}</p>
+      <h2 class="dossier-titre" data-anime="lignes">${c.t('accueil.dossier.titre')}</h2>
+      <p class="dossier-intro">${c.t('accueil.dossier.texte')}</p>
+    </div>
     <div class="dossier-modes" role="group" aria-label="${c.s('accueil.dossier.modes')}">
       <button type="button" class="mode" data-mode="etendre" aria-pressed="true">${c.t('accueil.dossier.etendre')}</button>
       <button type="button" class="mode" data-mode="surelever" aria-pressed="false">${c.t('accueil.dossier.surelever')}</button>
     </div>
     <div class="maison-cadre">
       ${maison(c)}
-      <button type="button" class="poignee" data-poignee data-effet="maison-qui-grandit" role="slider" aria-label="${c.s('accueil.dossier.poignee')}" aria-valuemin="8" aria-valuemax="80" aria-valuenow="${DEFAUT.m2}" aria-valuetext="${DEFAUT.m2} m²" style="--px:${geometrie(GEO_ORDI, DEFAUT.mode, DEFAUT.m2).poignee[0] / GEO_ORDI.W * 100}%;--py:${geometrie(GEO_ORDI, DEFAUT.mode, DEFAUT.m2).poignee[1] / GEO_ORDI.H * 100}%"><span aria-hidden="true"></span></button>
+      <button type="button" class="poignee invite" data-poignee data-effet="maison-qui-grandit" role="slider" aria-label="${c.s('accueil.dossier.poignee')}" aria-valuemin="8" aria-valuemax="60" aria-valuenow="${DEFAUT.m2}" aria-valuetext="${DEFAUT.m2} m²" style="--px:${geometrie(GEO_ORDI, DEFAUT.mode, DEFAUT.m2).poignee[0] / GEO_ORDI.W * 100}%;--py:${geometrie(GEO_ORDI, DEFAUT.mode, DEFAUT.m2).poignee[1] / GEO_ORDI.H * 100}%"><span aria-hidden="true"></span></button>
       <p class="maison-m2" data-etiquette aria-hidden="true"><span data-m2-dessin>${DEFAUT.m2}</span>&nbsp;m² ${c.t('accueil.dossier.creeCote')}</p>
     </div>
   </div>
@@ -84,7 +84,7 @@ export default (c) => {
     </div>
     <div class="jauge" aria-hidden="true">
       <span class="jauge-rempli" data-jauge></span>
-      <span class="jauge-repere" style="--a:25%"><b>20 m²</b></span><span class="jauge-repere" style="--a:50%" data-repere-40><b>40 m²</b></span>
+      <span class="jauge-repere" style="--a:33.333%"><b>20 m²</b></span><span class="jauge-repere" style="--a:66.667%" data-repere-40><b>40 m²</b></span>
     </div>
     <div class="reglages">
       <div class="reglage">

@@ -236,7 +236,11 @@
    "plus20": "Plus de 20 m²",
    "archi": "Au-delà de 150 m² au total après travaux, un architecte doit signer le permis.",
    "source": "Source : service-public.gouv.fr, fiche F36777, vérifiée le 11 décembre 2026.",
-   "lien": "Tester mon projet sur la maison dessinée"
+   "lien": "Tester mon projet sur la maison dessinée",
+   "legendeEtoile": "* Déclaration jusqu'à 40 m² si la maison ne dépasse pas 150 m² au total après travaux ; sinon permis et architecte.",
+   "dpCourt": "Déclaration",
+   "dpEtoile": "Déclaration*",
+   "pcCourt": "Permis"
   },
   "dossier": {
    "surtitre": "Exemple d'un vrai dossier",
@@ -255,7 +259,10 @@
    "legendeB": "Projet de permis · Eysines"
   },
   "faq": {
-   "titre": "Vos questions"
+   "titre": "Vos questions",
+   "carteTitre": "Votre terrain a ses règles",
+   "carteTexte": "Chaque PLU fixe ses hauteurs, ses reculs et ses matériaux. Le plus simple : en parler au bureau.",
+   "carteAction": "Appeler le bureau"
   },
   "appel": {
    "titre": "Un terrain, une idée ?",

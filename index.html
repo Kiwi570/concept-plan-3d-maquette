@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr" data-v="1">
+<html lang="fr" data-v="2">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -35,15 +35,15 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 })();</script>
 <link rel="preload" href="/assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/schibsted.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/socle.css?v=1">
-<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<link rel="stylesheet" href="/assets/css/socle.css?v=2">
+<link rel="stylesheet" href="/assets/css/site.css?v=2">
 <style>@font-face{font-family:'Archivo';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Schibsted Grotesk';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Archivo secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Schibsted secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}</style>
-<link rel="modulepreload" href="/assets/js/site.js?v=1">
-<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<link rel="modulepreload" href="/assets/js/site.js?v=2">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=2">
 <script src="/assets/vendor/gsap.min.js" defer></script>
 <script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
 <script src="/assets/vendor/SplitText.min.js" defer></script>
-<script type="module" src="/assets/js/site.js?v=1"></script>
+<script type="module" src="/assets/js/site.js?v=2"></script>
 <meta name="theme-color" content="#12305a">
 <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
@@ -129,38 +129,38 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     <p class="planche-cartouche"><span>Planche 01</span><span>Visuel 3D · pool house · Saint-Médard-en-Jalles</span></p>
   </div>
 </section>
-<section class="dossier fond-bleu" id="dossier" data-moment>
-  <div class="dossier-tete">
-    <p class="surtitre">Avant de dessiner</p>
-    <h2 class="dossier-titre" data-anime="lignes">Quel dossier pour agrandir ?</h2>
-    <p class="dossier-intro">Tirez la poignée jaune : la maison grandit, et la règle d&#39;urbanisme suit.</p>
-  </div>
+<section class="dossier fond-bleu" id="dossier" data-moment data-masque-barre>
   <div class="dossier-dessin">
+    <div class="dossier-tete">
+      <p class="surtitre">Avant de dessiner</p>
+      <h2 class="dossier-titre" data-anime="lignes">Quel dossier pour agrandir ?</h2>
+      <p class="dossier-intro">Tirez la poignée jaune : la maison grandit, et la règle d&#39;urbanisme suit.</p>
+    </div>
     <div class="dossier-modes" role="group" aria-label="Type de projet">
       <button type="button" class="mode" data-mode="etendre" aria-pressed="true">Étendre</button>
       <button type="button" class="mode" data-mode="surelever" aria-pressed="false">Surélever</button>
     </div>
     <div class="maison-cadre">
-      <svg class="maison" viewBox="0 0 680 360" data-maison aria-hidden="true" focusable="false" data-visuel>
+      <svg class="maison" viewBox="0 0 560 336" data-maison aria-hidden="true" focusable="false" data-visuel>
   <defs><pattern id="tuiles" width="6" height="6" patternUnits="userSpaceOnUse"><line x1="0" y1="5.5" x2="6" y2="5.5"/></pattern>
   <pattern id="hachures" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8"/></pattern></defs>
-  <rect class="maison-terre" x="0" y="300" width="680" height="60" data-m="terre"/>
-  <path class="maison-trait maison-sol" d="M0 300H680" data-m="sol"/>
-  <path class="maison-fantome" d="M30 222V151.8H212V222M19.6 151.8L76.8 93.3H165.2L222.4 151.8Z" data-m="fantome"/>
-  <text class="maison-fantome-texte" x="121" y="77.7" data-m="fantomeTexte">Et en surélevant ?</text>
-  <path class="maison-toit" d="M17 222L95 157H251L329 222Z" data-m="toit"/>
-  <path class="maison-trait" d="M30 300V222H316V300Z" data-m="maison"/>
-  <path class="maison-trait maison-fin" d="M149.6 300V244.1H178.2V300 M56 242.8h36.4v31.2h-36.4Z M222.4 242.8h62.4v57.2h-62.4Z" data-m="ouvertures"/>
-  <text class="maison-texte" x="30" y="340.3" data-m="maisonTexte">maison actuelle · 110 m²</text>
-  <path class="maison-neuf" d="M316 300V224.6H454.7V300Z" data-m="ext"/>
-  <path class="maison-trait maison-fin maison-jaune" d="M343.7 300V245.4h83.2V300" data-m="extBaie"/>
+  <rect class="maison-terre" x="0" y="280" width="560" height="56" data-m="terre"/>
+  <path class="maison-trait maison-sol" d="M0 280H560" data-m="sol"/>
+  <path class="maison-fantome" d="M22 208V143.2H190V208M12.4 143.2L65.2 89.2H146.8L199.6 143.2Z" data-m="fantome"/>
+  <text class="maison-fantome-texte" x="106" y="74.8" data-m="fantomeTexte">Et en surélevant ?</text>
+  <path class="maison-toit" d="M10 208L82 148H226L298 208Z" data-m="toit"/>
+  <path class="maison-trait" d="M22 280V208H286V280Z" data-m="maison"/>
+  <path class="maison-trait maison-fin" d="M132.4 280V228.4H158.8V280 M46 227.2h33.6v28.8h-33.6Z M199.6 227.2h57.6v52.8h-57.6Z" data-m="ouvertures"/>
+  <text class="maison-texte" x="22" y="317.2" data-m="maisonTexte">maison actuelle · 110 m²</text>
+  <path class="maison-neuf" d="M286 280V210.4H414V280Z" data-m="ext"/>
+  <path class="maison-trait maison-fin maison-jaune" d="M311.6 280V229.6h76.8V280" data-m="extBaie"/>
   <path class="maison-neuf" d="M0 0" data-m="sur"/>
   <path class="maison-neuf maison-neuf-toit" d="" data-m="surToit"/>
   <path class="maison-trait maison-fin maison-jaune" d="" data-m="surFenetres"/>
-  <path class="maison-cote" d="M316 323.4H454.7M316 315.6v15.6M454.7 315.6v15.6" data-m="cote"/>
-  <text class="maison-cote-texte" x="385.3" y="350.7" data-m="coteTexte">5,3 m</text>
+  <path class="maison-cote" d="M286 301.6H414M286 294.4v14.4M414 294.4v14.4" data-m="cote"/>
+  <text class="maison-cote-texte" x="350" y="326.8" data-m="coteTexte">5,3 m</text>
 </svg>
-      <button type="button" class="poignee" data-poignee data-effet="maison-qui-grandit" role="slider" aria-label="Surface créée" aria-valuemin="8" aria-valuemax="80" aria-valuenow="32" aria-valuetext="32 m²" style="--px:66.86764705882354%;--py:72.86111111111111%"><span aria-hidden="true"></span></button>
+      <button type="button" class="poignee invite" data-poignee data-effet="maison-qui-grandit" role="slider" aria-label="Surface créée" aria-valuemin="8" aria-valuemax="60" aria-valuenow="32" aria-valuetext="32 m²" style="--px:73.92857142857143%;--py:72.97619047619047%"><span aria-hidden="true"></span></button>
       <p class="maison-m2" data-etiquette aria-hidden="true"><span data-m2-dessin>32</span>&nbsp;m² créés</p>
     </div>
   </div>
@@ -172,7 +172,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     </div>
     <div class="jauge" aria-hidden="true">
       <span class="jauge-rempli" data-jauge></span>
-      <span class="jauge-repere" style="--a:25%"><b>20 m²</b></span><span class="jauge-repere" style="--a:50%" data-repere-40><b>40 m²</b></span>
+      <span class="jauge-repere" style="--a:33.333%"><b>20 m²</b></span><span class="jauge-repere" style="--a:66.667%" data-repere-40><b>40 m²</b></span>
     </div>
     <div class="reglages">
       <div class="reglage">
@@ -270,19 +270,19 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 </section>
 <section class="realisations-carte fond-papier" id="realisations">
   <div class="conteneur carte-grille">
-    <div class="carte-cadre"><svg class="carte " viewBox="0 0 549 480" aria-hidden="true" focusable="false" data-fx="trace" data-visuel>
-  <g class="carte-quadrillage"><line x1="55" y1="0" x2="55" y2="480"/><line x1="110" y1="0" x2="110" y2="480"/><line x1="165" y1="0" x2="165" y2="480"/><line x1="220" y1="0" x2="220" y2="480"/><line x1="275" y1="0" x2="275" y2="480"/><line x1="330" y1="0" x2="330" y2="480"/><line x1="385" y1="0" x2="385" y2="480"/><line x1="440" y1="0" x2="440" y2="480"/><line x1="495" y1="0" x2="495" y2="480"/><line x1="0" y1="55" x2="549" y2="55"/><line x1="0" y1="110" x2="549" y2="110"/><line x1="0" y1="165" x2="549" y2="165"/><line x1="0" y1="220" x2="549" y2="220"/><line x1="0" y1="275" x2="549" y2="275"/><line x1="0" y1="330" x2="549" y2="330"/><line x1="0" y1="385" x2="549" y2="385"/><line x1="0" y1="440" x2="549" y2="440"/></g>
-  <path class="carte-cote" data-fx-trait d="M82 0 L72.1 18 L48.1 68 L43.8 128 L39.6 188 L33.9 248 L26.9 308 L19.8 368 L17.5 394"/><path class="carte-cote" data-fx-trait d="M31.1 408 L24 448 L19.8 480"/>
-  <path class="carte-bassin" data-fx-trait d="M18.4 393.6 L33.9 372 L50.9 352 L76.4 356 L84.8 380 L67.9 396 L45.2 404 L31.1 408 Z"/>
-  <path class="carte-eau carte-eau--large" data-fx-trait d="M72.1 18 L101.8 68 L141.4 128 L172.5 188 L198 228 L213.5 234"/>
-  <path class="carte-eau" data-fx-trait d="M213.5 234 L219.2 268 L217.8 304 L226.2 328 L248.9 360 L288.5 388 L336.5 412 L373.3 420 L415.7 448"/><path class="carte-eau" data-fx-trait d="M213.5 234 L246 252 L274.3 268 L305.4 282 L356.3 296 L415.7 312 L472.3 308 L509.9 306.8 L548.6 300"/>
-  <text class="carte-nom carte-nom--ocean" x="16.4" y="304" transform="rotate(-88 16.4 304)">Océan Atlantique</text>
-  <text class="carte-nom" x="73.5" y="426">Bassin d&#39;Arcachon</text>
-  <text class="carte-nom" x="294.1" y="392">Garonne</text>
-  <text class="carte-nom" x="395.9" y="268">Dordogne</text>
-  <g class="carte-bureau" transform="translate(180.7 350.8)"><g class="carte-bureau-onde" data-effet="onde-depuis-cestas"><circle r="22"/></g><rect x="-6" y="-6" width="12" height="12" transform="rotate(45)"/></g>
-  <g class="carte-visuel" transform="translate(199.4 339.2)"><g class="carte-point"><circle r="6"/></g></g><g class="carte-visuel" transform="translate(254.2 295.6)"><g class="carte-point"><circle r="6"/></g></g><g class="carte-visuel" transform="translate(189.5 294.4)"><g class="carte-point"><circle r="6"/></g></g><g class="carte-visuel" transform="translate(170.5 289.6)"><g class="carte-point"><circle r="6"/></g></g><g class="carte-visuel" transform="translate(71.5 393.6)"><g class="carte-point"><circle r="6"/></g></g><g class="carte-visuel" transform="translate(245.5 366.4)"><g class="carte-point"><circle r="6"/></g></g>
-  <g class="carte-chantier" data-point="cauderan" transform="translate(199.9 307.2)"><g class="carte-point" data-effet="carte-des-chantiers"><circle class="carte-halo" r="16"/><circle r="11"/><text y="4.5">1</text></g></g><g class="carte-chantier" data-point="carbon-blanc" transform="translate(230.5 290.4)"><g class="carte-point" data-effet="carte-des-chantiers"><circle class="carte-halo" r="16"/><circle r="11"/><text y="4.5">2</text></g></g><g class="carte-chantier" data-point="cestas-extension" transform="translate(188.1 343.2)"><g class="carte-point" data-effet="carte-des-chantiers"><circle class="carte-halo" r="16"/><circle r="11"/><text y="4.5">3</text></g></g><g class="carte-chantier" data-point="villenave" transform="translate(213.2 335.6)"><g class="carte-point" data-effet="carte-des-chantiers"><circle class="carte-halo" r="16"/><circle r="11"/><text y="4.5">4</text></g></g><g class="carte-chantier" data-point="camblanes" transform="translate(235.3 341.6)"><g class="carte-point" data-effet="carte-des-chantiers"><circle class="carte-halo" r="16"/><circle r="11"/><text y="4.5">5</text></g></g><g class="carte-chantier" data-point="cestas-surelevation" transform="translate(172.5 359.2)"><g class="carte-point" data-effet="carte-des-chantiers"><circle class="carte-halo" r="16"/><circle r="11"/><text y="4.5">6</text></g></g><g class="carte-chantier" data-point="bergerac" transform="translate(509.9 306.8)"><g class="carte-point" data-effet="carte-des-chantiers"><circle class="carte-halo" r="16"/><circle r="11"/><text y="4.5">7</text></g></g>
+    <div class="carte-cadre"><svg class="carte " viewBox="0 0 491 353" aria-hidden="true" focusable="false" data-fx="trace" data-visuel>
+  <g class="carte-quadrillage"><line x1="50" y1="0" x2="50" y2="353"/><line x1="100" y1="0" x2="100" y2="353"/><line x1="150" y1="0" x2="150" y2="353"/><line x1="200" y1="0" x2="200" y2="353"/><line x1="250" y1="0" x2="250" y2="353"/><line x1="300" y1="0" x2="300" y2="353"/><line x1="350" y1="0" x2="350" y2="353"/><line x1="400" y1="0" x2="400" y2="353"/><line x1="450" y1="0" x2="450" y2="353"/><line x1="0" y1="50" x2="491" y2="50"/><line x1="0" y1="100" x2="491" y2="100"/><line x1="0" y1="150" x2="491" y2="150"/><line x1="0" y1="200" x2="491" y2="200"/><line x1="0" y1="250" x2="491" y2="250"/><line x1="0" y1="300" x2="491" y2="300"/><line x1="0" y1="350" x2="491" y2="350"/></g>
+  <path class="carte-cote" data-fx-trait d="M127.1 -310 L111.8 -282.1 L74.5 -204.6 L67.9 -111.6 L61.4 -18.6 L52.6 74.4 L41.6 167.4 L30.7 260.4 L27.2 300.7"/><path class="carte-cote" data-fx-trait d="M48.2 322.4 L37.3 384.4 L30.7 434"/>
+  <path class="carte-bassin" data-fx-trait d="M28.5 300.1 L52.6 266.6 L78.9 235.6 L118.4 241.8 L131.5 279 L105.2 303.8 L70.1 316.2 L48.2 322.4 Z"/>
+  <path class="carte-eau carte-eau--large" data-fx-trait d="M111.8 -282.1 L157.8 -204.6 L219.2 -111.6 L267.4 -18.6 L306.8 43.4 L330.9 52.7"/>
+  <path class="carte-eau" data-fx-trait d="M330.9 52.7 L339.7 105.4 L337.5 161.2 L350.7 198.4 L385.7 248 L447.1 291.4 L521.6 328.6 L578.6 341 L644.4 384.4"/><path class="carte-eau" data-fx-trait d="M330.9 52.7 L381.4 80.6 L425.2 105.4 L473.4 127.1 L552.3 148.8 L644.4 173.6"/>
+  <text class="carte-nom carte-nom--ocean" x="22.8" y="260.4" transform="rotate(-88 22.8 260.4)">Océan Atlantique</text>
+  <text class="carte-nom" x="140.3" y="282.1">Bassin d&#39;Arcachon</text>
+  <text class="carte-nom" x="485" y="313.1" text-anchor="end">Garonne</text>
+  <text class="carte-nom" x="485" y="83.7" text-anchor="end">Dordogne</text>
+  <g class="carte-bureau" transform="translate(280.1 233.7)"><g class="carte-bureau-onde" data-effet="onde-depuis-cestas"><circle r="22"/></g><rect x="-6" y="-6" width="12" height="12" transform="rotate(45)"/></g>
+  <g class="carte-visuel" transform="translate(309 215.8)"><g class="carte-point"><circle r="6"/></g></g><g class="carte-visuel" transform="translate(394.1 148.2)"><g class="carte-point"><circle r="6"/></g></g><g class="carte-visuel" transform="translate(293.7 146.3)"><g class="carte-point"><circle r="6"/></g></g><g class="carte-visuel" transform="translate(264.3 138.9)"><g class="carte-point"><circle r="6"/></g></g><g class="carte-visuel" transform="translate(110.9 300.1)"><g class="carte-point"><circle r="6"/></g></g><g class="carte-visuel" transform="translate(380.5 257.9)"><g class="carte-point"><circle r="6"/></g></g>
+  <g class="carte-chantier" data-point="cauderan" transform="translate(309.9 166.2)"><g class="carte-point" data-effet="carte-des-chantiers"><circle class="carte-halo" r="16"/><circle r="11"/><text y="4.5">1</text></g></g><g class="carte-chantier" data-point="carbon-blanc" transform="translate(357.2 140.1)"><g class="carte-point" data-effet="carte-des-chantiers"><circle class="carte-halo" r="16"/><circle r="11"/><text y="4.5">2</text></g></g><g class="carte-chantier" data-point="cestas-extension" transform="translate(291.5 222)"><g class="carte-point" data-effet="carte-des-chantiers"><circle class="carte-halo" r="16"/><circle r="11"/><text y="4.5">3</text></g></g><g class="carte-chantier" data-point="villenave" transform="translate(330.5 210.2)"><g class="carte-point" data-effet="carte-des-chantiers"><circle class="carte-halo" r="16"/><circle r="11"/><text y="4.5">4</text></g></g><g class="carte-chantier" data-point="camblanes" transform="translate(364.7 219.5)"><g class="carte-point" data-effet="carte-des-chantiers"><circle class="carte-halo" r="16"/><circle r="11"/><text y="4.5">5</text></g></g><g class="carte-chantier" data-point="cestas-surelevation" transform="translate(267.4 246.8)"><g class="carte-point" data-effet="carte-des-chantiers"><circle class="carte-halo" r="16"/><circle r="11"/><text y="4.5">6</text></g></g><g class="carte-chantier carte-chantier--dehors" data-point="bergerac" transform="translate(473 165.5)"><path class="carte-fleche" d="M-44 0H-16M-24 -6L-16 0L-24 6"/><text class="carte-dehors" x="-12" y="28" text-anchor="end">Bergerac</text><g class="carte-point" data-effet="carte-des-chantiers"><circle class="carte-halo" r="16"/><circle r="11"/><text y="4.5">7</text></g></g>
 </svg></div>
     <div class="carte-texte">
       <p class="surtitre">Réalisations</p>

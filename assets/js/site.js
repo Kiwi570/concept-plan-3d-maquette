@@ -1,7 +1,7 @@
 /* Concept Plan 3D · effets propres au site. Le socle gère l'ouverture, le voile, l'en-tête, les boucles et la bibliothèque
    d'effets (lignes, cascade, rideau, parallaxe, zoom, trace). Chaque effet propre porte data-effet="nom-du-plan". */
-import { demarrer, boucle, etat, versObjet, suivre, lacher } from './socle/index.js?v=1';
-import { GEO_ORDI, GEO_TEL, geometrie, verdict } from './maison.js?v=1';
+import { demarrer, boucle, etat, versObjet, suivre, lacher } from './socle/index.js?v=2';
+import { GEO_ORDI, GEO_TEL, geometrie, verdict } from './maison.js?v=2';
 
 const gsap = window.gsap;
 const ST = () => window.ScrollTrigger;
@@ -61,7 +61,7 @@ function moment() {
   const s = { mode: 'etendre', m2: 32, zoneU: true, existant: 110 };
   const aff = { m2: 32, ext: 1, sur: 0 };
   let G = telephone() ? GEO_TEL : GEO_ORDI, dernierVerdict = 'dp', demo = null, touche = false;
-  const MIN = 8, MAX = 80;
+  const MIN = 8, MAX = 60;
 
   function dessiner() {
     /* Pendant un changement de mode, l'ancien volume se replie pendant que le nouveau pousse. */
@@ -128,6 +128,7 @@ function moment() {
   /* La démonstration : la maison grandit un peu toute seule si le visiteur s'attarde, et s'arrête au premier geste. */
   function arreterDemo() {
     touche = true;
+    poignee.classList.remove('invite');
     if (demo) { demo.kill(); demo = null; }
   }
   ['pointerdown', 'keydown', 'wheel', 'touchstart'].forEach((ev) => sec.addEventListener(ev, (e) => {
@@ -143,7 +144,7 @@ function moment() {
           const v = { m: s.m2 };
           demo = gsap.timeline({ onComplete: () => { demo = null; } })
             .to(v, { m: 18, duration: 1.1, ease: 'power2.inOut', onUpdate: () => regler(v.m, { doux: false }) })
-            .to(v, { m: 46, duration: 1.6, ease: 'power2.inOut', onUpdate: () => regler(v.m, { doux: false }) })
+            .to(v, { m: 44, duration: 1.6, ease: 'power2.inOut', onUpdate: () => regler(v.m, { doux: false }) })
             .to(v, { m: 28, duration: 1.2, ease: 'power2.inOut', onUpdate: () => regler(v.m, { doux: false }) });
         }, 1800);
       } else if (!en.isIntersecting || en.intersectionRatio < 0.55) { clearTimeout(attente); }
@@ -274,10 +275,10 @@ function prestations() {
 
 /* ——— Plans et permis ——— */
 function plans() {
-  const barres = $$('.seuil-barre span');
+  const barres = $$('.regle-seg');
   if (barres.length) {
     cacher(barres, { scaleX: 0 });
-    aLEntree($('.seuils'), () => gsap.to(barres, { scaleX: 1, duration: 0.9, stagger: 0.15, ease: 'power3.out' }), 'top 72%');
+    aLEntree($('.seuils'), () => gsap.to(barres, { scaleX: 1, duration: 0.7, stagger: 0.22, ease: 'power3.out' }), 'top 72%');
   }
   const planches = $$('.planches > li');
   if (planches.length) {

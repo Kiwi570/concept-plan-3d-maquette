@@ -7,7 +7,6 @@ export const page = { cle: 'plans-permis', fichier: 'plans-permis' };
 export default (c) => {
   const R = c.donnees.realisations;
   const S = (k) => c.t(`plans.seuils.${k}`);
-  const barre = (cls, l, texte) => html`<div class="seuil-barre"><span class="${cls}" style="--l:${l}" data-effet="barres-des-seuils">${texte}</span></div>`;
   return html`
 <section class="pp-ouv" id="debut">
   ${c.media({ nom: 'grok/table-a-dessin', alt: '', priorite: true, classe: 'pp-ouv-media', cadrage: '62% 50%', sizes: '100vw', attrs: 'data-fx="parallaxe"' })}
@@ -25,18 +24,18 @@ export default (c) => {
   <div class="conteneur">
     <div class="section-tete"><h2 data-anime="lignes">${S('titre')}</h2><p data-anime>${S('texte')}</p></div>
     <div class="seuils">
-      <div class="seuil-col">
-        <h3>${S('zoneU')}</h3>
-        <div class="seuil"><p class="seuil-nom">${S('jusque20')}</p>${barre('dp', '100%', S('dp'))}</div>
-        <div class="seuil"><p class="seuil-nom">${S('de20a40')}</p>${barre('dp', '100%', S('dpOuPc'))}</div>
-        <div class="seuil"><p class="seuil-nom">${S('plus40')}</p>${barre('pc', '100%', S('pc'))}</div>
-      </div>
-      <div class="seuil-col">
-        <h3>${S('horsU')}</h3>
-        <div class="seuil"><p class="seuil-nom">${S('jusque20')}</p>${barre('dp', '100%', S('dp'))}</div>
-        <div class="seuil"><p class="seuil-nom">${S('plus20')}</p>${barre('pc', '100%', S('pc'))}</div>
-      </div>
+      ${[['zoneU', [['dp', 0, 33.333, 'dpCourt'], ['dp-ou', 33.333, 66.667, 'dpEtoile'], ['pc', 66.667, 100, 'pcCourt']]], ['horsU', [['dp', 0, 33.333, 'dpCourt'], ['pc', 33.333, 100, 'pcCourt']]]].map(([k, segs]) => html`<div class="seuil-col">
+        <h3>${S(k)}</h3>
+        <div class="regle" role="img" aria-label="${c.s(`plans.seuils.${k}`)} : ${segs.map((x) => c.s(`plans.seuils.${x[3]}`)).join(', ')}">
+          <div class="regle-piste">${segs.map(([cls, de, a, txt]) => html`<span class="regle-seg ${cls}" style="--de:${de}%;--a:${a}%" data-effet="barres-des-seuils"><b>${S(txt)}</b></span>`)}</div>
+          <div class="regle-graduations" aria-hidden="true"><span style="--x:0%">0</span><span style="--x:33.333%">20 m²</span><span style="--x:66.667%">40 m²</span><span style="--x:100%">60 m²</span></div>
+        </div>
+        <ul class="seuil-liste">
+          ${k === 'zoneU' ? html`<li><strong>${S('jusque20')}</strong>&nbsp;: ${S('dp')}</li><li><strong>${S('de20a40')}</strong>&nbsp;: ${S('dpOuPc')}</li><li><strong>${S('plus40')}</strong>&nbsp;: ${S('pc')}</li>` : html`<li><strong>${S('jusque20')}</strong>&nbsp;: ${S('dp')}</li><li><strong>${S('plus20')}</strong>&nbsp;: ${S('pc')}</li>`}
+        </ul>
+      </div>`)}
     </div>
+    <p class="seuil-etoile">${S('legendeEtoile')}</p>
     <p class="seuil-archi" data-anime><strong>${S('archi')}</strong></p>
     <p class="seuil-source">${S('source')} ${c.lien('accueil', { ancre: 'dossier', classe: 'lien-fleche', texte: S('lien') })}</p>
   </div>
@@ -83,9 +82,18 @@ export default (c) => {
 
 <section class="bloc-section fond-bleu" id="faq">
   <div class="conteneur">
-    <div class="section-tete"><h2 data-anime="lignes">${c.t('plans.faq.titre')}</h2></div>
-    <div class="faq-liste" data-anime="cascade">
-      ${c.donnees.faq.map((f) => html`<details class="faq-item"><summary>${f.q}</summary><p>${f.r}</p></details>`)}
+    <div class="faq-grille">
+      <div class="faq-cote">
+        <h2 data-anime="lignes">${c.t('plans.faq.titre')}</h2>
+        <div class="faq-carte" data-anime>
+          <p class="faq-carte-titre">${c.t('plans.faq.carteTitre')}</p>
+          <p>${c.t('plans.faq.carteTexte')}</p>
+          <p><a class="bouton" href="tel:${c.site.contact.telephoneLien}">${c.t('plans.faq.carteAction')} · ${c.site.contact.telephone}</a></p>
+        </div>
+      </div>
+      <div class="faq-liste" data-anime="cascade">
+        ${c.donnees.faq.map((f) => html`<details class="faq-item"><summary>${f.q}</summary><p>${f.r}</p></details>`)}
+      </div>
     </div>
   </div>
 </section>
